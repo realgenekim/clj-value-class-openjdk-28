@@ -1,0 +1,11 @@
+.cpcache/
+bench/target/
+bench/.run-all.lock/
+*.log
+!results/**/*.log
+.calva/
+.lsp/
+.clj-kondo/.cache/
+*.class
+java/out/
+reviews/*.log

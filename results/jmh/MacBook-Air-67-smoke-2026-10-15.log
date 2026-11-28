@@ -1,0 +1,309 @@
+WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:/Users/genekim/.m2/repository/org/openjdk/jmh/jmh-core/1.37/jmh-core-1.37.jar)
+WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
+WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
+# JMH version: 1.37
+# VM version: JDK 28-ea, OpenJDK 64-Bit Server VM, 28-ea+19-1485
+# VM invoker: /Users/genekim/.sdkman/candidates/java/28.0.0.0+ea.19-open/bin/java
+# VM options: --enable-preview -Dclojure.compiler.direct-linking=true -Xms2g -Xmx2g
+# Blackhole mode: compiler (auto-detected, use -Djmh.blackhole.autoDetect=false to disable)
+# Warmup: 1 iterations, 1 s each
+# Measurement: 2 iterations, 1 s each
+# Timeout: 10 min per iteration
+# Threads: 1 thread, will synchronize iterations
+# Benchmark mode: Average time, time/op
+# Benchmark: valhalla.jmh.E6AgetProbe.cljAgetIdentity
+
+# Run progress: 0.00% complete, ETA 00:00:18
+# Fork: 1 of 1
+WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:/Users/genekim/.m2/repository/org/openjdk/jmh/jmh-core/1.37/jmh-core-1.37.jar)
+WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
+WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
+# Warmup Iteration   1: 22.266 ms/op
+Iteration   1: 21.455 ms/op
+                 gc.alloc.rate:      0.006 MB/sec
+                 gc.alloc.rate.norm: 127.360 B/op
+                 gc.count:           ≈ 0 counts
+
+Iteration   2: 22.283 ms/op
+                 gc.alloc.rate:      0.006 MB/sec
+                 gc.alloc.rate.norm: 128.980 B/op
+                 gc.count:           ≈ 0 counts
+
+
+
+Result "valhalla.jmh.E6AgetProbe.cljAgetIdentity":
+  21.869 ms/op
+
+Secondary result "valhalla.jmh.E6AgetProbe.cljAgetIdentity:gc.alloc.rate":
+  0.006 MB/sec
+
+Secondary result "valhalla.jmh.E6AgetProbe.cljAgetIdentity:gc.alloc.rate.norm":
+  128.170 B/op
+
+Secondary result "valhalla.jmh.E6AgetProbe.cljAgetIdentity:gc.count":
+  ≈ 0 counts
+
+
+# JMH version: 1.37
+# VM version: JDK 28-ea, OpenJDK 64-Bit Server VM, 28-ea+19-1485
+# VM invoker: /Users/genekim/.sdkman/candidates/java/28.0.0.0+ea.19-open/bin/java
+# VM options: --enable-preview -Dclojure.compiler.direct-linking=true -Xms2g -Xmx2g
+# Blackhole mode: compiler (auto-detected, use -Djmh.blackhole.autoDetect=false to disable)
+# Warmup: 1 iterations, 1 s each
+# Measurement: 2 iterations, 1 s each
+# Timeout: 10 min per iteration
+# Threads: 1 thread, will synchronize iterations
+# Benchmark mode: Average time, time/op
+# Benchmark: valhalla.jmh.E6AgetProbe.cljAgetValue
+
+# Run progress: 16.67% complete, ETA 00:01:12
+# Fork: 1 of 1
+WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:/Users/genekim/.m2/repository/org/openjdk/jmh/jmh-core/1.37/jmh-core-1.37.jar)
+WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
+WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
+# Warmup Iteration   1: 10.809 ms/op
+Iteration   1: 12.202 ms/op
+                 gc.alloc.rate:      0.006 MB/sec
+                 gc.alloc.rate.norm: 72.364 B/op
+                 gc.count:           ≈ 0 counts
+
+Iteration   2: 10.983 ms/op
+                 gc.alloc.rate:      0.006 MB/sec
+                 gc.alloc.rate.norm: 64.816 B/op
+                 gc.count:           ≈ 0 counts
+
+
+
+Result "valhalla.jmh.E6AgetProbe.cljAgetValue":
+  11.592 ms/op
+
+Secondary result "valhalla.jmh.E6AgetProbe.cljAgetValue:gc.alloc.rate":
+  0.006 MB/sec
+
+Secondary result "valhalla.jmh.E6AgetProbe.cljAgetValue:gc.alloc.rate.norm":
+  68.590 B/op
+
+Secondary result "valhalla.jmh.E6AgetProbe.cljAgetValue:gc.count":
+  ≈ 0 counts
+
+
+# JMH version: 1.37
+# VM version: JDK 28-ea, OpenJDK 64-Bit Server VM, 28-ea+19-1485
+# VM invoker: /Users/genekim/.sdkman/candidates/java/28.0.0.0+ea.19-open/bin/java
+# VM options: --enable-preview -Dclojure.compiler.direct-linking=true -Xms2g -Xmx2g
+# Blackhole mode: compiler (auto-detected, use -Djmh.blackhole.autoDetect=false to disable)
+# Warmup: 1 iterations, 1 s each
+# Measurement: 2 iterations, 1 s each
+# Timeout: 10 min per iteration
+# Threads: 1 thread, will synchronize iterations
+# Benchmark mode: Average time, time/op
+# Benchmark: valhalla.jmh.E6AgetProbe.cljTypedArgbValue
+
+# Run progress: 33.33% complete, ETA 00:00:41
+# Fork: 1 of 1
+WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:/Users/genekim/.m2/repository/org/openjdk/jmh/jmh-core/1.37/jmh-core-1.37.jar)
+WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
+WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
+# Warmup Iteration   1: 36.411 ms/op
+Iteration   1: 20.730 ms/op
+                 gc.alloc.rate:      0.005 MB/sec
+                 gc.alloc.rate.norm: 120.151 B/op
+                 gc.count:           ≈ 0 counts
+
+Iteration   2: 18.283 ms/op
+                 gc.alloc.rate:      0.006 MB/sec
+                 gc.alloc.rate.norm: 107.661 B/op
+                 gc.count:           ≈ 0 counts
+
+
+
+Result "valhalla.jmh.E6AgetProbe.cljTypedArgbValue":
+  19.507 ms/op
+
+Secondary result "valhalla.jmh.E6AgetProbe.cljTypedArgbValue:gc.alloc.rate":
+  0.006 MB/sec
+
+Secondary result "valhalla.jmh.E6AgetProbe.cljTypedArgbValue:gc.alloc.rate.norm":
+  113.906 B/op
+
+Secondary result "valhalla.jmh.E6AgetProbe.cljTypedArgbValue:gc.count":
+  ≈ 0 counts
+
+
+# JMH version: 1.37
+# VM version: JDK 28-ea, OpenJDK 64-Bit Server VM, 28-ea+19-1485
+# VM invoker: /Users/genekim/.sdkman/candidates/java/28.0.0.0+ea.19-open/bin/java
+# VM options: --enable-preview -Dclojure.compiler.direct-linking=true -Xms2g -Xmx2g
+# Blackhole mode: compiler (auto-detected, use -Djmh.blackhole.autoDetect=false to disable)
+# Warmup: 1 iterations, 1 s each
+# Measurement: 2 iterations, 1 s each
+# Timeout: 10 min per iteration
+# Threads: 1 thread, will synchronize iterations
+# Benchmark mode: Average time, time/op
+# Benchmark: valhalla.jmh.E6AgetProbe.cljTypedAtValue
+
+# Run progress: 50.00% complete, ETA 00:00:35
+# Fork: 1 of 1
+WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:/Users/genekim/.m2/repository/org/openjdk/jmh/jmh-core/1.37/jmh-core-1.37.jar)
+WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
+WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
+# Warmup Iteration   1: 20.857 ms/op
+Iteration   1: 26.416 ms/op
+                 gc.alloc.rate:      0.005 MB/sec
+                 gc.alloc.rate.norm: 151.619 B/op
+                 gc.count:           ≈ 0 counts
+
+Iteration   2: 100.920 ms/op
+                 gc.alloc.rate:      0.005 MB/sec
+                 gc.alloc.rate.norm: 526.667 B/op
+                 gc.count:           ≈ 0 counts
+
+
+
+Result "valhalla.jmh.E6AgetProbe.cljTypedAtValue":
+  63.668 ms/op
+
+Secondary result "valhalla.jmh.E6AgetProbe.cljTypedAtValue:gc.alloc.rate":
+  0.005 MB/sec
+
+Secondary result "valhalla.jmh.E6AgetProbe.cljTypedAtValue:gc.alloc.rate.norm":
+  339.143 B/op
+
+Secondary result "valhalla.jmh.E6AgetProbe.cljTypedAtValue:gc.count":
+  ≈ 0 counts
+
+
+# JMH version: 1.37
+# VM version: JDK 28-ea, OpenJDK 64-Bit Server VM, 28-ea+19-1485
+# VM invoker: /Users/genekim/.sdkman/candidates/java/28.0.0.0+ea.19-open/bin/java
+# VM options: --enable-preview -Dclojure.compiler.direct-linking=true -Xms2g -Xmx2g
+# Blackhole mode: compiler (auto-detected, use -Djmh.blackhole.autoDetect=false to disable)
+# Warmup: 1 iterations, 1 s each
+# Measurement: 2 iterations, 1 s each
+# Timeout: 10 min per iteration
+# Threads: 1 thread, will synchronize iterations
+# Benchmark mode: Average time, time/op
+# Benchmark: valhalla.jmh.E6AgetProbe.javaIdentity
+
+# Run progress: 66.67% complete, ETA 00:00:21
+# Fork: 1 of 1
+WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:/Users/genekim/.m2/repository/org/openjdk/jmh/jmh-core/1.37/jmh-core-1.37.jar)
+WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
+WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
+# Warmup Iteration   1: 126.468 ms/op
+Iteration   1: 107.981 ms/op
+                 gc.alloc.rate:      0.005 MB/sec
+                 gc.alloc.rate.norm: 633.600 B/op
+                 gc.count:           ≈ 0 counts
+
+Iteration   2: 44.199 ms/op
+                 gc.alloc.rate:      0.006 MB/sec
+                 gc.alloc.rate.norm: 263.333 B/op
+                 gc.count:           ≈ 0 counts
+
+
+
+Result "valhalla.jmh.E6AgetProbe.javaIdentity":
+  76.090 ms/op
+
+Secondary result "valhalla.jmh.E6AgetProbe.javaIdentity:gc.alloc.rate":
+  0.006 MB/sec
+
+Secondary result "valhalla.jmh.E6AgetProbe.javaIdentity:gc.alloc.rate.norm":
+  448.467 B/op
+
+Secondary result "valhalla.jmh.E6AgetProbe.javaIdentity:gc.count":
+  ≈ 0 counts
+
+
+# JMH version: 1.37
+# VM version: JDK 28-ea, OpenJDK 64-Bit Server VM, 28-ea+19-1485
+# VM invoker: /Users/genekim/.sdkman/candidates/java/28.0.0.0+ea.19-open/bin/java
+# VM options: --enable-preview -Dclojure.compiler.direct-linking=true -Xms2g -Xmx2g
+# Blackhole mode: compiler (auto-detected, use -Djmh.blackhole.autoDetect=false to disable)
+# Warmup: 1 iterations, 1 s each
+# Measurement: 2 iterations, 1 s each
+# Timeout: 10 min per iteration
+# Threads: 1 thread, will synchronize iterations
+# Benchmark mode: Average time, time/op
+# Benchmark: valhalla.jmh.E6AgetProbe.javaValue
+
+# Run progress: 83.33% complete, ETA 00:00:11
+# Fork: 1 of 1
+WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:/Users/genekim/.m2/repository/org/openjdk/jmh/jmh-core/1.37/jmh-core-1.37.jar)
+WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
+WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
+# Warmup Iteration   1: 13.431 ms/op
+Iteration   1: 16.110 ms/op
+                 gc.alloc.rate:      0.006 MB/sec
+                 gc.alloc.rate.norm: 94.567 B/op
+                 gc.count:           ≈ 0 counts
+
+Iteration   2: 19.136 ms/op
+                 gc.alloc.rate:      0.006 MB/sec
+                 gc.alloc.rate.norm: 113.429 B/op
+                 gc.count:           ≈ 0 counts
+
+
+
+Result "valhalla.jmh.E6AgetProbe.javaValue":
+  17.623 ms/op
+
+Secondary result "valhalla.jmh.E6AgetProbe.javaValue:gc.alloc.rate":
+  0.006 MB/sec
+
+Secondary result "valhalla.jmh.E6AgetProbe.javaValue:gc.alloc.rate.norm":
+  103.998 B/op
+
+Secondary result "valhalla.jmh.E6AgetProbe.javaValue:gc.count":
+  ≈ 0 counts
+
+
+# Run complete. Total time: 00:01:03
+
+REMEMBER: The numbers below are just data. To gain reusable insights, you need to follow up on
+why the numbers are the way they are. Use profilers (see -prof, -lprof), design factorial
+experiments, perform baseline and negative tests that provide experimental control, make sure
+the benchmarking environment is safe on JVM/OS/HW level, ask for reviews from the domain experts.
+Do not assume the numbers tell you what you want them to tell.
+
+NOTE: Current JVM experimentally supports Compiler Blackholes, and they are in use. Please exercise
+extra caution when trusting the results, look into the generated code to check the benchmark still
+works, and factor in a small probability of new VM bugs. Additionally, while comparisons between
+different JVMs are already problematic, the performance difference caused by different Blackhole
+modes can be very significant. Please make sure you use the consistent Blackhole mode for comparisons.
+
+Benchmark                                         Mode  Cnt    Score   Error   Units
+E6AgetProbe.cljAgetIdentity                       avgt    2   21.869           ms/op
+E6AgetProbe.cljAgetIdentity:gc.alloc.rate         avgt    2    0.006          MB/sec
+E6AgetProbe.cljAgetIdentity:gc.alloc.rate.norm    avgt    2  128.170            B/op
+E6AgetProbe.cljAgetIdentity:gc.count              avgt    2      ≈ 0          counts
+E6AgetProbe.cljAgetValue                          avgt    2   11.592           ms/op
+E6AgetProbe.cljAgetValue:gc.alloc.rate            avgt    2    0.006          MB/sec
+E6AgetProbe.cljAgetValue:gc.alloc.rate.norm       avgt    2   68.590            B/op
+E6AgetProbe.cljAgetValue:gc.count                 avgt    2      ≈ 0          counts
+E6AgetProbe.cljTypedArgbValue                     avgt    2   19.507           ms/op
+E6AgetProbe.cljTypedArgbValue:gc.alloc.rate       avgt    2    0.006          MB/sec
+E6AgetProbe.cljTypedArgbValue:gc.alloc.rate.norm  avgt    2  113.906            B/op
+E6AgetProbe.cljTypedArgbValue:gc.count            avgt    2      ≈ 0          counts
+E6AgetProbe.cljTypedAtValue                       avgt    2   63.668           ms/op
+E6AgetProbe.cljTypedAtValue:gc.alloc.rate         avgt    2    0.005          MB/sec
+E6AgetProbe.cljTypedAtValue:gc.alloc.rate.norm    avgt    2  339.143            B/op
+E6AgetProbe.cljTypedAtValue:gc.count              avgt    2      ≈ 0          counts
+E6AgetProbe.javaIdentity                          avgt    2   76.090           ms/op
+E6AgetProbe.javaIdentity:gc.alloc.rate            avgt    2    0.006          MB/sec
+E6AgetProbe.javaIdentity:gc.alloc.rate.norm       avgt    2  448.467            B/op
+E6AgetProbe.javaIdentity:gc.count                 avgt    2      ≈ 0          counts
+E6AgetProbe.javaValue                             avgt    2   17.623           ms/op
+E6AgetProbe.javaValue:gc.alloc.rate               avgt    2    0.006          MB/sec
+E6AgetProbe.javaValue:gc.alloc.rate.norm          avgt    2  103.998            B/op
+E6AgetProbe.javaValue:gc.count                    avgt    2      ≈ 0          counts
+
+Benchmark result is saved to /Users/genekim/src.local/valhalla-test/results/jmh/MacBook-Air-67-smoke-2026-10-15.json

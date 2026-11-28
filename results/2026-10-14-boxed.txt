@@ -1,0 +1,36 @@
+java 28-ea | --enable-preview false | Long value class? false
+reduce + (map inc range)          16.93 ms      60.2 MB
+transduce map inc +                5.20 ms      32.0 MB
+reduce double acc (fn)             5.75 ms      16.0 MB
+apply + (map * ds ds)             50.66 ms     240.0 MB
+frequencies mod 1000              58.64 ms      39.8 MB
+update map fnil + (100 keys)      59.29 ms     318.9 MB
+sort-by - (boxed compare)          7.72 ms      44.0 MB
+boxed loop acc (Object)            1.41 ms      16.0 MB
+java 28-ea | --enable-preview true | Long value class? true
+reduce + (map inc range)          12.85 ms      60.2 MB
+transduce map inc +                9.11 ms      32.0 MB
+reduce double acc (fn)            11.00 ms      16.0 MB
+apply + (map * ds ds)             55.95 ms     240.0 MB
+frequencies mod 1000              58.31 ms      39.8 MB
+update map fnil + (100 keys)      73.55 ms     318.9 MB
+sort-by - (boxed compare)         11.51 ms      37.6 MB
+boxed loop acc (Object)            3.84 ms      16.0 MB
+java 28-ea | --enable-preview false | Long value class? false
+reduce + (map inc range)          13.20 ms      59.7 MB
+transduce map inc +                9.79 ms      32.0 MB
+reduce double acc (fn)            10.84 ms      16.0 MB
+apply + (map * ds ds)             50.63 ms     240.0 MB
+frequencies mod 1000              56.99 ms      39.3 MB
+update map fnil + (100 keys)      51.88 ms     318.9 MB
+sort-by - (boxed compare)          7.13 ms      44.0 MB
+boxed loop acc (Object)            1.54 ms      16.0 MB
+java 28-ea | --enable-preview true | Long value class? true
+reduce + (map inc range)          10.33 ms      60.2 MB
+transduce map inc +                5.04 ms      32.0 MB
+reduce double acc (fn)             3.94 ms      16.0 MB
+apply + (map * ds ds)             45.90 ms     240.0 MB
+frequencies mod 1000              93.36 ms      39.8 MB
+update map fnil + (100 keys)      62.42 ms     318.9 MB
+sort-by - (boxed compare)          6.86 ms      37.6 MB
+boxed loop acc (Object)            3.14 ms      16.0 MB

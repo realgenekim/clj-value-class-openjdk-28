@@ -1,0 +1,16 @@
+java 28-ea | particles 150000 | 300 frames/mode | substeps 8 | drag 0.15
+mode        ms/frame   sim fps    eaten
+identity       5.847       171      437
+value          5.885       170      437
+arrays         6.450       155      437
+naive         18.009        56      437
+id-carry      30.820        32      437
+val-carry     16.019        62      437
+java 28-ea | particles 150000 | 300 frames/mode | substeps 8 | drag 0.15
+mode        ms/frame   sim fps    eaten
+identity       6.487       154      437
+value          6.883       145      437
+arrays         6.666       150      437
+naive         20.271        49      437
+id-carry      33.039        30      437
+val-carry     16.136        62      437

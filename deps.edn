@@ -1,0 +1,16 @@
+{:paths ["src"]
+ :deps {org.clojure/clojure {:mvn/version "1.12.1"}}
+ :aliases
+ {:valhalla {:jvm-opts ["--enable-preview"
+                        "-Dclojure.compiler.direct-linking=true"
+                        "-Xms2g" "-Xmx2g"]}
+  :test {:extra-paths ["test"]}   ; ./run28 -M:valhalla:test -e "(require 'valhalla.sand-test) (clojure.test/run-tests 'valhalla.sand-test)"
+  :nopreview {:jvm-opts ["-Dclojure.compiler.direct-linking=true"
+                         "-Xms2g" "-Xmx2g"]}
+  ;; JMH harness (bench/). Classpath for bench/run-jmh.sh; see bench/README.md.
+  :jmh {:extra-paths ["bench/clj" "bench/target/classes"]
+        :extra-deps {org.openjdk.jmh/jmh-core {:mvn/version "1.37"}
+                     org.openjdk.jmh/jmh-generator-annprocess {:mvn/version "1.37"}
+                     org.clojure/data.json {:mvn/version "2.5.2"}}}
+  :nrepl {:extra-deps {nrepl/nrepl {:mvn/version "1.3.1"}}
+          :main-opts ["-m" "nrepl.cmdline" "--port" "7801"]}}}

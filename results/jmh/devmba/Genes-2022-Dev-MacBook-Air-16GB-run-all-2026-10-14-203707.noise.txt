@@ -1,0 +1,702 @@
+== 20:37:07 load 1.18 1.24 1.28
+Note: No thermal warning level has been recorded
+Note: No performance warning level has been recorded
+== 20:37:37 load 1.63 1.35 1.32
+Note: No thermal warning level has been recorded
+Note: No performance warning level has been recorded
+== 20:38:07 load 1.91 1.44 1.35
+Note: No thermal warning level has been recorded
+Note: No performance warning level has been recorded
+== 20:38:37 load 2.06 1.53 1.39
+Note: No thermal warning level has been recorded
+Note: No performance warning level has been recorded
+== 20:39:07 load 2.14 1.60 1.42
+Note: No thermal warning level has been recorded
+Note: No performance warning level has been recorded
+== 20:39:37 load 2.08 1.64 1.44
+Note: No thermal warning level has been recorded
+Note: No performance warning level has been recorded
+== 20:40:07 load 1.85 1.62 1.44
+Note: No thermal warning level has been recorded
+Note: No performance warning level has been recorded
+== 20:40:37 load 1.92 1.66 1.45
+Note: No thermal warning level has been recorded
+Note: No performance warning level has been recorded
+== 20:41:07 load 2.27 1.77 1.50
+Note: No thermal warning level has been recorded
+Note: No performance warning level has been recorded
+== 20:41:37 load 2.12 1.77 1.51
+Note: No thermal warning level has been recorded
+Note: No performance warning level has been recorded
+== 20:42:07 load 2.01 1.77 1.52
+Note: No thermal warning level has been recorded
+Note: No performance warning level has been recorded
+== 20:42:37 load 1.93 1.78 1.53
+Note: No thermal warning level has been recorded
+Note: No performance warning level has been recorded
+== 20:43:07 load 1.96 1.80 1.54
+Note: No thermal warning level has been recorded
+Note: No performance warning level has been recorded
+== 20:43:37 load 1.96 1.82 1.56
+Note: No thermal warning level has been recorded
+Note: No performance warning level has been recorded
+== 20:44:07 load 1.89 1.82 1.56
+Note: No thermal warning level has been recorded
+Note: No performance warning level has been recorded
+== 20:44:37 load 1.72 1.78 1.56
+Note: No thermal warning level has been recorded
+Note: No performance warning level has been recorded
+== 20:45:07 load 1.77 1.79 1.57
+Note: No thermal warning level has been recorded
+Note: No performance warning level has been recorded
+== 20:45:37 load 1.87 1.81 1.58
+Note: No thermal warning level has been recorded
+Note: No performance warning level has been recorded
+== 20:46:07 load 1.99 1.84 1.60
+Note: No thermal warning level has been recorded
+Note: No performance warning level has been recorded
+== 20:46:37 load 1.89 1.82 1.60
+Note: No thermal warning level has been recorded
+Note: No performance warning level has been recorded
+== 20:47:08 load 1.86 1.82 1.61
+Note: No thermal warning level has been recorded
+Note: No performance warning level has been recorded
+== 20:47:38 load 1.83 1.82 1.61
+Note: No thermal warning level has been recorded
+Note: No performance warning level has been recorded
+== 20:48:08 load 1.83 1.82 1.62
+Note: No thermal warning level has been recorded
+Note: No performance warning level has been recorded
+== 20:48:38 load 1.83 1.82 1.63
+Note: No thermal warning level has been recorded
+Note: No performance warning level has been recorded
+== 20:49:08 load 1.79 1.81 1.63
+Note: No thermal warning level has been recorded
+Note: No performance warning level has been recorded
+== 20:49:38 load 1.81 1.81 1.63
+Note: No thermal warning level has been recorded
+Note: No performance warning level has been recorded
+== 20:50:08 load 2.04 1.86 1.65
+Note: No thermal warning level has been recorded
+Note: No performance warning level has been recorded
+== 20:50:38 load 2.02 1.87 1.67
+Note: No thermal warning level has been recorded
+Note: No performance warning level has been recorded
+== 20:51:08 load 2.14 1.91 1.69
+Note: No thermal warning level has been recorded
+Note: No performance warning level has been recorded
+== 20:51:38 load 1.84 1.85 1.67
+Note: No thermal warning level has been recorded
+Note: No performance warning level has been recorded
+== 20:52:08 load 1.89 1.86 1.68
+Note: No thermal warning level has been recorded
+Note: No performance warning level has been recorded
+== 20:52:38 load 1.93 1.88 1.69
+Note: No thermal warning level has been recorded
+Note: No performance warning level has been recorded
+== 20:53:08 load 1.93 1.89 1.70
+Note: No thermal warning level has been recorded
+Note: No performance warning level has been recorded
+== 20:53:38 load 1.96 1.89 1.71
+Note: No thermal warning level has been recorded
+Note: No performance warning level has been recorded
+== 20:54:08 load 1.91 1.89 1.71
+Note: No thermal warning level has been recorded
+Note: No performance warning level has been recorded
+== 20:54:38 load 1.81 1.86 1.71
+Note: No thermal warning level has been recorded
+Note: No performance warning level has been recorded
+== 20:55:08 load 1.98 1.89 1.72
+Note: No thermal warning level has been recorded
+Note: No performance warning level has been recorded
+== 20:55:38 load 1.74 1.84 1.71
+Note: No thermal warning level has been recorded
+Note: No performance warning level has been recorded
+== 20:56:08 load 1.77 1.84 1.71
+Note: No thermal warning level has been recorded
+Note: No performance warning level has been recorded
+== 20:56:38 load 1.97 1.87 1.72
+Note: No thermal warning level has been recorded
+Note: No performance warning level has been recorded
+== 20:57:08 load 1.85 1.85 1.72
+Note: No thermal warning level has been recorded
+Note: No performance warning level has been recorded
+== 20:57:38 load 2.01 1.88 1.74
+Note: No thermal warning level has been recorded
+Note: No performance warning level has been recorded
+== 20:58:08 load 1.99 1.89 1.74
+Note: No thermal warning level has been recorded
+Note: No performance warning level has been recorded
+== 20:58:38 load 2.44 2.00 1.79
+Note: No thermal warning level has been recorded
+Note: No performance warning level has been recorded
+== 20:59:08 load 2.42 2.03 1.81
+Note: No thermal warning level has been recorded
+Note: No performance warning level has been recorded
+== 20:59:38 load 2.35 2.05 1.82
+Note: No thermal warning level has been recorded
+Note: No performance warning level has been recorded
+== 21:00:08 load 2.18 2.05 1.83
+Note: No thermal warning level has been recorded
+Note: No performance warning level has been recorded
+== 21:00:38 load 2.06 2.03 1.83
+Note: No thermal warning level has been recorded
+Note: No performance warning level has been recorded
+== 21:01:08 load 1.96 2.01 1.83
+Note: No thermal warning level has been recorded
+Note: No performance warning level has been recorded
+== 21:01:38 load 1.90 1.99 1.83
+Note: No thermal warning level has been recorded
+Note: No performance warning level has been recorded
+== 21:02:08 load 1.81 1.96 1.82
+Note: No thermal warning level has been recorded
+Note: No performance warning level has been recorded
+== 21:02:38 load 1.87 1.96 1.83
+Note: No thermal warning level has been recorded
+Note: No performance warning level has been recorded
+== 21:03:08 load 1.93 1.96 1.83
+Note: No thermal warning level has been recorded
+Note: No performance warning level has been recorded
+== 21:03:39 load 1.88 1.95 1.83
+Note: No thermal warning level has been recorded
+Note: No performance warning level has been recorded
+== 21:04:09 load 2.08 1.98 1.85
+Note: No thermal warning level has been recorded
+Note: No performance warning level has been recorded
+== 21:04:39 load 2.01 1.98 1.85
+Note: No thermal warning level has been recorded
+Note: No performance warning level has been recorded
+== 21:05:09 load 2.01 1.98 1.85
+Note: No thermal warning level has been recorded
+Note: No performance warning level has been recorded
+== 21:05:39 load 1.72 1.92 1.83
+Note: No thermal warning level has been recorded
+Note: No performance warning level has been recorded
+== 21:06:09 load 1.75 1.91 1.83
+Note: No thermal warning level has been recorded
+Note: No performance warning level has been recorded
+== 21:06:39 load 1.85 1.92 1.83
+Note: No thermal warning level has been recorded
+Note: No performance warning level has been recorded
+== 21:07:09 load 1.84 1.91 1.83
+Note: No thermal warning level has been recorded
+Note: No performance warning level has been recorded
+== 21:07:39 load 1.99 1.93 1.84
+Note: No thermal warning level has been recorded
+Note: No performance warning level has been recorded
+== 21:08:09 load 1.99 1.94 1.85
+Note: No thermal warning level has been recorded
+Note: No performance warning level has been recorded
+== 21:08:39 load 1.80 1.89 1.83
+Note: No thermal warning level has been recorded
+Note: No performance warning level has been recorded
+== 21:09:09 load 1.72 1.87 1.82
+Note: No thermal warning level has been recorded
+Note: No performance warning level has been recorded
+== 21:09:39 load 1.71 1.85 1.82
+Note: No thermal warning level has been recorded
+Note: No performance warning level has been recorded
+== 21:10:09 load 1.82 1.86 1.82
+Note: No thermal warning level has been recorded
+Note: No performance warning level has been recorded
+== 21:10:39 load 1.76 1.84 1.82
+Note: No thermal warning level has been recorded
+Note: No performance warning level has been recorded
+== 21:11:09 load 1.85 1.86 1.82
+Note: No thermal warning level has been recorded
+Note: No performance warning level has been recorded
+== 21:11:39 load 1.71 1.82 1.81
+Note: No thermal warning level has been recorded
+Note: No performance warning level has been recorded
+== 21:12:09 load 1.64 1.79 1.80
+Note: No thermal warning level has been recorded
+Note: No performance warning level has been recorded
+== 21:12:39 load 1.76 1.80 1.81
+Note: No thermal warning level has been recorded
+Note: No performance warning level has been recorded
+== 21:13:09 load 1.79 1.81 1.81
+Note: No thermal warning level has been recorded
+Note: No performance warning level has been recorded
+== 21:13:39 load 1.79 1.81 1.81
+Note: No thermal warning level has been recorded
+Note: No performance warning level has been recorded
+== 21:14:09 load 1.66 1.77 1.79
+Note: No thermal warning level has been recorded
+Note: No performance warning level has been recorded
+== 21:14:39 load 1.66 1.76 1.79
+Note: No thermal warning level has been recorded
+Note: No performance warning level has been recorded
+== 21:15:09 load 1.67 1.75 1.78
+Note: No thermal warning level has been recorded
+Note: No performance warning level has been recorded
+== 21:15:39 load 1.88 1.79 1.79
+Note: No thermal warning level has been recorded
+Note: No performance warning level has been recorded
+== 21:16:09 load 1.90 1.81 1.80
+Note: No thermal warning level has been recorded
+Note: No performance warning level has been recorded
+== 21:16:39 load 1.89 1.81 1.80
+Note: No thermal warning level has been recorded
+Note: No performance warning level has been recorded
+== 21:17:09 load 1.93 1.83 1.81
+Note: No thermal warning level has been recorded
+Note: No performance warning level has been recorded
+== 21:17:39 load 2.04 1.86 1.82
+Note: No thermal warning level has been recorded
+Note: No performance warning level has been recorded
+== 21:18:09 load 2.08 1.89 1.83
+Note: No thermal warning level has been recorded
+Note: No performance warning level has been recorded
+== 21:18:39 load 1.97 1.88 1.83
+Note: No thermal warning level has been recorded
+Note: No performance warning level has been recorded
+== 21:19:09 load 1.93 1.88 1.83
+Note: No thermal warning level has been recorded
+Note: No performance warning level has been recorded
+== 21:19:39 load 1.81 1.85 1.82
+Note: No thermal warning level has been recorded
+Note: No performance warning level has been recorded
+== 21:20:09 load 1.75 1.83 1.82
+Note: No thermal warning level has been recorded
+Note: No performance warning level has been recorded
+== 21:20:39 load 1.83 1.85 1.82
+Note: No thermal warning level has been recorded
+Note: No performance warning level has been recorded
+== 21:21:10 load 1.89 1.86 1.83
+Note: No thermal warning level has been recorded
+Note: No performance warning level has been recorded
+== 21:21:40 load 1.74 1.82 1.82
+Note: No thermal warning level has been recorded
+Note: No performance warning level has been recorded
+== 21:22:10 load 1.78 1.82 1.82
+Note: No thermal warning level has been recorded
+Note: No performance warning level has been recorded
+== 21:22:40 load 1.85 1.84 1.82
+Note: No thermal warning level has been recorded
+Note: No performance warning level has been recorded
+== 21:23:10 load 1.90 1.85 1.83
+Note: No thermal warning level has been recorded
+Note: No performance warning level has been recorded
+== 21:23:40 load 1.80 1.83 1.82
+Note: No thermal warning level has been recorded
+Note: No performance warning level has been recorded
+== 21:24:10 load 1.88 1.85 1.83
+Note: No thermal warning level has been recorded
+Note: No performance warning level has been recorded
+== 21:24:40 load 1.72 1.81 1.82
+Note: No thermal warning level has been recorded
+Note: No performance warning level has been recorded
+== 21:25:10 load 1.76 1.81 1.82
+Note: No thermal warning level has been recorded
+Note: No performance warning level has been recorded
+== 21:25:40 load 1.94 1.85 1.83
+Note: No thermal warning level has been recorded
+Note: No performance warning level has been recorded
+== 21:26:10 load 1.77 1.81 1.82
+Note: No thermal warning level has been recorded
+Note: No performance warning level has been recorded
+== 21:26:40 load 1.78 1.81 1.82
+Note: No thermal warning level has been recorded
+Note: No performance warning level has been recorded
+== 21:27:10 load 1.73 1.80 1.81
+Note: No thermal warning level has been recorded
+Note: No performance warning level has been recorded
+== 21:27:40 load 1.69 1.78 1.80
+Note: No thermal warning level has been recorded
+Note: No performance warning level has been recorded
+== 21:28:10 load 1.81 1.80 1.81
+Note: No thermal warning level has been recorded
+Note: No performance warning level has been recorded
+== 21:28:40 load 1.77 1.79 1.80
+Note: No thermal warning level has been recorded
+Note: No performance warning level has been recorded
+== 21:29:10 load 1.81 1.79 1.80
+Note: No thermal warning level has been recorded
+Note: No performance warning level has been recorded
+== 21:29:40 load 1.97 1.83 1.82
+Note: No thermal warning level has been recorded
+Note: No performance warning level has been recorded
+== 21:30:10 load 1.86 1.81 1.81
+Note: No thermal warning level has been recorded
+Note: No performance warning level has been recorded
+== 21:30:40 load 1.79 1.80 1.80
+Note: No thermal warning level has been recorded
+Note: No performance warning level has been recorded
+== 21:31:10 load 1.81 1.80 1.80
+Note: No thermal warning level has been recorded
+Note: No performance warning level has been recorded
+== 21:31:40 load 1.90 1.82 1.81
+Note: No thermal warning level has been recorded
+Note: No performance warning level has been recorded
+== 21:32:10 load 1.94 1.83 1.82
+Note: No thermal warning level has been recorded
+Note: No performance warning level has been recorded
+== 21:32:40 load 2.01 1.86 1.83
+Note: No thermal warning level has been recorded
+Note: No performance warning level has been recorded
+== 21:33:10 load 1.94 1.86 1.83
+Note: No thermal warning level has been recorded
+Note: No performance warning level has been recorded
+== 21:33:40 load 1.82 1.84 1.82
+Note: No thermal warning level has been recorded
+Note: No performance warning level has been recorded
+== 21:34:10 load 1.86 1.85 1.83
+Note: No thermal warning level has been recorded
+Note: No performance warning level has been recorded
+== 21:34:40 load 1.73 1.81 1.82
+Note: No thermal warning level has been recorded
+Note: No performance warning level has been recorded
+== 21:35:10 load 1.68 1.80 1.81
+Note: No thermal warning level has been recorded
+Note: No performance warning level has been recorded
+== 21:35:40 load 1.91 1.83 1.82
+Note: No thermal warning level has been recorded
+Note: No performance warning level has been recorded
+== 21:36:10 load 1.73 1.80 1.81
+Note: No thermal warning level has been recorded
+Note: No performance warning level has been recorded
+== 21:36:40 load 1.81 1.80 1.81
+Note: No thermal warning level has been recorded
+Note: No performance warning level has been recorded
+== 21:37:10 load 1.75 1.79 1.80
+Note: No thermal warning level has been recorded
+Note: No performance warning level has been recorded
+== 21:37:40 load 1.79 1.79 1.80
+Note: No thermal warning level has been recorded
+Note: No performance warning level has been recorded
+== 21:38:10 load 1.80 1.79 1.80
+Note: No thermal warning level has been recorded
+Note: No performance warning level has been recorded
+== 21:38:41 load 1.94 1.83 1.82
+Note: No thermal warning level has been recorded
+Note: No performance warning level has been recorded
+== 21:39:11 load 1.96 1.84 1.82
+Note: No thermal warning level has been recorded
+Note: No performance warning level has been recorded
+== 21:39:41 load 1.97 1.85 1.83
+Note: No thermal warning level has been recorded
+Note: No performance warning level has been recorded
+== 21:40:11 load 1.91 1.85 1.83
+Note: No thermal warning level has been recorded
+Note: No performance warning level has been recorded
+== 21:40:41 load 1.76 1.82 1.82
+Note: No thermal warning level has been recorded
+Note: No performance warning level has been recorded
+== 21:41:11 load 1.82 1.83 1.82
+Note: No thermal warning level has been recorded
+Note: No performance warning level has been recorded
+== 21:41:41 load 1.82 1.83 1.82
+Note: No thermal warning level has been recorded
+Note: No performance warning level has been recorded
+== 21:42:11 load 1.96 1.86 1.83
+Note: No thermal warning level has been recorded
+Note: No performance warning level has been recorded
+== 21:42:41 load 1.91 1.86 1.83
+Note: No thermal warning level has been recorded
+Note: No performance warning level has been recorded
+== 21:43:11 load 1.95 1.87 1.84
+Note: No thermal warning level has been recorded
+Note: No performance warning level has been recorded
+== 21:43:41 load 1.83 1.85 1.83
+Note: No thermal warning level has been recorded
+Note: No performance warning level has been recorded
+== 21:44:11 load 1.76 1.83 1.82
+Note: No thermal warning level has been recorded
+Note: No performance warning level has been recorded
+== 21:44:41 load 1.78 1.83 1.82
+Note: No thermal warning level has been recorded
+Note: No performance warning level has been recorded
+== 21:45:11 load 1.80 1.83 1.82
+Note: No thermal warning level has been recorded
+Note: No performance warning level has been recorded
+== 21:45:41 load 2.03 1.87 1.84
+Note: No thermal warning level has been recorded
+Note: No performance warning level has been recorded
+== 21:46:11 load 1.97 1.87 1.84
+Note: No thermal warning level has been recorded
+Note: No performance warning level has been recorded
+== 21:46:41 load 1.79 1.83 1.82
+Note: No thermal warning level has been recorded
+Note: No performance warning level has been recorded
+== 21:47:11 load 1.69 1.80 1.81
+Note: No thermal warning level has been recorded
+Note: No performance warning level has been recorded
+== 21:47:41 load 1.89 1.83 1.82
+Note: No thermal warning level has been recorded
+Note: No performance warning level has been recorded
+== 21:48:11 load 1.79 1.82 1.82
+Note: No thermal warning level has been recorded
+Note: No performance warning level has been recorded
+== 21:48:41 load 1.87 1.83 1.82
+Note: No thermal warning level has been recorded
+Note: No performance warning level has been recorded
+== 21:49:11 load 1.79 1.81 1.82
+Note: No thermal warning level has been recorded
+Note: No performance warning level has been recorded
+== 21:49:41 load 1.82 1.82 1.82
+Note: No thermal warning level has been recorded
+Note: No performance warning level has been recorded
+== 21:50:11 load 1.81 1.82 1.82
+Note: No thermal warning level has been recorded
+Note: No performance warning level has been recorded
+== 21:50:41 load 1.71 1.79 1.81
+Note: No thermal warning level has been recorded
+Note: No performance warning level has been recorded
+== 21:51:11 load 1.69 1.77 1.80
+Note: No thermal warning level has been recorded
+Note: No performance warning level has been recorded
+== 21:51:41 load 2.05 1.86 1.83
+Note: No thermal warning level has been recorded
+Note: No performance warning level has been recorded
+== 21:52:11 load 2.18 1.91 1.85
+Note: No thermal warning level has been recorded
+Note: No performance warning level has been recorded
+== 21:52:41 load 2.05 1.90 1.85
+Note: No thermal warning level has been recorded
+Note: No performance warning level has been recorded
+== 21:53:11 load 1.91 1.88 1.84
+Note: No thermal warning level has been recorded
+Note: No performance warning level has been recorded
+== 21:53:41 load 1.81 1.86 1.83
+Note: No thermal warning level has been recorded
+Note: No performance warning level has been recorded
+== 21:54:11 load 1.75 1.84 1.83
+Note: No thermal warning level has been recorded
+Note: No performance warning level has been recorded
+== 21:54:41 load 1.89 1.87 1.83
+Note: No thermal warning level has been recorded
+Note: No performance warning level has been recorded
+== 21:55:11 load 1.87 1.86 1.83
+Note: No thermal warning level has been recorded
+Note: No performance warning level has been recorded
+== 21:55:41 load 1.97 1.89 1.84
+Note: No thermal warning level has been recorded
+Note: No performance warning level has been recorded
+== 21:56:12 load 1.98 1.90 1.85
+Note: No thermal warning level has been recorded
+Note: No performance warning level has been recorded
+== 21:56:42 load 2.10 1.94 1.86
+Note: No thermal warning level has been recorded
+Note: No performance warning level has been recorded
+== 21:57:12 load 2.06 1.94 1.86
+Note: No thermal warning level has been recorded
+Note: No performance warning level has been recorded
+== 21:57:42 load 1.94 1.92 1.85
+Note: No thermal warning level has been recorded
+Note: No performance warning level has been recorded
+== 21:58:12 load 1.90 1.91 1.85
+Note: No thermal warning level has been recorded
+Note: No performance warning level has been recorded
+== 21:58:42 load 2.07 1.95 1.87
+Note: No thermal warning level has been recorded
+Note: No performance warning level has been recorded
+== 21:59:12 load 2.00 1.94 1.86
+Note: No thermal warning level has been recorded
+Note: No performance warning level has been recorded
+== 21:59:42 load 2.16 1.97 1.88
+Note: No thermal warning level has been recorded
+Note: No performance warning level has been recorded
+== 22:00:12 load 2.03 1.96 1.87
+Note: No thermal warning level has been recorded
+Note: No performance warning level has been recorded
+== 22:00:42 load 2.02 1.96 1.88
+Note: No thermal warning level has been recorded
+Note: No performance warning level has been recorded
+== 22:01:12 load 2.00 1.96 1.88
+Note: No thermal warning level has been recorded
+Note: No performance warning level has been recorded
+== 22:01:42 load 1.88 1.93 1.87
+Note: No thermal warning level has been recorded
+Note: No performance warning level has been recorded
+== 22:02:12 load 1.80 1.91 1.86
+Note: No thermal warning level has been recorded
+Note: No performance warning level has been recorded
+== 22:02:42 load 1.88 1.92 1.87
+Note: No thermal warning level has been recorded
+Note: No performance warning level has been recorded
+== 22:03:12 load 1.86 1.91 1.86
+Note: No thermal warning level has been recorded
+Note: No performance warning level has been recorded
+== 22:03:42 load 1.92 1.91 1.87
+Note: No thermal warning level has been recorded
+Note: No performance warning level has been recorded
+== 22:04:12 load 1.83 1.89 1.86
+Note: No thermal warning level has been recorded
+Note: No performance warning level has been recorded
+== 22:04:42 load 1.83 1.88 1.85
+Note: No thermal warning level has been recorded
+Note: No performance warning level has been recorded
+== 22:05:12 load 1.83 1.88 1.85
+Note: No thermal warning level has been recorded
+Note: No performance warning level has been recorded
+== 22:05:42 load 1.83 1.87 1.85
+Note: No thermal warning level has been recorded
+Note: No performance warning level has been recorded
+== 22:06:12 load 1.70 1.83 1.83
+Note: No thermal warning level has been recorded
+Note: No performance warning level has been recorded
+== 22:06:42 load 2.04 1.90 1.85
+Note: No thermal warning level has been recorded
+Note: No performance warning level has been recorded
+== 22:07:12 load 2.02 1.91 1.86
+Note: No thermal warning level has been recorded
+Note: No performance warning level has been recorded
+== 22:07:42 load 2.01 1.91 1.86
+Note: No thermal warning level has been recorded
+Note: No performance warning level has been recorded
+== 22:08:12 load 2.00 1.92 1.86
+Note: No thermal warning level has been recorded
+Note: No performance warning level has been recorded
+== 22:08:42 load 1.86 1.89 1.85
+Note: No thermal warning level has been recorded
+Note: No performance warning level has been recorded
+== 22:09:12 load 1.80 1.87 1.85
+Note: No thermal warning level has been recorded
+Note: No performance warning level has been recorded
+== 22:09:42 load 1.88 1.88 1.85
+Note: No thermal warning level has been recorded
+Note: No performance warning level has been recorded
+== 22:10:12 load 1.92 1.89 1.85
+Note: No thermal warning level has been recorded
+Note: No performance warning level has been recorded
+== 22:10:42 load 1.81 1.87 1.84
+Note: No thermal warning level has been recorded
+Note: No performance warning level has been recorded
+== 22:11:12 load 1.82 1.87 1.84
+Note: No thermal warning level has been recorded
+Note: No performance warning level has been recorded
+== 22:11:42 load 1.78 1.85 1.83
+Note: No thermal warning level has been recorded
+Note: No performance warning level has been recorded
+== 22:12:12 load 1.79 1.84 1.83
+Note: No thermal warning level has been recorded
+Note: No performance warning level has been recorded
+== 22:12:42 load 1.66 1.81 1.82
+Note: No thermal warning level has been recorded
+Note: No performance warning level has been recorded
+== 22:13:13 load 1.80 1.83 1.82
+Note: No thermal warning level has been recorded
+Note: No performance warning level has been recorded
+== 22:13:43 load 1.87 1.84 1.83
+Note: No thermal warning level has been recorded
+Note: No performance warning level has been recorded
+== 22:14:13 load 1.92 1.85 1.83
+Note: No thermal warning level has been recorded
+Note: No performance warning level has been recorded
+== 22:14:43 load 2.17 1.91 1.86
+Note: No thermal warning level has been recorded
+Note: No performance warning level has been recorded
+== 22:15:13 load 1.99 1.89 1.85
+Note: No thermal warning level has been recorded
+Note: No performance warning level has been recorded
+== 22:15:43 load 1.98 1.90 1.85
+Note: No thermal warning level has been recorded
+Note: No performance warning level has been recorded
+== 22:16:13 load 2.04 1.92 1.86
+Note: No thermal warning level has been recorded
+Note: No performance warning level has been recorded
+== 22:16:43 load 2.14 1.96 1.87
+Note: No thermal warning level has been recorded
+Note: No performance warning level has been recorded
+== 22:17:13 load 1.93 1.93 1.86
+Note: No thermal warning level has been recorded
+Note: No performance warning level has been recorded
+== 22:17:43 load 1.76 1.89 1.85
+Note: No thermal warning level has been recorded
+Note: No performance warning level has been recorded
+== 22:18:13 load 1.80 1.88 1.85
+Note: No thermal warning level has been recorded
+Note: No performance warning level has been recorded
+== 22:18:43 load 1.86 1.89 1.85
+Note: No thermal warning level has been recorded
+Note: No performance warning level has been recorded
+== 22:19:13 load 1.86 1.88 1.85
+Note: No thermal warning level has been recorded
+Note: No performance warning level has been recorded
+== 22:19:43 load 2.00 1.91 1.86
+Note: No thermal warning level has been recorded
+Note: No performance warning level has been recorded
+== 22:20:13 load 2.24 1.98 1.88
+Note: No thermal warning level has been recorded
+Note: No performance warning level has been recorded
+== 22:20:43 load 1.94 1.93 1.87
+Note: No thermal warning level has been recorded
+Note: No performance warning level has been recorded
+== 22:21:13 load 1.97 1.94 1.87
+Note: No thermal warning level has been recorded
+Note: No performance warning level has been recorded
+== 22:21:43 load 1.85 1.91 1.86
+Note: No thermal warning level has been recorded
+Note: No performance warning level has been recorded
+== 22:22:13 load 1.86 1.90 1.86
+Note: No thermal warning level has been recorded
+Note: No performance warning level has been recorded
+== 22:22:43 load 1.91 1.91 1.86
+Note: No thermal warning level has been recorded
+Note: No performance warning level has been recorded
+== 22:23:13 load 2.38 2.00 1.89
+Note: No thermal warning level has been recorded
+Note: No performance warning level has been recorded
+== 22:23:43 load 2.23 2.00 1.90
+Note: No thermal warning level has been recorded
+Note: No performance warning level has been recorded
+== 22:24:13 load 2.15 2.00 1.90
+Note: No thermal warning level has been recorded
+Note: No performance warning level has been recorded
+== 22:24:43 load 2.18 2.02 1.91
+Note: No thermal warning level has been recorded
+Note: No performance warning level has been recorded
+== 22:25:13 load 2.16 2.03 1.92
+Note: No thermal warning level has been recorded
+Note: No performance warning level has been recorded
+== 22:25:43 load 2.18 2.04 1.92
+Note: No thermal warning level has been recorded
+Note: No performance warning level has been recorded
+== 22:26:13 load 1.99 2.00 1.91
+Note: No thermal warning level has been recorded
+Note: No performance warning level has been recorded
+== 22:26:43 load 1.93 1.99 1.91
+Note: No thermal warning level has been recorded
+Note: No performance warning level has been recorded
+== 22:27:13 load 1.95 1.99 1.91
+Note: No thermal warning level has been recorded
+Note: No performance warning level has been recorded
+== 22:27:43 load 2.13 2.02 1.93
+Note: No thermal warning level has been recorded
+Note: No performance warning level has been recorded
+== 22:28:13 load 2.24 2.05 1.94
+Note: No thermal warning level has been recorded
+Note: No performance warning level has been recorded
+== 22:28:43 load 2.15 2.04 1.94
+Note: No thermal warning level has been recorded
+Note: No performance warning level has been recorded
+== 22:29:14 load 1.97 2.01 1.93
+Note: No thermal warning level has been recorded
+Note: No performance warning level has been recorded
+== 22:29:44 load 2.03 2.02 1.93
+Note: No thermal warning level has been recorded
+Note: No performance warning level has been recorded
+== 22:30:14 load 2.02 2.02 1.93
+Note: No thermal warning level has been recorded
+Note: No performance warning level has been recorded
+== 22:30:44 load 1.95 2.00 1.93
+Note: No thermal warning level has been recorded
+Note: No performance warning level has been recorded
+== 22:31:14 load 1.91 1.98 1.92
+Note: No thermal warning level has been recorded
+Note: No performance warning level has been recorded
+== 22:31:44 load 1.88 1.97 1.92
+Note: No thermal warning level has been recorded
+Note: No performance warning level has been recorded
+== 22:32:14 load 1.77 1.94 1.91
+Note: No thermal warning level has been recorded
+Note: No performance warning level has been recorded
+== 22:32:44 load 1.86 1.94 1.91
+Note: No thermal warning level has been recorded
+Note: No performance warning level has been recorded
+== 22:33:14 load 1.78 1.91 1.90
+Note: No thermal warning level has been recorded
+Note: No performance warning level has been recorded
+== 22:33:44 load 2.13 1.97 1.92
+Note: No thermal warning level has been recorded
+Note: No performance warning level has been recorded

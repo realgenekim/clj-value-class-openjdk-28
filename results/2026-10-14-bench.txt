@@ -1,0 +1,24 @@
+java 28-ea | particles 200000 | steps 1000
+identity     1.631 ms/step     12.80 MB alloc/step  gc    39 ms  eaten 0
+value        1.499 ms/step     16.00 MB alloc/step  gc    53 ms  eaten 0
+hybrid-identity    0.698 ms/step      0.00 MB alloc/step  gc     0 ms  eaten 0
+hybrid-value    0.684 ms/step      0.00 MB alloc/step  gc     0 ms  eaten 0
+arrays       0.889 ms/step      0.00 MB alloc/step  gc     0 ms  eaten 0
+java 28-ea | particles 200000 | steps 1000
+identity     1.522 ms/step     12.80 MB alloc/step  gc    63 ms  eaten 0
+value        1.565 ms/step     16.00 MB alloc/step  gc    48 ms  eaten 0
+hybrid-identity    0.911 ms/step      0.00 MB alloc/step  gc     0 ms  eaten 0
+hybrid-value    0.772 ms/step      0.00 MB alloc/step  gc     0 ms  eaten 0
+arrays       0.665 ms/step      0.00 MB alloc/step  gc     0 ms  eaten 0
+java 28-ea | particles 200000 | steps 1000
+identity     1.326 ms/step     12.80 MB alloc/step  gc    53 ms  eaten 0
+value        1.340 ms/step     16.00 MB alloc/step  gc    38 ms  eaten 0
+hybrid-identity    0.671 ms/step      0.00 MB alloc/step  gc     0 ms  eaten 0
+hybrid-value    0.699 ms/step      0.00 MB alloc/step  gc     0 ms  eaten 0
+arrays       0.692 ms/step      0.00 MB alloc/step  gc     0 ms  eaten 0
+clj   identity 5.743 ms  value 5.810 ms  gain -1%
+clj   identity 5.490 ms  value 5.359 ms  gain +2%
+clj   identity 5.231 ms  value 5.685 ms  gain -8%
+clj   identity 5.564 ms  value 5.350 ms  gain +4%
+clj   identity 5.357 ms  value 5.484 ms  gain -2%
+clj   identity 5.212 ms  value 5.365 ms  gain -3%

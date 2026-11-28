@@ -1,0 +1,4 @@
+#!/bin/sh
+# Run clojure on the JDK 28 Valhalla EA without touching the sdkman default.
+J28="$HOME/.sdkman/candidates/java/28.0.0.0+ea.19-open"
+JAVA_HOME="$J28" PATH="$J28/bin:$PATH" exec clojure "$@"

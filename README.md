@@ -1,0 +1,140 @@
+# clj-value-class-openjdk-28: JEP 401 value classes from Clojure
+
+Can Clojure use Project Valhalla's value classes (JDK 28 preview)? **Yes.** `deftype` can't
+make them, but a ~100-line macro that emits the class with `java.lang.classfile` can. This repo
+holds the macro, a black-hole particle sim, a replication of David Simms' Devoxx 2026 benchmark,
+and notes on what Valhalla does and doesn't speed up.
+
+![Black hole sim: 150k particles in an accretion disk, rendered live from Clojure on JDK 28 EA](docs/blackhole.png)
+
+*`./run28 -M:valhalla -m valhalla.viz`: 150k particles, keys 1–6 switch identity / value / arrays / naive / identity-carry / value-carry.*
+
+## What we found
+
+All numbers are JMH: 5 forks, 99.9% CI, on two machines, x86 (AMD EPYC Genoa) and Apple M2.
+The details, error bars, and the app-mode key are in [`docs/06-jmh-results.md`](docs/06-jmh-results.md).
+
+**1. Clojure can emit real JEP 401 value classes today, with no compiler patch.**
+- `deftype` can't, because Clojure always emits Java-8 identity classes.
+- A value class in bytecode is a class file at version 72.65535, with no `ACC_IDENTITY` flag,
+  strict fields, and fields assigned before `super()`.
+- `defvalue` builds exactly that with `java.lang.classfile` in about 100 lines.
+- The JVM agrees: `isValue` is true, equal instances are `identical?`, and `locking` throws
+  `IdentityException`.
+
+**2. Valhalla removes the cost of identity only where identity was in the way.** There are two
+mechanisms:
+
+| mechanism | where it pays | measured |
+|---|---|---|
+| **Scalarization**: a value lives in registers, never on the heap | a vector carried through a `loop` (a loop phi) | **3.73× x86, 3.24× M2**; allocation 32 B → 0 per iteration |
+| **Flattening**: values stored inline in arrays | tiny values only: payload + null marker must fit one atomic 64-bit access | Java PixelCsum **1.96× x86**, 1.08× M2 |
+
+**3. A better JIT gets most of the scalarization win without Valhalla.**
+- GraalVM CE's partial escape analysis makes plain `deftype` objects as fast as value classes:
+  - accumulator: 0.98 vs 0.935 ns
+  - black-hole carry loop: 60 B/frame vs C2's 119 MB
+  - on the M2, Graal's identity version even beats the value version (92 vs 86 sim fps)
+- Oracle GraalVM was *inconsistent*: on x86, 2 of 5 forks scalarized and 3 didn't. **Use
+  GraalVM CE 25.4.x** (`25.4.4.1+1-graalce`): it scalarized in every fork on both machines (see
+  [`docs/05`](docs/05-when-to-use-value-classes.md#which-jit--graalvm-distribution-to-use-measured)).
+- So much of "value classes are 3× faster" is really "HotSpot C2's escape analysis gives up on
+  loop-carried objects."
+- What Valhalla uniquely adds: a **guarantee** on the default JIT, and **flattening**, which no JIT
+  can do for identity objects.
+
+**4. Data layout beats everything.**
+- Primitive `double[]` arrays were the fastest.
+- Value objects in an `Object[]` were 1.6–2.7× slower, and allocated *more* than identity objects,
+  because 3 doubles are too wide to flatten.
+- Chunking work to fit L2 gave +10–25%.
+- 8 threads gave ~4× on an M2.
+- In the sim, value classes tie identity classes wherever the temporaries stay inside one
+  iteration (modes 1/2/3): the JIT already removes them.
+
+**5. Valhalla's flattening exposes Clojure's checked arithmetic as the new bottleneck.**
+- Clojure's `+` and `inc` are overflow-checked by default.
+- On a flattened array that branch dominates: Clojure got only 1.17× from flattening, against
+  Java's 1.96×.
+- `(set! *unchecked-math* true)` brings Clojure to **1.67×**. A `long` loop counter costs ~10%
+  more, which is unavoidable today.
+
+**6. `--enable-preview` alone does nothing reliable for ordinary Clojure.**
+- `Long`/`Double` become value classes, but Clojure moves numbers through `Object`-typed
+  boundaries.
+- Results moved ±16% either way across five idiomatic workloads, with no consistent win.
+
+**7. Measure right, or you'll believe wrong things.** Every wrong turn here was corrected by a
+better meter:
+- A hand-timed "2.3× regression" was an artifact; JMH says 1.00×.
+- The `RT.aget` hypothesis was refuted by a controlled probe.
+- An average hid two different compiler outcomes; per-fork data showed them.
+- Measure **bytes allocated per operation**, not just time: it shows *which* mechanism fired.
+- Log noise (CPU steal, thermal state) alongside every run.
+
+**What this means for Clojure today:**
+- Value classes are worth prototyping in isolated numeric kernels: small vector, complex or
+  interval types carried through `loop`/`reduce`, and arrays of ≤32-bit values.
+- Turn on `*unchecked-math*` in those kernels.
+- Expect nothing from collection-heavy code: persistent collections hold `Object` references, and
+  will keep doing so.
+- Not for production: it's a JDK 28 *preview*, and preview class files run only on JDK 28.
+- The most useful thing to do now is a CI job on the EA with `--enable-preview`. Boxes and
+  `java.time` become value classes there, so `locking` on them, `WeakHashMap`, and
+  `identical?`-based code can break. See
+  [`docs/05`](docs/05-when-to-use-value-classes.md).
+
+**Next:** a falling-sand demo with a 32-bit `Cell` value class (in progress). It's the case a JIT
+can't fix: per-cell state that survives in arrays between frames, stored inline.
+
+## Attribution
+This project started from, and replicates parts of:
+- **David Simms (Oracle Java Platform Group), *Why it takes 3000 commits to bring Valhalla's
+  value objects to the JDK*, Devoxx 2026.** Video: https://www.youtube.com/watch?v=D_AmK8-UnZg
+  (the PixelCsum benchmark is at [10:45](https://www.youtube.com/watch?v=D_AmK8-UnZg&t=645s)).
+  The daily.dev post that surfaced the talk:
+  https://daily.dev/posts/why-it-takes-3000-commits-to-bring-valhalla-s-value-objects-to-the-jdk-by-david-simms-e7yziuw2v
+  The talk transcript and slide frames used while working are not included here: they are the
+  speaker's own material. Watch the talk at the link above (the PixelCsum slide is at about 10:45).
+- **Clojure Goes Fast, *Valhalla vs ray tracer* (2023)**: Valhalla value and primitive classes
+  benchmarked on an M1 and a Steam Deck, starting from Jeaye Wilkerson's Clojure ray tracer.
+  https://clojure-goes-fast.com/blog/valhalla-vs-ray-tracer/
+- **JEP 401: Value Classes and Objects (Preview)**, Project Valhalla, OpenJDK.
+  https://openjdk.org/jeps/401
+
+## Start here
+1. [`docs/01-value-classes-in-clojure.md`](docs/01-value-classes-in-clojure.md): how to make a value class from Clojure, and why `deftype` can't
+2. [`docs/02-how-valhalla-helps.md`](docs/02-how-valhalla-helps.md): scalarization vs flattening, the tear-free 64-bit limit, what made things faster
+3. [`docs/03-experiments.md`](docs/03-experiments.md): every experiment, the command to rerun it, and its numbers
+4. [`docs/06-jmh-results.md`](docs/06-jmh-results.md): **the quotable numbers**: JMH on x86 and Apple M2, value vs identity, C2 vs Graal, with app-mode key
+5. [`docs/04-roadmap-and-ceiling.md`](docs/04-roadmap-and-ceiling.md): what future Valhalla work (null-restricted, tearable values, specialization) and the Vector API could add, and the ceiling
+6. [`docs/05-when-to-use-value-classes.md`](docs/05-when-to-use-value-classes.md): guidance on whether and when to use value classes and the JDK 28 EA
+7. [`logs/`](logs/): captain's log, the narrative of the session
+
+## Setup
+```sh
+sdk install java 28.0.0.0+ea.19-open     # answer "n" to "set as default"
+./run28 -M:valhalla -m valhalla.probe    # run28 = clojure on the JDK 28 EA, default JDK untouched
+./run28 -M:valhalla:nrepl                # nREPL on :7801, preview enabled
+```
+
+## Layout
+| path | what |
+|---|---|
+| `src/valhalla/defvalue.clj` | the `defvalue` macro |
+| `src/valhalla/probe.clj` | proves the class is a value class (E1) |
+| `src/valhalla/blackhole.clj` | black-hole sim: identity / value / hybrid / arrays (E2, E5) |
+| `src/valhalla/viz.clj` | live black-hole sim, 6 modes, multicore (`P`, `[ ]`), sim/screen fps per mode (E8–E10) |
+| `bench/` | JMH harness: `run-jmh.sh`, `run-all.sh` (with lock), C2 vs Graal configs (docs/06) |
+| `reviews/` | Astra's (gpt-6-astra) independent review of the findings |
+| `src/valhalla/boxed.clj` | `--enable-preview` on boxed-math Clojure (E7) |
+| `src/valhalla/pixel.clj` | Simms' PixelCsum in Clojure (E6) |
+| `java/PixelCsum.java` | the same benchmark in Java, as the control |
+| `probe/` | javac'd `value record` for `javap` inspection (E0) |
+| `results/` | raw benchmark output |
+
+## Sources
+- David Simms, *Why it takes 3000 commits to bring Valhalla's value objects to the JDK*, Devoxx 2026: https://www.youtube.com/watch?v=D_AmK8-UnZg&t=645s
+- Clojure Goes Fast, *Valhalla vs ray tracer* (2023, Steam Deck): https://clojure-goes-fast.com/blog/valhalla-vs-ray-tracer/
+- Inside Java, *Try JEP 401 value classes*: https://inside.java/2025/10/27/try-jep-401-value-classes/
+- InfoQ, *JEP 401 value objects preview*: https://infoq.com/news/2026/08/jep401-value-objects-preview
