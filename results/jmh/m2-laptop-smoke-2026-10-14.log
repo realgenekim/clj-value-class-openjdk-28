@@ -1,0 +1,1381 @@
+WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:~/.m2/repository/org/openjdk/jmh/jmh-core/1.37/jmh-core-1.37.jar)
+WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
+WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
+# JMH version: 1.37
+# VM version: JDK 28-ea, OpenJDK 64-Bit Server VM, 28-ea+19-1485
+# VM invoker: ~/.sdkman/candidates/java/28.0.0.0+ea.19-open/bin/java
+# VM options: --enable-preview -Dclojure.compiler.direct-linking=true -Xms2g -Xmx2g
+# Blackhole mode: compiler (auto-detected, use -Djmh.blackhole.autoDetect=false to disable)
+# Warmup: 1 iterations, 1 s each
+# Measurement: 2 iterations, 1 s each
+# Timeout: 10 min per iteration
+# Threads: 1 thread, will synchronize iterations
+# Benchmark mode: Average time, time/op
+# Benchmark: valhalla.jmh.E3Accumulator.identity
+
+# Run progress: 0.00% complete, ETA 00:01:18
+# Fork: 1 of 1
+WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:~/.m2/repository/org/openjdk/jmh/jmh-core/1.37/jmh-core-1.37.jar)
+WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
+WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
+# Warmup Iteration   1: 9.178 ns/op
+Iteration   1: 4.150 ns/op
+                 gc.alloc.rate:      7352.025 MB/sec
+                 gc.alloc.rate.norm: 32.000 B/op
+                 gc.count:           6.000 counts
+                 gc.time:            19.000 ms
+
+Iteration   2: 4.217 ns/op
+                 gc.alloc.rate:      7234.205 MB/sec
+                 gc.alloc.rate.norm: 32.000 B/op
+                 gc.count:           7.000 counts
+                 gc.time:            21.000 ms
+
+
+
+Result "valhalla.jmh.E3Accumulator.identity":
+  4.183 ns/op
+
+Secondary result "valhalla.jmh.E3Accumulator.identity:gc.alloc.rate":
+  7293.115 MB/sec
+
+Secondary result "valhalla.jmh.E3Accumulator.identity:gc.alloc.rate.norm":
+  32.000 B/op
+
+Secondary result "valhalla.jmh.E3Accumulator.identity:gc.count":
+  6.500 counts
+
+Secondary result "valhalla.jmh.E3Accumulator.identity:gc.time":
+  20.000 ms
+
+
+# JMH version: 1.37
+# VM version: JDK 28-ea, OpenJDK 64-Bit Server VM, 28-ea+19-1485
+# VM invoker: ~/.sdkman/candidates/java/28.0.0.0+ea.19-open/bin/java
+# VM options: --enable-preview -Dclojure.compiler.direct-linking=true -Xms2g -Xmx2g
+# Blackhole mode: compiler (auto-detected, use -Djmh.blackhole.autoDetect=false to disable)
+# Warmup: 1 iterations, 1 s each
+# Measurement: 2 iterations, 1 s each
+# Timeout: 10 min per iteration
+# Threads: 1 thread, will synchronize iterations
+# Benchmark mode: Average time, time/op
+# Benchmark: valhalla.jmh.E3Accumulator.value
+
+# Run progress: 3.85% complete, ETA 00:01:38
+# Fork: 1 of 1
+WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:~/.m2/repository/org/openjdk/jmh/jmh-core/1.37/jmh-core-1.37.jar)
+WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
+WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
+# Warmup Iteration   1: 1.259 ns/op
+Iteration   1: 1.721 ns/op
+                 gc.alloc.rate:      0.008 MB/sec
+                 gc.alloc.rate.norm: ≈ 10⁻⁵ B/op
+                 gc.count:           ≈ 0 counts
+
+Iteration   2: 1.228 ns/op
+                 gc.alloc.rate:      0.009 MB/sec
+                 gc.alloc.rate.norm: ≈ 10⁻⁵ B/op
+                 gc.count:           ≈ 0 counts
+
+
+
+Result "valhalla.jmh.E3Accumulator.value":
+  1.475 ns/op
+
+Secondary result "valhalla.jmh.E3Accumulator.value:gc.alloc.rate":
+  0.008 MB/sec
+
+Secondary result "valhalla.jmh.E3Accumulator.value:gc.alloc.rate.norm":
+  ≈ 10⁻⁵ B/op
+
+Secondary result "valhalla.jmh.E3Accumulator.value:gc.count":
+  ≈ 0 counts
+
+
+# JMH version: 1.37
+# VM version: JDK 28-ea, OpenJDK 64-Bit Server VM, 28-ea+19-1485
+# VM invoker: ~/.sdkman/candidates/java/28.0.0.0+ea.19-open/bin/java
+# VM options: --enable-preview -Dclojure.compiler.direct-linking=true -Xms2g -Xmx2g
+# Blackhole mode: compiler (auto-detected, use -Djmh.blackhole.autoDetect=false to disable)
+# Warmup: 1 iterations, 1 s each
+# Measurement: 2 iterations, 1 s each
+# Timeout: 10 min per iteration
+# Threads: 1 thread, will synchronize iterations
+# Benchmark mode: Average time, time/op
+# Benchmark: valhalla.jmh.E6PixelCsumClj.identity
+
+# Run progress: 7.69% complete, ETA 00:01:35
+# Fork: 1 of 1
+WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:~/.m2/repository/org/openjdk/jmh/jmh-core/1.37/jmh-core-1.37.jar)
+WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
+WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
+# Warmup Iteration   1: 5.397 ms/op
+Iteration   1: 4.989 ms/op
+                 gc.alloc.rate:      0.006 MB/sec
+                 gc.alloc.rate.norm: 29.481 B/op
+                 gc.count:           ≈ 0 counts
+
+Iteration   2: 5.055 ms/op
+                 gc.alloc.rate:      0.006 MB/sec
+                 gc.alloc.rate.norm: 29.822 B/op
+                 gc.count:           ≈ 0 counts
+
+
+
+Result "valhalla.jmh.E6PixelCsumClj.identity":
+  5.022 ms/op
+
+Secondary result "valhalla.jmh.E6PixelCsumClj.identity:gc.alloc.rate":
+  0.006 MB/sec
+
+Secondary result "valhalla.jmh.E6PixelCsumClj.identity:gc.alloc.rate.norm":
+  29.652 B/op
+
+Secondary result "valhalla.jmh.E6PixelCsumClj.identity:gc.count":
+  ≈ 0 counts
+
+
+# JMH version: 1.37
+# VM version: JDK 28-ea, OpenJDK 64-Bit Server VM, 28-ea+19-1485
+# VM invoker: ~/.sdkman/candidates/java/28.0.0.0+ea.19-open/bin/java
+# VM options: --enable-preview -Dclojure.compiler.direct-linking=true -Xms2g -Xmx2g
+# Blackhole mode: compiler (auto-detected, use -Djmh.blackhole.autoDetect=false to disable)
+# Warmup: 1 iterations, 1 s each
+# Measurement: 2 iterations, 1 s each
+# Timeout: 10 min per iteration
+# Threads: 1 thread, will synchronize iterations
+# Benchmark mode: Average time, time/op
+# Benchmark: valhalla.jmh.E6PixelCsumClj.value
+
+# Run progress: 11.54% complete, ETA 00:01:31
+# Fork: 1 of 1
+WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:~/.m2/repository/org/openjdk/jmh/jmh-core/1.37/jmh-core-1.37.jar)
+WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
+WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
+# Warmup Iteration   1: 5.533 ms/op
+Iteration   1: 5.737 ms/op
+                 gc.alloc.rate:      0.006 MB/sec
+                 gc.alloc.rate.norm: 33.872 B/op
+                 gc.count:           ≈ 0 counts
+
+Iteration   2: 5.618 ms/op
+                 gc.alloc.rate:      0.006 MB/sec
+                 gc.alloc.rate.norm: 33.432 B/op
+                 gc.count:           ≈ 0 counts
+
+
+
+Result "valhalla.jmh.E6PixelCsumClj.value":
+  5.677 ms/op
+
+Secondary result "valhalla.jmh.E6PixelCsumClj.value:gc.alloc.rate":
+  0.006 MB/sec
+
+Secondary result "valhalla.jmh.E6PixelCsumClj.value:gc.alloc.rate.norm":
+  33.652 B/op
+
+Secondary result "valhalla.jmh.E6PixelCsumClj.value:gc.count":
+  ≈ 0 counts
+
+
+# JMH version: 1.37
+# VM version: JDK 28-ea, OpenJDK 64-Bit Server VM, 28-ea+19-1485
+# VM invoker: ~/.sdkman/candidates/java/28.0.0.0+ea.19-open/bin/java
+# VM options: --enable-preview -Dclojure.compiler.direct-linking=true -Xms2g -Xmx2g
+# Blackhole mode: compiler (auto-detected, use -Djmh.blackhole.autoDetect=false to disable)
+# Warmup: 1 iterations, 1 s each
+# Measurement: 2 iterations, 1 s each
+# Timeout: 10 min per iteration
+# Threads: 1 thread, will synchronize iterations
+# Benchmark mode: Average time, time/op
+# Benchmark: valhalla.jmh.E6PixelCsumJava.identity
+
+# Run progress: 15.38% complete, ETA 00:01:28
+# Fork: 1 of 1
+WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:~/.m2/repository/org/openjdk/jmh/jmh-core/1.37/jmh-core-1.37.jar)
+WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
+WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
+# Warmup Iteration   1: 7.161 ms/op
+Iteration   1: 7.123 ms/op
+                 gc.alloc.rate:      0.006 MB/sec
+                 gc.alloc.rate.norm: 42.172 B/op
+                 gc.count:           ≈ 0 counts
+
+Iteration   2: 7.177 ms/op
+                 gc.alloc.rate:      0.006 MB/sec
+                 gc.alloc.rate.norm: 42.347 B/op
+                 gc.count:           ≈ 0 counts
+
+
+
+Result "valhalla.jmh.E6PixelCsumJava.identity":
+  7.150 ms/op
+
+Secondary result "valhalla.jmh.E6PixelCsumJava.identity:gc.alloc.rate":
+  0.006 MB/sec
+
+Secondary result "valhalla.jmh.E6PixelCsumJava.identity:gc.alloc.rate.norm":
+  42.259 B/op
+
+Secondary result "valhalla.jmh.E6PixelCsumJava.identity:gc.count":
+  ≈ 0 counts
+
+
+# JMH version: 1.37
+# VM version: JDK 28-ea, OpenJDK 64-Bit Server VM, 28-ea+19-1485
+# VM invoker: ~/.sdkman/candidates/java/28.0.0.0+ea.19-open/bin/java
+# VM options: --enable-preview -Dclojure.compiler.direct-linking=true -Xms2g -Xmx2g
+# Blackhole mode: compiler (auto-detected, use -Djmh.blackhole.autoDetect=false to disable)
+# Warmup: 1 iterations, 1 s each
+# Measurement: 2 iterations, 1 s each
+# Timeout: 10 min per iteration
+# Threads: 1 thread, will synchronize iterations
+# Benchmark mode: Average time, time/op
+# Benchmark: valhalla.jmh.E6PixelCsumJava.value
+
+# Run progress: 19.23% complete, ETA 00:01:22
+# Fork: 1 of 1
+WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:~/.m2/repository/org/openjdk/jmh/jmh-core/1.37/jmh-core-1.37.jar)
+WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
+WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
+# Warmup Iteration   1: 6.316 ms/op
+Iteration   1: 6.411 ms/op
+                 gc.alloc.rate:      0.006 MB/sec
+                 gc.alloc.rate.norm: 38.361 B/op
+                 gc.count:           ≈ 0 counts
+
+Iteration   2: 6.233 ms/op
+                 gc.alloc.rate:      0.006 MB/sec
+                 gc.alloc.rate.norm: 37.146 B/op
+                 gc.count:           ≈ 0 counts
+
+
+
+Result "valhalla.jmh.E6PixelCsumJava.value":
+  6.322 ms/op
+
+Secondary result "valhalla.jmh.E6PixelCsumJava.value:gc.alloc.rate":
+  0.006 MB/sec
+
+Secondary result "valhalla.jmh.E6PixelCsumJava.value:gc.alloc.rate.norm":
+  37.754 B/op
+
+Secondary result "valhalla.jmh.E6PixelCsumJava.value:gc.count":
+  ≈ 0 counts
+
+
+# JMH version: 1.37
+# VM version: JDK 28-ea, OpenJDK 64-Bit Server VM, 28-ea+19-1485
+# VM invoker: ~/.sdkman/candidates/java/28.0.0.0+ea.19-open/bin/java
+# VM options: -Dclojure.compiler.direct-linking=true -Xms2g -Xmx2g
+# Blackhole mode: compiler (auto-detected, use -Djmh.blackhole.autoDetect=false to disable)
+# Warmup: 1 iterations, 1 s each
+# Measurement: 2 iterations, 1 s each
+# Timeout: 10 min per iteration
+# Threads: 1 thread, will synchronize iterations
+# Benchmark mode: Average time, time/op
+# Benchmark: valhalla.jmh.E7BoxedNoPreview.run
+# Parameters: (workload = reduce-map-inc)
+
+# Run progress: 23.08% complete, ETA 00:01:17
+# Fork: 1 of 1
+WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:~/.m2/repository/org/openjdk/jmh/jmh-core/1.37/jmh-core-1.37.jar)
+WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
+WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
+# Warmup Iteration   1: 18.196 ms/op
+Iteration   1: 10.375 ms/op
+                 gc.alloc.rate:      5490.282 MB/sec
+                 gc.alloc.rate.norm: 59745893.692 B/op
+                 gc.count:           5.000 counts
+                 gc.time:            10.000 ms
+
+Iteration   2: 8.884 ms/op
+                 gc.alloc.rate:      6412.128 MB/sec
+                 gc.alloc.rate.norm: 59745884.893 B/op
+                 gc.count:           6.000 counts
+                 gc.time:            10.000 ms
+
+
+
+Result "valhalla.jmh.E7BoxedNoPreview.run":
+  9.630 ms/op
+
+Secondary result "valhalla.jmh.E7BoxedNoPreview.run:gc.alloc.rate":
+  5951.205 MB/sec
+
+Secondary result "valhalla.jmh.E7BoxedNoPreview.run:gc.alloc.rate.norm":
+  59745889.292 B/op
+
+Secondary result "valhalla.jmh.E7BoxedNoPreview.run:gc.count":
+  5.500 counts
+
+Secondary result "valhalla.jmh.E7BoxedNoPreview.run:gc.time":
+  10.000 ms
+
+
+# JMH version: 1.37
+# VM version: JDK 28-ea, OpenJDK 64-Bit Server VM, 28-ea+19-1485
+# VM invoker: ~/.sdkman/candidates/java/28.0.0.0+ea.19-open/bin/java
+# VM options: -Dclojure.compiler.direct-linking=true -Xms2g -Xmx2g
+# Blackhole mode: compiler (auto-detected, use -Djmh.blackhole.autoDetect=false to disable)
+# Warmup: 1 iterations, 1 s each
+# Measurement: 2 iterations, 1 s each
+# Timeout: 10 min per iteration
+# Threads: 1 thread, will synchronize iterations
+# Benchmark mode: Average time, time/op
+# Benchmark: valhalla.jmh.E7BoxedNoPreview.run
+# Parameters: (workload = transduce)
+
+# Run progress: 26.92% complete, ETA 00:01:13
+# Fork: 1 of 1
+WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:~/.m2/repository/org/openjdk/jmh/jmh-core/1.37/jmh-core-1.37.jar)
+WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
+WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
+# Warmup Iteration   1: 7.180 ms/op
+Iteration   1: 5.732 ms/op
+                 gc.alloc.rate:      5322.298 MB/sec
+                 gc.alloc.rate.norm: 31997834.681 B/op
+                 gc.count:           5.000 counts
+                 gc.time:            8.000 ms
+
+Iteration   2: 5.367 ms/op
+                 gc.alloc.rate:      5685.079 MB/sec
+                 gc.alloc.rate.norm: 31997831.841 B/op
+                 gc.count:           5.000 counts
+                 gc.time:            9.000 ms
+
+
+
+Result "valhalla.jmh.E7BoxedNoPreview.run":
+  5.549 ms/op
+
+Secondary result "valhalla.jmh.E7BoxedNoPreview.run:gc.alloc.rate":
+  5503.688 MB/sec
+
+Secondary result "valhalla.jmh.E7BoxedNoPreview.run:gc.alloc.rate.norm":
+  31997833.261 B/op
+
+Secondary result "valhalla.jmh.E7BoxedNoPreview.run:gc.count":
+  5.000 counts
+
+Secondary result "valhalla.jmh.E7BoxedNoPreview.run:gc.time":
+  8.500 ms
+
+
+# JMH version: 1.37
+# VM version: JDK 28-ea, OpenJDK 64-Bit Server VM, 28-ea+19-1485
+# VM invoker: ~/.sdkman/candidates/java/28.0.0.0+ea.19-open/bin/java
+# VM options: -Dclojure.compiler.direct-linking=true -Xms2g -Xmx2g
+# Blackhole mode: compiler (auto-detected, use -Djmh.blackhole.autoDetect=false to disable)
+# Warmup: 1 iterations, 1 s each
+# Measurement: 2 iterations, 1 s each
+# Timeout: 10 min per iteration
+# Threads: 1 thread, will synchronize iterations
+# Benchmark mode: Average time, time/op
+# Benchmark: valhalla.jmh.E7BoxedNoPreview.run
+# Parameters: (workload = reduce-double-acc)
+
+# Run progress: 30.77% complete, ETA 00:01:08
+# Fork: 1 of 1
+WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:~/.m2/repository/org/openjdk/jmh/jmh-core/1.37/jmh-core-1.37.jar)
+WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
+WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
+# Warmup Iteration   1: 5.482 ms/op
+Iteration   1: 5.242 ms/op
+                 gc.alloc.rate:      2909.565 MB/sec
+                 gc.alloc.rate.norm: 16000047.298 B/op
+                 gc.count:           3.000 counts
+                 gc.time:            6.000 ms
+
+Iteration   2: 4.121 ms/op
+                 gc.alloc.rate:      3701.798 MB/sec
+                 gc.alloc.rate.norm: 16000040.427 B/op
+                 gc.count:           3.000 counts
+                 gc.time:            8.000 ms
+
+
+
+Result "valhalla.jmh.E7BoxedNoPreview.run":
+  4.682 ms/op
+
+Secondary result "valhalla.jmh.E7BoxedNoPreview.run:gc.alloc.rate":
+  3305.682 MB/sec
+
+Secondary result "valhalla.jmh.E7BoxedNoPreview.run:gc.alloc.rate.norm":
+  16000043.863 B/op
+
+Secondary result "valhalla.jmh.E7BoxedNoPreview.run:gc.count":
+  3.000 counts
+
+Secondary result "valhalla.jmh.E7BoxedNoPreview.run:gc.time":
+  7.000 ms
+
+
+# JMH version: 1.37
+# VM version: JDK 28-ea, OpenJDK 64-Bit Server VM, 28-ea+19-1485
+# VM invoker: ~/.sdkman/candidates/java/28.0.0.0+ea.19-open/bin/java
+# VM options: -Dclojure.compiler.direct-linking=true -Xms2g -Xmx2g
+# Blackhole mode: compiler (auto-detected, use -Djmh.blackhole.autoDetect=false to disable)
+# Warmup: 1 iterations, 1 s each
+# Measurement: 2 iterations, 1 s each
+# Timeout: 10 min per iteration
+# Threads: 1 thread, will synchronize iterations
+# Benchmark mode: Average time, time/op
+# Benchmark: valhalla.jmh.E7BoxedNoPreview.run
+# Parameters: (workload = frequencies)
+
+# Run progress: 34.62% complete, ETA 00:01:05
+# Fork: 1 of 1
+WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:~/.m2/repository/org/openjdk/jmh/jmh-core/1.37/jmh-core-1.37.jar)
+WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
+WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
+# Warmup Iteration   1: 61.867 ms/op
+Iteration   1: 61.717 ms/op
+                 gc.alloc.rate:      614.119 MB/sec
+                 gc.alloc.rate.norm: 39754204.444 B/op
+                 gc.count:           1.000 counts
+                 gc.time:            3.000 ms
+
+Iteration   2: 58.603 ms/op
+                 gc.alloc.rate:      646.793 MB/sec
+                 gc.alloc.rate.norm: 39754182.316 B/op
+                 gc.count:           ≈ 0 counts
+
+
+
+Result "valhalla.jmh.E7BoxedNoPreview.run":
+  60.160 ms/op
+
+Secondary result "valhalla.jmh.E7BoxedNoPreview.run:gc.alloc.rate":
+  630.456 MB/sec
+
+Secondary result "valhalla.jmh.E7BoxedNoPreview.run:gc.alloc.rate.norm":
+  39754193.380 B/op
+
+Secondary result "valhalla.jmh.E7BoxedNoPreview.run:gc.count":
+  0.500 counts
+
+Secondary result "valhalla.jmh.E7BoxedNoPreview.run:gc.time":
+  1.500 ms
+
+
+# JMH version: 1.37
+# VM version: JDK 28-ea, OpenJDK 64-Bit Server VM, 28-ea+19-1485
+# VM invoker: ~/.sdkman/candidates/java/28.0.0.0+ea.19-open/bin/java
+# VM options: -Dclojure.compiler.direct-linking=true -Xms2g -Xmx2g
+# Blackhole mode: compiler (auto-detected, use -Djmh.blackhole.autoDetect=false to disable)
+# Warmup: 1 iterations, 1 s each
+# Measurement: 2 iterations, 1 s each
+# Timeout: 10 min per iteration
+# Threads: 1 thread, will synchronize iterations
+# Benchmark mode: Average time, time/op
+# Benchmark: valhalla.jmh.E7BoxedNoPreview.run
+# Parameters: (workload = boxed-loop-acc)
+
+# Run progress: 38.46% complete, ETA 00:01:01
+# Fork: 1 of 1
+WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:~/.m2/repository/org/openjdk/jmh/jmh-core/1.37/jmh-core-1.37.jar)
+WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
+WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
+# Warmup Iteration   1: 3.484 ms/op
+Iteration   1: 2.975 ms/op
+                 gc.alloc.rate:      5128.244 MB/sec
+                 gc.alloc.rate.norm: 15999761.773 B/op
+                 gc.count:           5.000 counts
+                 gc.time:            8.000 ms
+
+Iteration   2: 2.903 ms/op
+                 gc.alloc.rate:      5255.368 MB/sec
+                 gc.alloc.rate.norm: 15999761.297 B/op
+                 gc.count:           4.000 counts
+                 gc.time:            7.000 ms
+
+
+
+Result "valhalla.jmh.E7BoxedNoPreview.run":
+  2.939 ms/op
+
+Secondary result "valhalla.jmh.E7BoxedNoPreview.run:gc.alloc.rate":
+  5191.806 MB/sec
+
+Secondary result "valhalla.jmh.E7BoxedNoPreview.run:gc.alloc.rate.norm":
+  15999761.535 B/op
+
+Secondary result "valhalla.jmh.E7BoxedNoPreview.run:gc.count":
+  4.500 counts
+
+Secondary result "valhalla.jmh.E7BoxedNoPreview.run:gc.time":
+  7.500 ms
+
+
+# JMH version: 1.37
+# VM version: JDK 28-ea, OpenJDK 64-Bit Server VM, 28-ea+19-1485
+# VM invoker: ~/.sdkman/candidates/java/28.0.0.0+ea.19-open/bin/java
+# VM options: --enable-preview -Dclojure.compiler.direct-linking=true -Xms2g -Xmx2g
+# Blackhole mode: compiler (auto-detected, use -Djmh.blackhole.autoDetect=false to disable)
+# Warmup: 1 iterations, 1 s each
+# Measurement: 2 iterations, 1 s each
+# Timeout: 10 min per iteration
+# Threads: 1 thread, will synchronize iterations
+# Benchmark mode: Average time, time/op
+# Benchmark: valhalla.jmh.E7BoxedPreview.run
+# Parameters: (workload = reduce-map-inc)
+
+# Run progress: 42.31% complete, ETA 00:00:57
+# Fork: 1 of 1
+WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:~/.m2/repository/org/openjdk/jmh/jmh-core/1.37/jmh-core-1.37.jar)
+WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
+WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
+# Warmup Iteration   1: 14.666 ms/op
+Iteration   1: 12.512 ms/op
+                 gc.alloc.rate:      4589.312 MB/sec
+                 gc.alloc.rate.norm: 60245908.381 B/op
+                 gc.count:           4.000 counts
+                 gc.time:            8.000 ms
+
+Iteration   2: 11.367 ms/op
+                 gc.alloc.rate:      5053.156 MB/sec
+                 gc.alloc.rate.norm: 60245899.368 B/op
+                 gc.count:           4.000 counts
+                 gc.time:            9.000 ms
+
+
+
+Result "valhalla.jmh.E7BoxedPreview.run":
+  11.940 ms/op
+
+Secondary result "valhalla.jmh.E7BoxedPreview.run:gc.alloc.rate":
+  4821.234 MB/sec
+
+Secondary result "valhalla.jmh.E7BoxedPreview.run:gc.alloc.rate.norm":
+  60245903.875 B/op
+
+Secondary result "valhalla.jmh.E7BoxedPreview.run:gc.count":
+  4.000 counts
+
+Secondary result "valhalla.jmh.E7BoxedPreview.run:gc.time":
+  8.500 ms
+
+
+# JMH version: 1.37
+# VM version: JDK 28-ea, OpenJDK 64-Bit Server VM, 28-ea+19-1485
+# VM invoker: ~/.sdkman/candidates/java/28.0.0.0+ea.19-open/bin/java
+# VM options: --enable-preview -Dclojure.compiler.direct-linking=true -Xms2g -Xmx2g
+# Blackhole mode: compiler (auto-detected, use -Djmh.blackhole.autoDetect=false to disable)
+# Warmup: 1 iterations, 1 s each
+# Measurement: 2 iterations, 1 s each
+# Timeout: 10 min per iteration
+# Threads: 1 thread, will synchronize iterations
+# Benchmark mode: Average time, time/op
+# Benchmark: valhalla.jmh.E7BoxedPreview.run
+# Parameters: (workload = transduce)
+
+# Run progress: 46.15% complete, ETA 00:00:53
+# Fork: 1 of 1
+WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:~/.m2/repository/org/openjdk/jmh/jmh-core/1.37/jmh-core-1.37.jar)
+WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
+WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
+# Warmup Iteration   1: 7.207 ms/op
+Iteration   1: 5.224 ms/op
+                 gc.alloc.rate:      5839.081 MB/sec
+                 gc.alloc.rate.norm: 31997830.990 B/op
+                 gc.count:           5.000 counts
+                 gc.time:            11.000 ms
+
+Iteration   2: 5.009 ms/op
+                 gc.alloc.rate:      6091.077 MB/sec
+                 gc.alloc.rate.norm: 31997830.189 B/op
+                 gc.count:           6.000 counts
+                 gc.time:            11.000 ms
+
+
+
+Result "valhalla.jmh.E7BoxedPreview.run":
+  5.117 ms/op
+
+Secondary result "valhalla.jmh.E7BoxedPreview.run:gc.alloc.rate":
+  5965.079 MB/sec
+
+Secondary result "valhalla.jmh.E7BoxedPreview.run:gc.alloc.rate.norm":
+  31997830.589 B/op
+
+Secondary result "valhalla.jmh.E7BoxedPreview.run:gc.count":
+  5.500 counts
+
+Secondary result "valhalla.jmh.E7BoxedPreview.run:gc.time":
+  11.000 ms
+
+
+# JMH version: 1.37
+# VM version: JDK 28-ea, OpenJDK 64-Bit Server VM, 28-ea+19-1485
+# VM invoker: ~/.sdkman/candidates/java/28.0.0.0+ea.19-open/bin/java
+# VM options: --enable-preview -Dclojure.compiler.direct-linking=true -Xms2g -Xmx2g
+# Blackhole mode: compiler (auto-detected, use -Djmh.blackhole.autoDetect=false to disable)
+# Warmup: 1 iterations, 1 s each
+# Measurement: 2 iterations, 1 s each
+# Timeout: 10 min per iteration
+# Threads: 1 thread, will synchronize iterations
+# Benchmark mode: Average time, time/op
+# Benchmark: valhalla.jmh.E7BoxedPreview.run
+# Parameters: (workload = reduce-double-acc)
+
+# Run progress: 50.00% complete, ETA 00:00:49
+# Fork: 1 of 1
+WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:~/.m2/repository/org/openjdk/jmh/jmh-core/1.37/jmh-core-1.37.jar)
+WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
+WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
+# Warmup Iteration   1: 4.874 ms/op
+Iteration   1: 4.209 ms/op
+                 gc.alloc.rate:      3624.478 MB/sec
+                 gc.alloc.rate.norm: 16000041.161 B/op
+                 gc.count:           3.000 counts
+                 gc.time:            6.000 ms
+
+Iteration   2: 4.063 ms/op
+                 gc.alloc.rate:      3755.117 MB/sec
+                 gc.alloc.rate.norm: 16000040.427 B/op
+                 gc.count:           3.000 counts
+                 gc.time:            5.000 ms
+
+
+
+Result "valhalla.jmh.E7BoxedPreview.run":
+  4.136 ms/op
+
+Secondary result "valhalla.jmh.E7BoxedPreview.run:gc.alloc.rate":
+  3689.797 MB/sec
+
+Secondary result "valhalla.jmh.E7BoxedPreview.run:gc.alloc.rate.norm":
+  16000040.794 B/op
+
+Secondary result "valhalla.jmh.E7BoxedPreview.run:gc.count":
+  3.000 counts
+
+Secondary result "valhalla.jmh.E7BoxedPreview.run:gc.time":
+  5.500 ms
+
+
+# JMH version: 1.37
+# VM version: JDK 28-ea, OpenJDK 64-Bit Server VM, 28-ea+19-1485
+# VM invoker: ~/.sdkman/candidates/java/28.0.0.0+ea.19-open/bin/java
+# VM options: --enable-preview -Dclojure.compiler.direct-linking=true -Xms2g -Xmx2g
+# Blackhole mode: compiler (auto-detected, use -Djmh.blackhole.autoDetect=false to disable)
+# Warmup: 1 iterations, 1 s each
+# Measurement: 2 iterations, 1 s each
+# Timeout: 10 min per iteration
+# Threads: 1 thread, will synchronize iterations
+# Benchmark mode: Average time, time/op
+# Benchmark: valhalla.jmh.E7BoxedPreview.run
+# Parameters: (workload = frequencies)
+
+# Run progress: 53.85% complete, ETA 00:00:46
+# Fork: 1 of 1
+WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:~/.m2/repository/org/openjdk/jmh/jmh-core/1.37/jmh-core-1.37.jar)
+WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
+WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
+# Warmup Iteration   1: 57.390 ms/op
+Iteration   1: 50.976 ms/op
+                 gc.alloc.rate:      734.219 MB/sec
+                 gc.alloc.rate.norm: 39254139.636 B/op
+                 gc.count:           1.000 counts
+                 gc.time:            2.000 ms
+
+Iteration   2: 53.064 ms/op
+                 gc.alloc.rate:      705.327 MB/sec
+                 gc.alloc.rate.norm: 39254150.476 B/op
+                 gc.count:           ≈ 0 counts
+
+
+
+Result "valhalla.jmh.E7BoxedPreview.run":
+  52.020 ms/op
+
+Secondary result "valhalla.jmh.E7BoxedPreview.run:gc.alloc.rate":
+  719.773 MB/sec
+
+Secondary result "valhalla.jmh.E7BoxedPreview.run:gc.alloc.rate.norm":
+  39254145.056 B/op
+
+Secondary result "valhalla.jmh.E7BoxedPreview.run:gc.count":
+  0.500 counts
+
+Secondary result "valhalla.jmh.E7BoxedPreview.run:gc.time":
+  1.000 ms
+
+
+# JMH version: 1.37
+# VM version: JDK 28-ea, OpenJDK 64-Bit Server VM, 28-ea+19-1485
+# VM invoker: ~/.sdkman/candidates/java/28.0.0.0+ea.19-open/bin/java
+# VM options: --enable-preview -Dclojure.compiler.direct-linking=true -Xms2g -Xmx2g
+# Blackhole mode: compiler (auto-detected, use -Djmh.blackhole.autoDetect=false to disable)
+# Warmup: 1 iterations, 1 s each
+# Measurement: 2 iterations, 1 s each
+# Timeout: 10 min per iteration
+# Threads: 1 thread, will synchronize iterations
+# Benchmark mode: Average time, time/op
+# Benchmark: valhalla.jmh.E7BoxedPreview.run
+# Parameters: (workload = boxed-loop-acc)
+
+# Run progress: 57.69% complete, ETA 00:00:42
+# Fork: 1 of 1
+WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:~/.m2/repository/org/openjdk/jmh/jmh-core/1.37/jmh-core-1.37.jar)
+WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
+WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
+# Warmup Iteration   1: 3.111 ms/op
+Iteration   1: 2.890 ms/op
+                 gc.alloc.rate:      5277.837 MB/sec
+                 gc.alloc.rate.norm: 15999761.626 B/op
+                 gc.count:           4.000 counts
+                 gc.time:            9.000 ms
+
+Iteration   2: 2.848 ms/op
+                 gc.alloc.rate:      5355.817 MB/sec
+                 gc.alloc.rate.norm: 15999760.976 B/op
+                 gc.count:           5.000 counts
+                 gc.time:            11.000 ms
+
+
+
+Result "valhalla.jmh.E7BoxedPreview.run":
+  2.869 ms/op
+
+Secondary result "valhalla.jmh.E7BoxedPreview.run:gc.alloc.rate":
+  5316.827 MB/sec
+
+Secondary result "valhalla.jmh.E7BoxedPreview.run:gc.alloc.rate.norm":
+  15999761.301 B/op
+
+Secondary result "valhalla.jmh.E7BoxedPreview.run:gc.count":
+  4.500 counts
+
+Secondary result "valhalla.jmh.E7BoxedPreview.run:gc.time":
+  10.000 ms
+
+
+# JMH version: 1.37
+# VM version: JDK 28-ea, OpenJDK 64-Bit Server VM, 28-ea+19-1485
+# VM invoker: ~/.sdkman/candidates/java/28.0.0.0+ea.19-open/bin/java
+# VM options: --enable-preview -Dclojure.compiler.direct-linking=true -Xms2g -Xmx2g
+# Blackhole mode: compiler (auto-detected, use -Djmh.blackhole.autoDetect=false to disable)
+# Warmup: 1 iterations, 1 s each
+# Measurement: 2 iterations, 1 s each
+# Timeout: 10 min per iteration
+# Threads: 1 thread, will synchronize iterations
+# Benchmark mode: Average time, time/op
+# Benchmark: valhalla.jmh.E9Sim.frame
+# Parameters: (mode = 1, particles = 150000)
+
+# Run progress: 61.54% complete, ETA 00:00:38
+# Fork: 1 of 1
+WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:~/.m2/repository/org/openjdk/jmh/jmh-core/1.37/jmh-core-1.37.jar)
+WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
+WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
+# Warmup Iteration   1: 5.043 ms/op
+Iteration   1: 5.279 ms/op
+                 gc.alloc.rate:      0.025 MB/sec
+                 gc.alloc.rate.norm: 139.294 B/op
+                 gc.count:           ≈ 0 counts
+
+Iteration   2: 5.543 ms/op
+                 gc.alloc.rate:      0.058 MB/sec
+                 gc.alloc.rate.norm: 336.000 B/op
+                 gc.count:           ≈ 0 counts
+
+
+
+Result "valhalla.jmh.E9Sim.frame":
+  5.411 ms/op
+
+Secondary result "valhalla.jmh.E9Sim.frame:gc.alloc.rate":
+  0.041 MB/sec
+
+Secondary result "valhalla.jmh.E9Sim.frame:gc.alloc.rate.norm":
+  237.647 B/op
+
+Secondary result "valhalla.jmh.E9Sim.frame:gc.count":
+  ≈ 0 counts
+
+
+# JMH version: 1.37
+# VM version: JDK 28-ea, OpenJDK 64-Bit Server VM, 28-ea+19-1485
+# VM invoker: ~/.sdkman/candidates/java/28.0.0.0+ea.19-open/bin/java
+# VM options: --enable-preview -Dclojure.compiler.direct-linking=true -Xms2g -Xmx2g
+# Blackhole mode: compiler (auto-detected, use -Djmh.blackhole.autoDetect=false to disable)
+# Warmup: 1 iterations, 1 s each
+# Measurement: 2 iterations, 1 s each
+# Timeout: 10 min per iteration
+# Threads: 1 thread, will synchronize iterations
+# Benchmark mode: Average time, time/op
+# Benchmark: valhalla.jmh.E9Sim.frame
+# Parameters: (mode = 2, particles = 150000)
+
+# Run progress: 65.38% complete, ETA 00:00:34
+# Fork: 1 of 1
+WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:~/.m2/repository/org/openjdk/jmh/jmh-core/1.37/jmh-core-1.37.jar)
+WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
+WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
+# Warmup Iteration   1: 4.999 ms/op
+Iteration   1: 5.020 ms/op
+                 gc.alloc.rate:      0.027 MB/sec
+                 gc.alloc.rate.norm: 140.545 B/op
+                 gc.count:           ≈ 0 counts
+
+Iteration   2: 5.013 ms/op
+                 gc.alloc.rate:      0.066 MB/sec
+                 gc.alloc.rate.norm: 348.588 B/op
+                 gc.count:           ≈ 0 counts
+
+
+
+Result "valhalla.jmh.E9Sim.frame":
+  5.016 ms/op
+
+Secondary result "valhalla.jmh.E9Sim.frame:gc.alloc.rate":
+  0.046 MB/sec
+
+Secondary result "valhalla.jmh.E9Sim.frame:gc.alloc.rate.norm":
+  244.566 B/op
+
+Secondary result "valhalla.jmh.E9Sim.frame:gc.count":
+  ≈ 0 counts
+
+
+# JMH version: 1.37
+# VM version: JDK 28-ea, OpenJDK 64-Bit Server VM, 28-ea+19-1485
+# VM invoker: ~/.sdkman/candidates/java/28.0.0.0+ea.19-open/bin/java
+# VM options: --enable-preview -Dclojure.compiler.direct-linking=true -Xms2g -Xmx2g
+# Blackhole mode: compiler (auto-detected, use -Djmh.blackhole.autoDetect=false to disable)
+# Warmup: 1 iterations, 1 s each
+# Measurement: 2 iterations, 1 s each
+# Timeout: 10 min per iteration
+# Threads: 1 thread, will synchronize iterations
+# Benchmark mode: Average time, time/op
+# Benchmark: valhalla.jmh.E9Sim.frame
+# Parameters: (mode = 3, particles = 150000)
+
+# Run progress: 69.23% complete, ETA 00:00:30
+# Fork: 1 of 1
+WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:~/.m2/repository/org/openjdk/jmh/jmh-core/1.37/jmh-core-1.37.jar)
+WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
+WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
+# Warmup Iteration   1: 4.660 ms/op
+Iteration   1: 6.014 ms/op
+                 gc.alloc.rate:      0.023 MB/sec
+                 gc.alloc.rate.norm: 143.911 B/op
+                 gc.count:           ≈ 0 counts
+
+Iteration   2: 4.911 ms/op
+                 gc.alloc.rate:      0.064 MB/sec
+                 gc.alloc.rate.norm: 331.215 B/op
+                 gc.count:           ≈ 0 counts
+
+
+
+Result "valhalla.jmh.E9Sim.frame":
+  5.462 ms/op
+
+Secondary result "valhalla.jmh.E9Sim.frame:gc.alloc.rate":
+  0.044 MB/sec
+
+Secondary result "valhalla.jmh.E9Sim.frame:gc.alloc.rate.norm":
+  237.563 B/op
+
+Secondary result "valhalla.jmh.E9Sim.frame:gc.count":
+  ≈ 0 counts
+
+
+# JMH version: 1.37
+# VM version: JDK 28-ea, OpenJDK 64-Bit Server VM, 28-ea+19-1485
+# VM invoker: ~/.sdkman/candidates/java/28.0.0.0+ea.19-open/bin/java
+# VM options: --enable-preview -Dclojure.compiler.direct-linking=true -Xms2g -Xmx2g
+# Blackhole mode: compiler (auto-detected, use -Djmh.blackhole.autoDetect=false to disable)
+# Warmup: 1 iterations, 1 s each
+# Measurement: 2 iterations, 1 s each
+# Timeout: 10 min per iteration
+# Threads: 1 thread, will synchronize iterations
+# Benchmark mode: Average time, time/op
+# Benchmark: valhalla.jmh.E9Sim.frame
+# Parameters: (mode = 4, particles = 150000)
+
+# Run progress: 73.08% complete, ETA 00:00:27
+# Fork: 1 of 1
+WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:~/.m2/repository/org/openjdk/jmh/jmh-core/1.37/jmh-core-1.37.jar)
+WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
+WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
+# Warmup Iteration   1: 18.735 ms/op
+Iteration   1: 11.570 ms/op
+                 gc.alloc.rate:      7910.134 MB/sec
+                 gc.alloc.rate.norm: 96000068.989 B/op
+                 gc.count:           7.000 counts
+                 gc.time:            19.000 ms
+
+Iteration   2: 13.634 ms/op
+                 gc.alloc.rate:      6790.538 MB/sec
+                 gc.alloc.rate.norm: 97096357.671 B/op
+                 gc.count:           6.000 counts
+                 gc.time:            17.000 ms
+
+
+
+Result "valhalla.jmh.E9Sim.frame":
+  12.602 ms/op
+
+Secondary result "valhalla.jmh.E9Sim.frame:gc.alloc.rate":
+  7350.336 MB/sec
+
+Secondary result "valhalla.jmh.E9Sim.frame:gc.alloc.rate.norm":
+  96548213.330 B/op
+
+Secondary result "valhalla.jmh.E9Sim.frame:gc.count":
+  6.500 counts
+
+Secondary result "valhalla.jmh.E9Sim.frame:gc.time":
+  18.000 ms
+
+
+# JMH version: 1.37
+# VM version: JDK 28-ea, OpenJDK 64-Bit Server VM, 28-ea+19-1485
+# VM invoker: ~/.sdkman/candidates/java/28.0.0.0+ea.19-open/bin/java
+# VM options: --enable-preview -Dclojure.compiler.direct-linking=true -Xms2g -Xmx2g
+# Blackhole mode: compiler (auto-detected, use -Djmh.blackhole.autoDetect=false to disable)
+# Warmup: 1 iterations, 1 s each
+# Measurement: 2 iterations, 1 s each
+# Timeout: 10 min per iteration
+# Threads: 1 thread, will synchronize iterations
+# Benchmark mode: Average time, time/op
+# Benchmark: valhalla.jmh.E9Sim.frame
+# Parameters: (mode = 5, particles = 150000)
+
+# Run progress: 76.92% complete, ETA 00:00:23
+# Fork: 1 of 1
+WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:~/.m2/repository/org/openjdk/jmh/jmh-core/1.37/jmh-core-1.37.jar)
+WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
+WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
+# Warmup Iteration   1: 31.834 ms/op
+Iteration   1: 26.578 ms/op
+                 gc.alloc.rate:      3486.919 MB/sec
+                 gc.alloc.rate.norm: 97200156.488 B/op
+                 gc.count:           3.000 counts
+                 gc.time:            16.000 ms
+
+Iteration   2: 34.038 ms/op
+                 gc.alloc.rate:      2722.843 MB/sec
+                 gc.alloc.rate.norm: 97200200.000 B/op
+                 gc.count:           3.000 counts
+                 gc.time:            17.000 ms
+
+
+
+Result "valhalla.jmh.E9Sim.frame":
+  30.308 ms/op
+
+Secondary result "valhalla.jmh.E9Sim.frame:gc.alloc.rate":
+  3104.881 MB/sec
+
+Secondary result "valhalla.jmh.E9Sim.frame:gc.alloc.rate.norm":
+  97200178.244 B/op
+
+Secondary result "valhalla.jmh.E9Sim.frame:gc.count":
+  3.000 counts
+
+Secondary result "valhalla.jmh.E9Sim.frame:gc.time":
+  16.500 ms
+
+
+# JMH version: 1.37
+# VM version: JDK 28-ea, OpenJDK 64-Bit Server VM, 28-ea+19-1485
+# VM invoker: ~/.sdkman/candidates/java/28.0.0.0+ea.19-open/bin/java
+# VM options: --enable-preview -Dclojure.compiler.direct-linking=true -Xms2g -Xmx2g
+# Blackhole mode: compiler (auto-detected, use -Djmh.blackhole.autoDetect=false to disable)
+# Warmup: 1 iterations, 1 s each
+# Measurement: 2 iterations, 1 s each
+# Timeout: 10 min per iteration
+# Threads: 1 thread, will synchronize iterations
+# Benchmark mode: Average time, time/op
+# Benchmark: valhalla.jmh.E9Sim.frame
+# Parameters: (mode = 6, particles = 150000)
+
+# Run progress: 80.77% complete, ETA 00:00:19
+# Fork: 1 of 1
+WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:~/.m2/repository/org/openjdk/jmh/jmh-core/1.37/jmh-core-1.37.jar)
+WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
+WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
+# Warmup Iteration   1: 12.760 ms/op
+Iteration   1: 12.737 ms/op
+                 gc.alloc.rate:      808.520 MB/sec
+                 gc.alloc.rate.norm: 10800075.810 B/op
+                 gc.count:           ≈ 0 counts
+
+Iteration   2: 13.354 ms/op
+                 gc.alloc.rate:      796.843 MB/sec
+                 gc.alloc.rate.norm: 11161407.500 B/op
+                 gc.count:           1.000 counts
+                 gc.time:            4.000 ms
+
+
+
+Result "valhalla.jmh.E9Sim.frame":
+  13.045 ms/op
+
+Secondary result "valhalla.jmh.E9Sim.frame:gc.alloc.rate":
+  802.682 MB/sec
+
+Secondary result "valhalla.jmh.E9Sim.frame:gc.alloc.rate.norm":
+  10980741.655 B/op
+
+Secondary result "valhalla.jmh.E9Sim.frame:gc.count":
+  0.500 counts
+
+Secondary result "valhalla.jmh.E9Sim.frame:gc.time":
+  2.000 ms
+
+
+# JMH version: 1.37
+# VM version: JDK 28-ea, OpenJDK 64-Bit Server VM, 28-ea+19-1485
+# VM invoker: ~/.sdkman/candidates/java/28.0.0.0+ea.19-open/bin/java
+# VM options: -Dclojure.compiler.direct-linking=true -Xms2g -Xmx2g
+# Blackhole mode: compiler (auto-detected, use -Djmh.blackhole.autoDetect=false to disable)
+# Warmup: 1 iterations, 1 s each
+# Measurement: 2 iterations, 1 s each
+# Timeout: 10 min per iteration
+# Threads: 1 thread, will synchronize iterations
+# Benchmark mode: Average time, time/op
+# Benchmark: valhalla.jmh.IdentityE3.identity
+
+# Run progress: 84.62% complete, ETA 00:00:15
+# Fork: 1 of 1
+WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:~/.m2/repository/org/openjdk/jmh/jmh-core/1.37/jmh-core-1.37.jar)
+WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
+WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
+# Warmup Iteration   1: 5.392 ns/op
+Iteration   1: 3.970 ns/op
+                 gc.alloc.rate:      7686.449 MB/sec
+                 gc.alloc.rate.norm: 32.000 B/op
+                 gc.count:           7.000 counts
+                 gc.time:            20.000 ms
+
+Iteration   2: 3.892 ns/op
+                 gc.alloc.rate:      7838.961 MB/sec
+                 gc.alloc.rate.norm: 32.000 B/op
+                 gc.count:           7.000 counts
+                 gc.time:            9.000 ms
+
+
+
+Result "valhalla.jmh.IdentityE3.identity":
+  3.931 ns/op
+
+Secondary result "valhalla.jmh.IdentityE3.identity:gc.alloc.rate":
+  7762.705 MB/sec
+
+Secondary result "valhalla.jmh.IdentityE3.identity:gc.alloc.rate.norm":
+  32.000 B/op
+
+Secondary result "valhalla.jmh.IdentityE3.identity:gc.count":
+  7.000 counts
+
+Secondary result "valhalla.jmh.IdentityE3.identity:gc.time":
+  14.500 ms
+
+
+# JMH version: 1.37
+# VM version: JDK 28-ea, OpenJDK 64-Bit Server VM, 28-ea+19-1485
+# VM invoker: ~/.sdkman/candidates/java/28.0.0.0+ea.19-open/bin/java
+# VM options: -Dclojure.compiler.direct-linking=true -Xms2g -Xmx2g
+# Blackhole mode: compiler (auto-detected, use -Djmh.blackhole.autoDetect=false to disable)
+# Warmup: 1 iterations, 1 s each
+# Measurement: 2 iterations, 1 s each
+# Timeout: 10 min per iteration
+# Threads: 1 thread, will synchronize iterations
+# Benchmark mode: Average time, time/op
+# Benchmark: valhalla.jmh.IdentitySim.frame
+# Parameters: (mode = 1, particles = 150000)
+
+# Run progress: 88.46% complete, ETA 00:00:11
+# Fork: 1 of 1
+WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:~/.m2/repository/org/openjdk/jmh/jmh-core/1.37/jmh-core-1.37.jar)
+WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
+WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
+# Warmup Iteration   1: 4.974 ms/op
+Iteration   1: 5.154 ms/op
+                 gc.alloc.rate:      0.026 MB/sec
+                 gc.alloc.rate.norm: 141.091 B/op
+                 gc.count:           ≈ 0 counts
+
+Iteration   2: 5.365 ms/op
+                 gc.alloc.rate:      0.059 MB/sec
+                 gc.alloc.rate.norm: 331.120 B/op
+                 gc.count:           ≈ 0 counts
+
+
+
+Result "valhalla.jmh.IdentitySim.frame":
+  5.260 ms/op
+
+Secondary result "valhalla.jmh.IdentitySim.frame:gc.alloc.rate":
+  0.042 MB/sec
+
+Secondary result "valhalla.jmh.IdentitySim.frame:gc.alloc.rate.norm":
+  236.105 B/op
+
+Secondary result "valhalla.jmh.IdentitySim.frame:gc.count":
+  ≈ 0 counts
+
+
+# JMH version: 1.37
+# VM version: JDK 28-ea, OpenJDK 64-Bit Server VM, 28-ea+19-1485
+# VM invoker: ~/.sdkman/candidates/java/28.0.0.0+ea.19-open/bin/java
+# VM options: -Dclojure.compiler.direct-linking=true -Xms2g -Xmx2g
+# Blackhole mode: compiler (auto-detected, use -Djmh.blackhole.autoDetect=false to disable)
+# Warmup: 1 iterations, 1 s each
+# Measurement: 2 iterations, 1 s each
+# Timeout: 10 min per iteration
+# Threads: 1 thread, will synchronize iterations
+# Benchmark mode: Average time, time/op
+# Benchmark: valhalla.jmh.IdentitySim.frame
+# Parameters: (mode = 3, particles = 150000)
+
+# Run progress: 92.31% complete, ETA 00:00:07
+# Fork: 1 of 1
+WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:~/.m2/repository/org/openjdk/jmh/jmh-core/1.37/jmh-core-1.37.jar)
+WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
+WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
+# Warmup Iteration   1: 5.149 ms/op
+Iteration   1: 5.508 ms/op
+                 gc.alloc.rate:      0.022 MB/sec
+                 gc.alloc.rate.norm: 128.500 B/op
+                 gc.count:           ≈ 0 counts
+
+Iteration   2: 5.617 ms/op
+                 gc.alloc.rate:      0.052 MB/sec
+                 gc.alloc.rate.norm: 304.667 B/op
+                 gc.count:           ≈ 0 counts
+
+
+
+Result "valhalla.jmh.IdentitySim.frame":
+  5.563 ms/op
+
+Secondary result "valhalla.jmh.IdentitySim.frame:gc.alloc.rate":
+  0.037 MB/sec
+
+Secondary result "valhalla.jmh.IdentitySim.frame:gc.alloc.rate.norm":
+  216.583 B/op
+
+Secondary result "valhalla.jmh.IdentitySim.frame:gc.count":
+  ≈ 0 counts
+
+
+# JMH version: 1.37
+# VM version: JDK 28-ea, OpenJDK 64-Bit Server VM, 28-ea+19-1485
+# VM invoker: ~/.sdkman/candidates/java/28.0.0.0+ea.19-open/bin/java
+# VM options: -Dclojure.compiler.direct-linking=true -Xms2g -Xmx2g
+# Blackhole mode: compiler (auto-detected, use -Djmh.blackhole.autoDetect=false to disable)
+# Warmup: 1 iterations, 1 s each
+# Measurement: 2 iterations, 1 s each
+# Timeout: 10 min per iteration
+# Threads: 1 thread, will synchronize iterations
+# Benchmark mode: Average time, time/op
+# Benchmark: valhalla.jmh.IdentitySim.frame
+# Parameters: (mode = 5, particles = 150000)
+
+# Run progress: 96.15% complete, ETA 00:00:03
+# Fork: 1 of 1
+WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:~/.m2/repository/org/openjdk/jmh/jmh-core/1.37/jmh-core-1.37.jar)
+WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
+WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
+# Warmup Iteration   1: 34.513 ms/op
+Iteration   1: 24.035 ms/op
+                 gc.alloc.rate:      3855.995 MB/sec
+                 gc.alloc.rate.norm: 97200142.578 B/op
+                 gc.count:           4.000 counts
+                 gc.time:            10.000 ms
+
+Iteration   2: 21.714 ms/op
+                 gc.alloc.rate:      4267.918 MB/sec
+                 gc.alloc.rate.norm: 97200128.000 B/op
+                 gc.count:           3.000 counts
+                 gc.time:            8.000 ms
+
+
+
+Result "valhalla.jmh.IdentitySim.frame":
+  22.875 ms/op
+
+Secondary result "valhalla.jmh.IdentitySim.frame:gc.alloc.rate":
+  4061.956 MB/sec
+
+Secondary result "valhalla.jmh.IdentitySim.frame:gc.alloc.rate.norm":
+  97200135.289 B/op
+
+Secondary result "valhalla.jmh.IdentitySim.frame:gc.count":
+  3.500 counts
+
+Secondary result "valhalla.jmh.IdentitySim.frame:gc.time":
+  9.000 ms
+
+
+# Run complete. Total time: 00:01:40
+
+REMEMBER: The numbers below are just data. To gain reusable insights, you need to follow up on
+why the numbers are the way they are. Use profilers (see -prof, -lprof), design factorial
+experiments, perform baseline and negative tests that provide experimental control, make sure
+the benchmarking environment is safe on JVM/OS/HW level, ask for reviews from the domain experts.
+Do not assume the numbers tell you what you want them to tell.
+
+NOTE: Current JVM experimentally supports Compiler Blackholes, and they are in use. Please exercise
+extra caution when trusting the results, look into the generated code to check the benchmark still
+works, and factor in a small probability of new VM bugs. Additionally, while comparisons between
+different JVMs are already problematic, the performance difference caused by different Blackhole
+modes can be very significant. Please make sure you use the consistent Blackhole mode for comparisons.
+
+Benchmark                                    (mode)  (particles)         (workload)  Mode  Cnt         Score   Error   Units
+E3Accumulator.identity                          N/A          N/A                N/A  avgt    2         4.183           ns/op
+E3Accumulator.identity:gc.alloc.rate            N/A          N/A                N/A  avgt    2      7293.115          MB/sec
+E3Accumulator.identity:gc.alloc.rate.norm       N/A          N/A                N/A  avgt    2        32.000            B/op
+E3Accumulator.identity:gc.count                 N/A          N/A                N/A  avgt    2        13.000          counts
+E3Accumulator.identity:gc.time                  N/A          N/A                N/A  avgt    2        40.000              ms
+E3Accumulator.value                             N/A          N/A                N/A  avgt    2         1.475           ns/op
+E3Accumulator.value:gc.alloc.rate               N/A          N/A                N/A  avgt    2         0.008          MB/sec
+E3Accumulator.value:gc.alloc.rate.norm          N/A          N/A                N/A  avgt    2        ≈ 10⁻⁵            B/op
+E3Accumulator.value:gc.count                    N/A          N/A                N/A  avgt    2           ≈ 0          counts
+E6PixelCsumClj.identity                         N/A          N/A                N/A  avgt    2         5.022           ms/op
+E6PixelCsumClj.identity:gc.alloc.rate           N/A          N/A                N/A  avgt    2         0.006          MB/sec
+E6PixelCsumClj.identity:gc.alloc.rate.norm      N/A          N/A                N/A  avgt    2        29.652            B/op
+E6PixelCsumClj.identity:gc.count                N/A          N/A                N/A  avgt    2           ≈ 0          counts
+E6PixelCsumClj.value                            N/A          N/A                N/A  avgt    2         5.677           ms/op
+E6PixelCsumClj.value:gc.alloc.rate              N/A          N/A                N/A  avgt    2         0.006          MB/sec
+E6PixelCsumClj.value:gc.alloc.rate.norm         N/A          N/A                N/A  avgt    2        33.652            B/op
+E6PixelCsumClj.value:gc.count                   N/A          N/A                N/A  avgt    2           ≈ 0          counts
+E6PixelCsumJava.identity                        N/A          N/A                N/A  avgt    2         7.150           ms/op
+E6PixelCsumJava.identity:gc.alloc.rate          N/A          N/A                N/A  avgt    2         0.006          MB/sec
+E6PixelCsumJava.identity:gc.alloc.rate.norm     N/A          N/A                N/A  avgt    2        42.259            B/op
+E6PixelCsumJava.identity:gc.count               N/A          N/A                N/A  avgt    2           ≈ 0          counts
+E6PixelCsumJava.value                           N/A          N/A                N/A  avgt    2         6.322           ms/op
+E6PixelCsumJava.value:gc.alloc.rate             N/A          N/A                N/A  avgt    2         0.006          MB/sec
+E6PixelCsumJava.value:gc.alloc.rate.norm        N/A          N/A                N/A  avgt    2        37.754            B/op
+E6PixelCsumJava.value:gc.count                  N/A          N/A                N/A  avgt    2           ≈ 0          counts
+E7BoxedNoPreview.run                            N/A          N/A     reduce-map-inc  avgt    2         9.630           ms/op
+E7BoxedNoPreview.run:gc.alloc.rate              N/A          N/A     reduce-map-inc  avgt    2      5951.205          MB/sec
+E7BoxedNoPreview.run:gc.alloc.rate.norm         N/A          N/A     reduce-map-inc  avgt    2  59745889.292            B/op
+E7BoxedNoPreview.run:gc.count                   N/A          N/A     reduce-map-inc  avgt    2        11.000          counts
+E7BoxedNoPreview.run:gc.time                    N/A          N/A     reduce-map-inc  avgt    2        20.000              ms
+E7BoxedNoPreview.run                            N/A          N/A          transduce  avgt    2         5.549           ms/op
+E7BoxedNoPreview.run:gc.alloc.rate              N/A          N/A          transduce  avgt    2      5503.688          MB/sec
+E7BoxedNoPreview.run:gc.alloc.rate.norm         N/A          N/A          transduce  avgt    2  31997833.261            B/op
+E7BoxedNoPreview.run:gc.count                   N/A          N/A          transduce  avgt    2        10.000          counts
+E7BoxedNoPreview.run:gc.time                    N/A          N/A          transduce  avgt    2        17.000              ms
+E7BoxedNoPreview.run                            N/A          N/A  reduce-double-acc  avgt    2         4.682           ms/op
+E7BoxedNoPreview.run:gc.alloc.rate              N/A          N/A  reduce-double-acc  avgt    2      3305.682          MB/sec
+E7BoxedNoPreview.run:gc.alloc.rate.norm         N/A          N/A  reduce-double-acc  avgt    2  16000043.863            B/op
+E7BoxedNoPreview.run:gc.count                   N/A          N/A  reduce-double-acc  avgt    2         6.000          counts
+E7BoxedNoPreview.run:gc.time                    N/A          N/A  reduce-double-acc  avgt    2        14.000              ms
+E7BoxedNoPreview.run                            N/A          N/A        frequencies  avgt    2        60.160           ms/op
+E7BoxedNoPreview.run:gc.alloc.rate              N/A          N/A        frequencies  avgt    2       630.456          MB/sec
+E7BoxedNoPreview.run:gc.alloc.rate.norm         N/A          N/A        frequencies  avgt    2  39754193.380            B/op
+E7BoxedNoPreview.run:gc.count                   N/A          N/A        frequencies  avgt    2         1.000          counts
+E7BoxedNoPreview.run:gc.time                    N/A          N/A        frequencies  avgt    2         3.000              ms
+E7BoxedNoPreview.run                            N/A          N/A     boxed-loop-acc  avgt    2         2.939           ms/op
+E7BoxedNoPreview.run:gc.alloc.rate              N/A          N/A     boxed-loop-acc  avgt    2      5191.806          MB/sec
+E7BoxedNoPreview.run:gc.alloc.rate.norm         N/A          N/A     boxed-loop-acc  avgt    2  15999761.535            B/op
+E7BoxedNoPreview.run:gc.count                   N/A          N/A     boxed-loop-acc  avgt    2         9.000          counts
+E7BoxedNoPreview.run:gc.time                    N/A          N/A     boxed-loop-acc  avgt    2        15.000              ms
+E7BoxedPreview.run                              N/A          N/A     reduce-map-inc  avgt    2        11.940           ms/op
+E7BoxedPreview.run:gc.alloc.rate                N/A          N/A     reduce-map-inc  avgt    2      4821.234          MB/sec
+E7BoxedPreview.run:gc.alloc.rate.norm           N/A          N/A     reduce-map-inc  avgt    2  60245903.875            B/op
+E7BoxedPreview.run:gc.count                     N/A          N/A     reduce-map-inc  avgt    2         8.000          counts
+E7BoxedPreview.run:gc.time                      N/A          N/A     reduce-map-inc  avgt    2        17.000              ms
+E7BoxedPreview.run                              N/A          N/A          transduce  avgt    2         5.117           ms/op
+E7BoxedPreview.run:gc.alloc.rate                N/A          N/A          transduce  avgt    2      5965.079          MB/sec
+E7BoxedPreview.run:gc.alloc.rate.norm           N/A          N/A          transduce  avgt    2  31997830.589            B/op
+E7BoxedPreview.run:gc.count                     N/A          N/A          transduce  avgt    2        11.000          counts
+E7BoxedPreview.run:gc.time                      N/A          N/A          transduce  avgt    2        22.000              ms
+E7BoxedPreview.run                              N/A          N/A  reduce-double-acc  avgt    2         4.136           ms/op
+E7BoxedPreview.run:gc.alloc.rate                N/A          N/A  reduce-double-acc  avgt    2      3689.797          MB/sec
+E7BoxedPreview.run:gc.alloc.rate.norm           N/A          N/A  reduce-double-acc  avgt    2  16000040.794            B/op
+E7BoxedPreview.run:gc.count                     N/A          N/A  reduce-double-acc  avgt    2         6.000          counts
+E7BoxedPreview.run:gc.time                      N/A          N/A  reduce-double-acc  avgt    2        11.000              ms
+E7BoxedPreview.run                              N/A          N/A        frequencies  avgt    2        52.020           ms/op
+E7BoxedPreview.run:gc.alloc.rate                N/A          N/A        frequencies  avgt    2       719.773          MB/sec
+E7BoxedPreview.run:gc.alloc.rate.norm           N/A          N/A        frequencies  avgt    2  39254145.056            B/op
+E7BoxedPreview.run:gc.count                     N/A          N/A        frequencies  avgt    2         1.000          counts
+E7BoxedPreview.run:gc.time                      N/A          N/A        frequencies  avgt    2         2.000              ms
+E7BoxedPreview.run                              N/A          N/A     boxed-loop-acc  avgt    2         2.869           ms/op
+E7BoxedPreview.run:gc.alloc.rate                N/A          N/A     boxed-loop-acc  avgt    2      5316.827          MB/sec
+E7BoxedPreview.run:gc.alloc.rate.norm           N/A          N/A     boxed-loop-acc  avgt    2  15999761.301            B/op
+E7BoxedPreview.run:gc.count                     N/A          N/A     boxed-loop-acc  avgt    2         9.000          counts
+E7BoxedPreview.run:gc.time                      N/A          N/A     boxed-loop-acc  avgt    2        20.000              ms
+E9Sim.frame                                       1       150000                N/A  avgt    2         5.411           ms/op
+E9Sim.frame:gc.alloc.rate                         1       150000                N/A  avgt    2         0.041          MB/sec
+E9Sim.frame:gc.alloc.rate.norm                    1       150000                N/A  avgt    2       237.647            B/op
+E9Sim.frame:gc.count                              1       150000                N/A  avgt    2           ≈ 0          counts
+E9Sim.frame                                       2       150000                N/A  avgt    2         5.016           ms/op
+E9Sim.frame:gc.alloc.rate                         2       150000                N/A  avgt    2         0.046          MB/sec
+E9Sim.frame:gc.alloc.rate.norm                    2       150000                N/A  avgt    2       244.566            B/op
+E9Sim.frame:gc.count                              2       150000                N/A  avgt    2           ≈ 0          counts
+E9Sim.frame                                       3       150000                N/A  avgt    2         5.462           ms/op
+E9Sim.frame:gc.alloc.rate                         3       150000                N/A  avgt    2         0.044          MB/sec
+E9Sim.frame:gc.alloc.rate.norm                    3       150000                N/A  avgt    2       237.563            B/op
+E9Sim.frame:gc.count                              3       150000                N/A  avgt    2           ≈ 0          counts
+E9Sim.frame                                       4       150000                N/A  avgt    2        12.602           ms/op
+E9Sim.frame:gc.alloc.rate                         4       150000                N/A  avgt    2      7350.336          MB/sec
+E9Sim.frame:gc.alloc.rate.norm                    4       150000                N/A  avgt    2  96548213.330            B/op
+E9Sim.frame:gc.count                              4       150000                N/A  avgt    2        13.000          counts
+E9Sim.frame:gc.time                               4       150000                N/A  avgt    2        36.000              ms
+E9Sim.frame                                       5       150000                N/A  avgt    2        30.308           ms/op
+E9Sim.frame:gc.alloc.rate                         5       150000                N/A  avgt    2      3104.881          MB/sec
+E9Sim.frame:gc.alloc.rate.norm                    5       150000                N/A  avgt    2  97200178.244            B/op
+E9Sim.frame:gc.count                              5       150000                N/A  avgt    2         6.000          counts
+E9Sim.frame:gc.time                               5       150000                N/A  avgt    2        33.000              ms
+E9Sim.frame                                       6       150000                N/A  avgt    2        13.045           ms/op
+E9Sim.frame:gc.alloc.rate                         6       150000                N/A  avgt    2       802.682          MB/sec
+E9Sim.frame:gc.alloc.rate.norm                    6       150000                N/A  avgt    2  10980741.655            B/op
+E9Sim.frame:gc.count                              6       150000                N/A  avgt    2         1.000          counts
+E9Sim.frame:gc.time                               6       150000                N/A  avgt    2         4.000              ms
+IdentityE3.identity                             N/A          N/A                N/A  avgt    2         3.931           ns/op
+IdentityE3.identity:gc.alloc.rate               N/A          N/A                N/A  avgt    2      7762.705          MB/sec
+IdentityE3.identity:gc.alloc.rate.norm          N/A          N/A                N/A  avgt    2        32.000            B/op
+IdentityE3.identity:gc.count                    N/A          N/A                N/A  avgt    2        14.000          counts
+IdentityE3.identity:gc.time                     N/A          N/A                N/A  avgt    2        29.000              ms
+IdentitySim.frame                                 1       150000                N/A  avgt    2         5.260           ms/op
+IdentitySim.frame:gc.alloc.rate                   1       150000                N/A  avgt    2         0.042          MB/sec
+IdentitySim.frame:gc.alloc.rate.norm              1       150000                N/A  avgt    2       236.105            B/op
+IdentitySim.frame:gc.count                        1       150000                N/A  avgt    2           ≈ 0          counts
+IdentitySim.frame                                 3       150000                N/A  avgt    2         5.563           ms/op
+IdentitySim.frame:gc.alloc.rate                   3       150000                N/A  avgt    2         0.037          MB/sec
+IdentitySim.frame:gc.alloc.rate.norm              3       150000                N/A  avgt    2       216.583            B/op
+IdentitySim.frame:gc.count                        3       150000                N/A  avgt    2           ≈ 0          counts
+IdentitySim.frame                                 5       150000                N/A  avgt    2        22.875           ms/op
+IdentitySim.frame:gc.alloc.rate                   5       150000                N/A  avgt    2      4061.956          MB/sec
+IdentitySim.frame:gc.alloc.rate.norm              5       150000                N/A  avgt    2  97200135.289            B/op
+IdentitySim.frame:gc.count                        5       150000                N/A  avgt    2         7.000          counts
+IdentitySim.frame:gc.time                         5       150000                N/A  avgt    2        18.000              ms
+
+Benchmark result is saved to ~/src.local/valhalla-test/results/jmh/m2-laptop-smoke-2026-10-14.json

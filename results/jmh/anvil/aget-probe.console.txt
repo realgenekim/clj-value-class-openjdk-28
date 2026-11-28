@@ -1,7 +1,7 @@
-== build (javac from /home/forge/jdks/jdk-28)
+== build (javac from ~/jdks/jdk-28)
 Note: Some input files use preview features of Java SE 28.
 Note: Recompile with -Xlint:preview for details.
-host:      anvil-server
+host:      x86-vm
 date:      2026-10-15 17:41:15 UTC
 config:    full   include: valhalla\.jmh\.E6AgetProbe.*
 jmh opts:  -f 5 -wi 5 -w 2s -i 10 -r 2s -prof gc
@@ -12,20 +12,20 @@ os:        Ubuntu 26.04 LTS (Linux 7.0.0-22-generic x86_64)
 power:     governor n/a; intel no_turbo/boost n/a
 load:      2.46, 2.22, 2.11 (at start)
 clojure:   clojure-1.12.1
-java_home: /home/forge/jdks/jdk-28
+java_home: ~/jdks/jdk-28
 jvm append: none
 java:      openjdk version "28-ea" 2027-03-23
 java:      OpenJDK Runtime Environment (build 28-ea+19-1485)
 java:      OpenJDK 64-Bit Server VM (build 28-ea+19-1485, mixed mode, sharing)
 jit:       C2 (UseJVMCICompiler=absent)
-== jmh full -> /home/forge/src/valhalla-test/results/jmh/anvil-server-full-aget-probe-2026-10-15.json
+== jmh full -> ~/src/valhalla-test/results/jmh/x86-vm-full-aget-probe-2026-10-15.json
 WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
-WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:/home/forge/.m2/repository/org/openjdk/jmh/jmh-core/1.37/jmh-core-1.37.jar)
+WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:~/.m2/repository/org/openjdk/jmh/jmh-core/1.37/jmh-core-1.37.jar)
 WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
 WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
 # JMH version: 1.37
 # VM version: JDK 28-ea, OpenJDK 64-Bit Server VM, 28-ea+19-1485
-# VM invoker: /home/forge/jdks/jdk-28/bin/java
+# VM invoker: ~/jdks/jdk-28/bin/java
 # VM options: --enable-preview -Dclojure.compiler.direct-linking=true -Xms2g -Xmx2g
 # Blackhole mode: compiler (auto-detected, use -Djmh.blackhole.autoDetect=false to disable)
 # Warmup: 5 iterations, 2 s each
@@ -38,7 +38,7 @@ WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
 # Run progress: 0.00% complete, ETA 00:15:00
 # Fork: 1 of 5
 WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
-WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:/home/forge/.m2/repository/org/openjdk/jmh/jmh-core/1.37/jmh-core-1.37.jar)
+WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:~/.m2/repository/org/openjdk/jmh/jmh-core/1.37/jmh-core-1.37.jar)
 WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
 WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
 # Warmup Iteration   1: 6.873 ms/op
@@ -100,7 +100,7 @@ Iteration  10: 6.535 ms/op
 # Run progress: 3.33% complete, ETA 00:15:01
 # Fork: 2 of 5
 WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
-WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:/home/forge/.m2/repository/org/openjdk/jmh/jmh-core/1.37/jmh-core-1.37.jar)
+WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:~/.m2/repository/org/openjdk/jmh/jmh-core/1.37/jmh-core-1.37.jar)
 WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
 WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
 # Warmup Iteration   1: 6.404 ms/op
@@ -162,7 +162,7 @@ Iteration  10: 6.763 ms/op
 # Run progress: 6.67% complete, ETA 00:14:30
 # Fork: 3 of 5
 WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
-WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:/home/forge/.m2/repository/org/openjdk/jmh/jmh-core/1.37/jmh-core-1.37.jar)
+WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:~/.m2/repository/org/openjdk/jmh/jmh-core/1.37/jmh-core-1.37.jar)
 WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
 WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
 # Warmup Iteration   1: 6.726 ms/op
@@ -224,7 +224,7 @@ Iteration  10: 6.654 ms/op
 # Run progress: 10.00% complete, ETA 00:13:58
 # Fork: 4 of 5
 WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
-WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:/home/forge/.m2/repository/org/openjdk/jmh/jmh-core/1.37/jmh-core-1.37.jar)
+WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:~/.m2/repository/org/openjdk/jmh/jmh-core/1.37/jmh-core-1.37.jar)
 WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
 WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
 # Warmup Iteration   1: 6.491 ms/op
@@ -286,7 +286,7 @@ Iteration  10: 6.941 ms/op
 # Run progress: 13.33% complete, ETA 00:13:27
 # Fork: 5 of 5
 WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
-WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:/home/forge/.m2/repository/org/openjdk/jmh/jmh-core/1.37/jmh-core-1.37.jar)
+WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:~/.m2/repository/org/openjdk/jmh/jmh-core/1.37/jmh-core-1.37.jar)
 WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
 WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
 # Warmup Iteration   1: 6.597 ms/op
@@ -367,7 +367,7 @@ Secondary result "valhalla.jmh.E6AgetProbe.cljAgetIdentity:gc.count":
 
 # JMH version: 1.37
 # VM version: JDK 28-ea, OpenJDK 64-Bit Server VM, 28-ea+19-1485
-# VM invoker: /home/forge/jdks/jdk-28/bin/java
+# VM invoker: ~/jdks/jdk-28/bin/java
 # VM options: --enable-preview -Dclojure.compiler.direct-linking=true -Xms2g -Xmx2g
 # Blackhole mode: compiler (auto-detected, use -Djmh.blackhole.autoDetect=false to disable)
 # Warmup: 5 iterations, 2 s each
@@ -380,7 +380,7 @@ Secondary result "valhalla.jmh.E6AgetProbe.cljAgetIdentity:gc.count":
 # Run progress: 16.67% complete, ETA 00:12:56
 # Fork: 1 of 5
 WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
-WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:/home/forge/.m2/repository/org/openjdk/jmh/jmh-core/1.37/jmh-core-1.37.jar)
+WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:~/.m2/repository/org/openjdk/jmh/jmh-core/1.37/jmh-core-1.37.jar)
 WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
 WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
 # Warmup Iteration   1: 5.689 ms/op
@@ -442,7 +442,7 @@ Iteration  10: 5.825 ms/op
 # Run progress: 20.00% complete, ETA 00:12:25
 # Fork: 2 of 5
 WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
-WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:/home/forge/.m2/repository/org/openjdk/jmh/jmh-core/1.37/jmh-core-1.37.jar)
+WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:~/.m2/repository/org/openjdk/jmh/jmh-core/1.37/jmh-core-1.37.jar)
 WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
 WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
 # Warmup Iteration   1: 5.743 ms/op
@@ -504,7 +504,7 @@ Iteration  10: 5.706 ms/op
 # Run progress: 23.33% complete, ETA 00:11:54
 # Fork: 3 of 5
 WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
-WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:/home/forge/.m2/repository/org/openjdk/jmh/jmh-core/1.37/jmh-core-1.37.jar)
+WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:~/.m2/repository/org/openjdk/jmh/jmh-core/1.37/jmh-core-1.37.jar)
 WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
 WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
 # Warmup Iteration   1: 5.812 ms/op
@@ -566,7 +566,7 @@ Iteration  10: 5.615 ms/op
 # Run progress: 26.67% complete, ETA 00:11:23
 # Fork: 4 of 5
 WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
-WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:/home/forge/.m2/repository/org/openjdk/jmh/jmh-core/1.37/jmh-core-1.37.jar)
+WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:~/.m2/repository/org/openjdk/jmh/jmh-core/1.37/jmh-core-1.37.jar)
 WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
 WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
 # Warmup Iteration   1: 5.712 ms/op
@@ -628,7 +628,7 @@ Iteration  10: 5.663 ms/op
 # Run progress: 30.00% complete, ETA 00:10:52
 # Fork: 5 of 5
 WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
-WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:/home/forge/.m2/repository/org/openjdk/jmh/jmh-core/1.37/jmh-core-1.37.jar)
+WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:~/.m2/repository/org/openjdk/jmh/jmh-core/1.37/jmh-core-1.37.jar)
 WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
 WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
 # Warmup Iteration   1: 5.597 ms/op
@@ -709,7 +709,7 @@ Secondary result "valhalla.jmh.E6AgetProbe.cljAgetValue:gc.count":
 
 # JMH version: 1.37
 # VM version: JDK 28-ea, OpenJDK 64-Bit Server VM, 28-ea+19-1485
-# VM invoker: /home/forge/jdks/jdk-28/bin/java
+# VM invoker: ~/jdks/jdk-28/bin/java
 # VM options: --enable-preview -Dclojure.compiler.direct-linking=true -Xms2g -Xmx2g
 # Blackhole mode: compiler (auto-detected, use -Djmh.blackhole.autoDetect=false to disable)
 # Warmup: 5 iterations, 2 s each
@@ -722,7 +722,7 @@ Secondary result "valhalla.jmh.E6AgetProbe.cljAgetValue:gc.count":
 # Run progress: 33.33% complete, ETA 00:10:21
 # Fork: 1 of 5
 WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
-WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:/home/forge/.m2/repository/org/openjdk/jmh/jmh-core/1.37/jmh-core-1.37.jar)
+WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:~/.m2/repository/org/openjdk/jmh/jmh-core/1.37/jmh-core-1.37.jar)
 WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
 WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
 # Warmup Iteration   1: 5.707 ms/op
@@ -784,7 +784,7 @@ Iteration  10: 5.606 ms/op
 # Run progress: 36.67% complete, ETA 00:09:50
 # Fork: 2 of 5
 WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
-WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:/home/forge/.m2/repository/org/openjdk/jmh/jmh-core/1.37/jmh-core-1.37.jar)
+WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:~/.m2/repository/org/openjdk/jmh/jmh-core/1.37/jmh-core-1.37.jar)
 WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
 WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
 # Warmup Iteration   1: 5.709 ms/op
@@ -846,7 +846,7 @@ Iteration  10: 5.736 ms/op
 # Run progress: 40.00% complete, ETA 00:09:19
 # Fork: 3 of 5
 WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
-WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:/home/forge/.m2/repository/org/openjdk/jmh/jmh-core/1.37/jmh-core-1.37.jar)
+WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:~/.m2/repository/org/openjdk/jmh/jmh-core/1.37/jmh-core-1.37.jar)
 WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
 WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
 # Warmup Iteration   1: 5.709 ms/op
@@ -908,7 +908,7 @@ Iteration  10: 5.656 ms/op
 # Run progress: 43.33% complete, ETA 00:08:47
 # Fork: 4 of 5
 WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
-WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:/home/forge/.m2/repository/org/openjdk/jmh/jmh-core/1.37/jmh-core-1.37.jar)
+WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:~/.m2/repository/org/openjdk/jmh/jmh-core/1.37/jmh-core-1.37.jar)
 WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
 WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
 # Warmup Iteration   1: 5.686 ms/op
@@ -970,7 +970,7 @@ Iteration  10: 5.612 ms/op
 # Run progress: 46.67% complete, ETA 00:08:16
 # Fork: 5 of 5
 WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
-WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:/home/forge/.m2/repository/org/openjdk/jmh/jmh-core/1.37/jmh-core-1.37.jar)
+WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:~/.m2/repository/org/openjdk/jmh/jmh-core/1.37/jmh-core-1.37.jar)
 WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
 WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
 # Warmup Iteration   1: 5.770 ms/op
@@ -1051,7 +1051,7 @@ Secondary result "valhalla.jmh.E6AgetProbe.cljTypedArgbValue:gc.count":
 
 # JMH version: 1.37
 # VM version: JDK 28-ea, OpenJDK 64-Bit Server VM, 28-ea+19-1485
-# VM invoker: /home/forge/jdks/jdk-28/bin/java
+# VM invoker: ~/jdks/jdk-28/bin/java
 # VM options: --enable-preview -Dclojure.compiler.direct-linking=true -Xms2g -Xmx2g
 # Blackhole mode: compiler (auto-detected, use -Djmh.blackhole.autoDetect=false to disable)
 # Warmup: 5 iterations, 2 s each
@@ -1064,7 +1064,7 @@ Secondary result "valhalla.jmh.E6AgetProbe.cljTypedArgbValue:gc.count":
 # Run progress: 50.00% complete, ETA 00:07:45
 # Fork: 1 of 5
 WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
-WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:/home/forge/.m2/repository/org/openjdk/jmh/jmh-core/1.37/jmh-core-1.37.jar)
+WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:~/.m2/repository/org/openjdk/jmh/jmh-core/1.37/jmh-core-1.37.jar)
 WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
 WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
 # Warmup Iteration   1: 5.628 ms/op
@@ -1126,7 +1126,7 @@ Iteration  10: 5.737 ms/op
 # Run progress: 53.33% complete, ETA 00:07:14
 # Fork: 2 of 5
 WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
-WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:/home/forge/.m2/repository/org/openjdk/jmh/jmh-core/1.37/jmh-core-1.37.jar)
+WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:~/.m2/repository/org/openjdk/jmh/jmh-core/1.37/jmh-core-1.37.jar)
 WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
 WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
 # Warmup Iteration   1: 5.654 ms/op
@@ -1188,7 +1188,7 @@ Iteration  10: 5.708 ms/op
 # Run progress: 56.67% complete, ETA 00:06:43
 # Fork: 3 of 5
 WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
-WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:/home/forge/.m2/repository/org/openjdk/jmh/jmh-core/1.37/jmh-core-1.37.jar)
+WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:~/.m2/repository/org/openjdk/jmh/jmh-core/1.37/jmh-core-1.37.jar)
 WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
 WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
 # Warmup Iteration   1: 5.944 ms/op
@@ -1250,7 +1250,7 @@ Iteration  10: 5.771 ms/op
 # Run progress: 60.00% complete, ETA 00:06:12
 # Fork: 4 of 5
 WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
-WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:/home/forge/.m2/repository/org/openjdk/jmh/jmh-core/1.37/jmh-core-1.37.jar)
+WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:~/.m2/repository/org/openjdk/jmh/jmh-core/1.37/jmh-core-1.37.jar)
 WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
 WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
 # Warmup Iteration   1: 5.650 ms/op
@@ -1312,7 +1312,7 @@ Iteration  10: 5.650 ms/op
 # Run progress: 63.33% complete, ETA 00:05:41
 # Fork: 5 of 5
 WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
-WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:/home/forge/.m2/repository/org/openjdk/jmh/jmh-core/1.37/jmh-core-1.37.jar)
+WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:~/.m2/repository/org/openjdk/jmh/jmh-core/1.37/jmh-core-1.37.jar)
 WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
 WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
 # Warmup Iteration   1: 5.703 ms/op
@@ -1393,7 +1393,7 @@ Secondary result "valhalla.jmh.E6AgetProbe.cljTypedAtValue:gc.count":
 
 # JMH version: 1.37
 # VM version: JDK 28-ea, OpenJDK 64-Bit Server VM, 28-ea+19-1485
-# VM invoker: /home/forge/jdks/jdk-28/bin/java
+# VM invoker: ~/jdks/jdk-28/bin/java
 # VM options: --enable-preview -Dclojure.compiler.direct-linking=true -Xms2g -Xmx2g
 # Blackhole mode: compiler (auto-detected, use -Djmh.blackhole.autoDetect=false to disable)
 # Warmup: 5 iterations, 2 s each
@@ -1406,7 +1406,7 @@ Secondary result "valhalla.jmh.E6AgetProbe.cljTypedAtValue:gc.count":
 # Run progress: 66.67% complete, ETA 00:05:10
 # Fork: 1 of 5
 WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
-WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:/home/forge/.m2/repository/org/openjdk/jmh/jmh-core/1.37/jmh-core-1.37.jar)
+WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:~/.m2/repository/org/openjdk/jmh/jmh-core/1.37/jmh-core-1.37.jar)
 WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
 WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
 # Warmup Iteration   1: 6.083 ms/op
@@ -1468,7 +1468,7 @@ Iteration  10: 6.166 ms/op
 # Run progress: 70.00% complete, ETA 00:04:39
 # Fork: 2 of 5
 WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
-WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:/home/forge/.m2/repository/org/openjdk/jmh/jmh-core/1.37/jmh-core-1.37.jar)
+WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:~/.m2/repository/org/openjdk/jmh/jmh-core/1.37/jmh-core-1.37.jar)
 WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
 WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
 # Warmup Iteration   1: 6.207 ms/op
@@ -1530,7 +1530,7 @@ Iteration  10: 6.136 ms/op
 # Run progress: 73.33% complete, ETA 00:04:08
 # Fork: 3 of 5
 WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
-WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:/home/forge/.m2/repository/org/openjdk/jmh/jmh-core/1.37/jmh-core-1.37.jar)
+WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:~/.m2/repository/org/openjdk/jmh/jmh-core/1.37/jmh-core-1.37.jar)
 WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
 WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
 # Warmup Iteration   1: 5.985 ms/op
@@ -1592,7 +1592,7 @@ Iteration  10: 6.126 ms/op
 # Run progress: 76.67% complete, ETA 00:03:37
 # Fork: 4 of 5
 WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
-WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:/home/forge/.m2/repository/org/openjdk/jmh/jmh-core/1.37/jmh-core-1.37.jar)
+WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:~/.m2/repository/org/openjdk/jmh/jmh-core/1.37/jmh-core-1.37.jar)
 WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
 WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
 # Warmup Iteration   1: 6.238 ms/op
@@ -1654,7 +1654,7 @@ Iteration  10: 6.151 ms/op
 # Run progress: 80.00% complete, ETA 00:03:06
 # Fork: 5 of 5
 WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
-WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:/home/forge/.m2/repository/org/openjdk/jmh/jmh-core/1.37/jmh-core-1.37.jar)
+WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:~/.m2/repository/org/openjdk/jmh/jmh-core/1.37/jmh-core-1.37.jar)
 WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
 WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
 # Warmup Iteration   1: 6.377 ms/op
@@ -1735,7 +1735,7 @@ Secondary result "valhalla.jmh.E6AgetProbe.javaIdentity:gc.count":
 
 # JMH version: 1.37
 # VM version: JDK 28-ea, OpenJDK 64-Bit Server VM, 28-ea+19-1485
-# VM invoker: /home/forge/jdks/jdk-28/bin/java
+# VM invoker: ~/jdks/jdk-28/bin/java
 # VM options: --enable-preview -Dclojure.compiler.direct-linking=true -Xms2g -Xmx2g
 # Blackhole mode: compiler (auto-detected, use -Djmh.blackhole.autoDetect=false to disable)
 # Warmup: 5 iterations, 2 s each
@@ -1748,7 +1748,7 @@ Secondary result "valhalla.jmh.E6AgetProbe.javaIdentity:gc.count":
 # Run progress: 83.33% complete, ETA 00:02:35
 # Fork: 1 of 5
 WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
-WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:/home/forge/.m2/repository/org/openjdk/jmh/jmh-core/1.37/jmh-core-1.37.jar)
+WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:~/.m2/repository/org/openjdk/jmh/jmh-core/1.37/jmh-core-1.37.jar)
 WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
 WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
 # Warmup Iteration   1: 3.138 ms/op
@@ -1810,7 +1810,7 @@ Iteration  10: 3.086 ms/op
 # Run progress: 86.67% complete, ETA 00:02:04
 # Fork: 2 of 5
 WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
-WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:/home/forge/.m2/repository/org/openjdk/jmh/jmh-core/1.37/jmh-core-1.37.jar)
+WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:~/.m2/repository/org/openjdk/jmh/jmh-core/1.37/jmh-core-1.37.jar)
 WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
 WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
 # Warmup Iteration   1: 3.140 ms/op
@@ -1872,7 +1872,7 @@ Iteration  10: 3.153 ms/op
 # Run progress: 90.00% complete, ETA 00:01:33
 # Fork: 3 of 5
 WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
-WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:/home/forge/.m2/repository/org/openjdk/jmh/jmh-core/1.37/jmh-core-1.37.jar)
+WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:~/.m2/repository/org/openjdk/jmh/jmh-core/1.37/jmh-core-1.37.jar)
 WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
 WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
 # Warmup Iteration   1: 3.147 ms/op
@@ -1934,7 +1934,7 @@ Iteration  10: 3.168 ms/op
 # Run progress: 93.33% complete, ETA 00:01:02
 # Fork: 4 of 5
 WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
-WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:/home/forge/.m2/repository/org/openjdk/jmh/jmh-core/1.37/jmh-core-1.37.jar)
+WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:~/.m2/repository/org/openjdk/jmh/jmh-core/1.37/jmh-core-1.37.jar)
 WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
 WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
 # Warmup Iteration   1: 3.220 ms/op
@@ -1996,7 +1996,7 @@ Iteration  10: 3.182 ms/op
 # Run progress: 96.67% complete, ETA 00:00:31
 # Fork: 5 of 5
 WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
-WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:/home/forge/.m2/repository/org/openjdk/jmh/jmh-core/1.37/jmh-core-1.37.jar)
+WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:~/.m2/repository/org/openjdk/jmh/jmh-core/1.37/jmh-core-1.37.jar)
 WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
 WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
 # Warmup Iteration   1: 3.228 ms/op
@@ -2115,15 +2115,15 @@ E6AgetProbe.javaValue:gc.alloc.rate               avgt   50   0.003 ±  0.001  M
 E6AgetProbe.javaValue:gc.alloc.rate.norm          avgt   50  10.033 ±  0.109    B/op
 E6AgetProbe.javaValue:gc.count                    avgt   50     ≈ 0           counts
 
-Benchmark result is saved to /home/forge/src/valhalla-test/results/jmh/anvil-server-full-aget-probe-2026-10-15.json
+Benchmark result is saved to ~/src/valhalla-test/results/jmh/x86-vm-full-aget-probe-2026-10-15.json
 == wall: 15 min 32 s
-== summary (/home/forge/src/valhalla-test/results/jmh/anvil-server-full-aget-probe-2026-10-15.md)
-# JMH results: anvil-server-full-aget-probe-2026-10-15.json
+== summary (~/src/valhalla-test/results/jmh/x86-vm-full-aget-probe-2026-10-15.md)
+# JMH results: x86-vm-full-aget-probe-2026-10-15.json
 
 ## Host
 
 ```
-host:      anvil-server
+host:      x86-vm
 date:      2026-10-15 17:41:15 UTC
 config:    full   include: valhalla\.jmh\.E6AgetProbe.*
 jmh opts:  -f 5 -wi 5 -w 2s -i 10 -r 2s -prof gc
@@ -2134,7 +2134,7 @@ os:        Ubuntu 26.04 LTS (Linux 7.0.0-22-generic x86_64)
 power:     governor n/a; intel no_turbo/boost n/a
 load:      2.46, 2.22, 2.11 (at start)
 clojure:   clojure-1.12.1
-java_home: /home/forge/jdks/jdk-28
+java_home: ~/jdks/jdk-28
 jvm append: none
 java:      openjdk version "28-ea" 2027-03-23
 java:      OpenJDK Runtime Environment (build 28-ea+19-1485)
@@ -2144,7 +2144,7 @@ jit:       C2 (UseJVMCICompiler=absent)
 
 ## JVM
 
-- OpenJDK 64-Bit Server VM 28-ea+19-1485 (jdk 28-ea) `/home/forge/jdks/jdk-28/bin/java`
+- OpenJDK 64-Bit Server VM 28-ea+19-1485 (jdk 28-ea) `~/jdks/jdk-28/bin/java`
 
 ## Fork flags
 

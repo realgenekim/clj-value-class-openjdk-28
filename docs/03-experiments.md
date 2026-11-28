@@ -3,7 +3,7 @@
 > **For quotable numbers, see [`06-jmh-results.md`](06-jmh-results.md)** (JMH, 5 forks, 99.9% CI,
 > x86 and M2). The timings below are exploratory, hand-rolled measurements.
 
-Machine: Apple Silicon MacBook (skiff), JDK `28-ea+19-1485` (sdkman `28.0.0.0+ea.19-open`),
+Machine: Apple Silicon MacBook, JDK `28-ea+19-1485` (sdkman `28.0.0.0+ea.19-open`),
 Clojure 1.12.1. JVM flags (alias `:valhalla`): `--enable-preview
 -Dclojure.compiler.direct-linking=true -Xms2g -Xmx2g`. Raw output: `results/2026-10-14-bench.txt`.
 
@@ -249,4 +249,4 @@ Speedup at 8 threads, two runs (sim fps at 1 → 8 threads in run 2):
 ## Not done yet
 - E2/E5's benchmark sim still uses 0.97 orbital speed with no drag, so nothing is eaten
   there. That's deliberate: it keeps those numbers comparable. Eating happens in E8.
-- No JMH and no `PrintInlining`/`PrintAssembly` confirmation.
+- No `PrintInlining`/`PrintAssembly` confirmation. JMH results are in [doc 06](06-jmh-results.md).

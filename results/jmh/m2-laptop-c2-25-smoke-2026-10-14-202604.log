@@ -1,0 +1,236 @@
+WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:~/.m2/repository/org/openjdk/jmh/jmh-core/1.37/jmh-core-1.37.jar)
+WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
+WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
+# JMH version: 1.37
+# VM version: JDK 25.0.2, OpenJDK 64-Bit Server VM, 25.0.2+10-69
+# VM invoker: ~/.sdkman/candidates/java/25.0.2-open/bin/java
+# VM options: -Dclojure.compiler.direct-linking=true -Xms2g -Xmx2g
+# Blackhole mode: compiler (auto-detected, use -Djmh.blackhole.autoDetect=false to disable)
+# Warmup: 3 iterations, 5 s each
+# Measurement: 2 iterations, 1 s each
+# Timeout: 10 min per iteration
+# Threads: 1 thread, will synchronize iterations
+# Benchmark mode: Average time, time/op
+# Benchmark: valhalla.jmh.IdentityE3.identity
+
+# Run progress: 0.00% complete, ETA 00:01:08
+# Fork: 1 of 1
+WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:~/.m2/repository/org/openjdk/jmh/jmh-core/1.37/jmh-core-1.37.jar)
+WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
+WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
+# Warmup Iteration   1: 4.519 ns/op
+# Warmup Iteration   2: 4.379 ns/op
+# Warmup Iteration   3: 4.562 ns/op
+Iteration   1: 6.822 ns/op
+                 gc.alloc.rate:      5590.624 MB/sec
+                 gc.alloc.rate.norm: 40.000 B/op
+                 gc.count:           5.000 counts
+                 gc.time:            5.000 ms
+
+Iteration   2: 5.596 ns/op
+                 gc.alloc.rate:      6814.181 MB/sec
+                 gc.alloc.rate.norm: 40.000 B/op
+                 gc.count:           6.000 counts
+                 gc.time:            18.000 ms
+
+
+
+Result "valhalla.jmh.IdentityE3.identity":
+  6.209 ns/op
+
+Secondary result "valhalla.jmh.IdentityE3.identity:gc.alloc.rate":
+  6202.402 MB/sec
+
+Secondary result "valhalla.jmh.IdentityE3.identity:gc.alloc.rate.norm":
+  40.000 B/op
+
+Secondary result "valhalla.jmh.IdentityE3.identity:gc.count":
+  5.500 counts
+
+Secondary result "valhalla.jmh.IdentityE3.identity:gc.time":
+  11.500 ms
+
+
+# JMH version: 1.37
+# VM version: JDK 25.0.2, OpenJDK 64-Bit Server VM, 25.0.2+10-69
+# VM invoker: ~/.sdkman/candidates/java/25.0.2-open/bin/java
+# VM options: -Dclojure.compiler.direct-linking=true -Xms2g -Xmx2g
+# Blackhole mode: compiler (auto-detected, use -Djmh.blackhole.autoDetect=false to disable)
+# Warmup: 3 iterations, 5 s each
+# Measurement: 2 iterations, 1 s each
+# Timeout: 10 min per iteration
+# Threads: 1 thread, will synchronize iterations
+# Benchmark mode: Average time, time/op
+# Benchmark: valhalla.jmh.IdentitySim.frame
+# Parameters: (mode = 1, particles = 150000)
+
+# Run progress: 25.00% complete, ETA 00:00:54
+# Fork: 1 of 1
+WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:~/.m2/repository/org/openjdk/jmh/jmh-core/1.37/jmh-core-1.37.jar)
+WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
+WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
+# Warmup Iteration   1: 7.594 ms/op
+# Warmup Iteration   2: 6.071 ms/op
+# Warmup Iteration   3: 5.692 ms/op
+Iteration   1: 5.212 ms/op
+                 gc.alloc.rate:      0.223 MB/sec
+                 gc.alloc.rate.norm: 1219.262 B/op
+                 gc.count:           ≈ 0 counts
+
+Iteration   2: 5.264 ms/op
+                 gc.alloc.rate:      0.204 MB/sec
+                 gc.alloc.rate.norm: 1128.040 B/op
+                 gc.count:           ≈ 0 counts
+
+
+
+Result "valhalla.jmh.IdentitySim.frame":
+  5.238 ms/op
+
+Secondary result "valhalla.jmh.IdentitySim.frame:gc.alloc.rate":
+  0.214 MB/sec
+
+Secondary result "valhalla.jmh.IdentitySim.frame:gc.alloc.rate.norm":
+  1173.651 B/op
+
+Secondary result "valhalla.jmh.IdentitySim.frame:gc.count":
+  ≈ 0 counts
+
+
+# JMH version: 1.37
+# VM version: JDK 25.0.2, OpenJDK 64-Bit Server VM, 25.0.2+10-69
+# VM invoker: ~/.sdkman/candidates/java/25.0.2-open/bin/java
+# VM options: -Dclojure.compiler.direct-linking=true -Xms2g -Xmx2g
+# Blackhole mode: compiler (auto-detected, use -Djmh.blackhole.autoDetect=false to disable)
+# Warmup: 3 iterations, 5 s each
+# Measurement: 2 iterations, 1 s each
+# Timeout: 10 min per iteration
+# Threads: 1 thread, will synchronize iterations
+# Benchmark mode: Average time, time/op
+# Benchmark: valhalla.jmh.IdentitySim.frame
+# Parameters: (mode = 3, particles = 150000)
+
+# Run progress: 50.00% complete, ETA 00:00:36
+# Fork: 1 of 1
+WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:~/.m2/repository/org/openjdk/jmh/jmh-core/1.37/jmh-core-1.37.jar)
+WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
+WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
+# Warmup Iteration   1: 5.615 ms/op
+# Warmup Iteration   2: 6.150 ms/op
+# Warmup Iteration   3: 5.396 ms/op
+Iteration   1: 5.342 ms/op
+                 gc.alloc.rate:      0.224 MB/sec
+                 gc.alloc.rate.norm: 1256.965 B/op
+                 gc.count:           ≈ 0 counts
+
+Iteration   2: 6.535 ms/op
+                 gc.alloc.rate:      0.233 MB/sec
+                 gc.alloc.rate.norm: 1596.994 B/op
+                 gc.count:           ≈ 0 counts
+
+
+
+Result "valhalla.jmh.IdentitySim.frame":
+  5.939 ms/op
+
+Secondary result "valhalla.jmh.IdentitySim.frame:gc.alloc.rate":
+  0.229 MB/sec
+
+Secondary result "valhalla.jmh.IdentitySim.frame:gc.alloc.rate.norm":
+  1426.979 B/op
+
+Secondary result "valhalla.jmh.IdentitySim.frame:gc.count":
+  ≈ 0 counts
+
+
+# JMH version: 1.37
+# VM version: JDK 25.0.2, OpenJDK 64-Bit Server VM, 25.0.2+10-69
+# VM invoker: ~/.sdkman/candidates/java/25.0.2-open/bin/java
+# VM options: -Dclojure.compiler.direct-linking=true -Xms2g -Xmx2g
+# Blackhole mode: compiler (auto-detected, use -Djmh.blackhole.autoDetect=false to disable)
+# Warmup: 3 iterations, 5 s each
+# Measurement: 2 iterations, 1 s each
+# Timeout: 10 min per iteration
+# Threads: 1 thread, will synchronize iterations
+# Benchmark mode: Average time, time/op
+# Benchmark: valhalla.jmh.IdentitySim.frame
+# Parameters: (mode = 5, particles = 150000)
+
+# Run progress: 75.00% complete, ETA 00:00:17
+# Fork: 1 of 1
+WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:~/.m2/repository/org/openjdk/jmh/jmh-core/1.37/jmh-core-1.37.jar)
+WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
+WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
+# Warmup Iteration   1: 31.724 ms/op
+# Warmup Iteration   2: 28.235 ms/op
+# Warmup Iteration   3: 27.049 ms/op
+Iteration   1: 25.765 ms/op
+                 gc.alloc.rate:      4396.301 MB/sec
+                 gc.alloc.rate.norm: 118794718.667 B/op
+                 gc.count:           4.000 counts
+                 gc.time:            4.000 ms
+
+Iteration   2: 26.562 ms/op
+                 gc.alloc.rate:      4264.430 MB/sec
+                 gc.alloc.rate.norm: 118794078.049 B/op
+                 gc.count:           3.000 counts
+                 gc.time:            3.000 ms
+
+
+
+Result "valhalla.jmh.IdentitySim.frame":
+  26.164 ms/op
+
+Secondary result "valhalla.jmh.IdentitySim.frame:gc.alloc.rate":
+  4330.366 MB/sec
+
+Secondary result "valhalla.jmh.IdentitySim.frame:gc.alloc.rate.norm":
+  118794398.358 B/op
+
+Secondary result "valhalla.jmh.IdentitySim.frame:gc.count":
+  3.500 counts
+
+Secondary result "valhalla.jmh.IdentitySim.frame:gc.time":
+  3.500 ms
+
+
+# Run complete. Total time: 00:01:12
+
+REMEMBER: The numbers below are just data. To gain reusable insights, you need to follow up on
+why the numbers are the way they are. Use profilers (see -prof, -lprof), design factorial
+experiments, perform baseline and negative tests that provide experimental control, make sure
+the benchmarking environment is safe on JVM/OS/HW level, ask for reviews from the domain experts.
+Do not assume the numbers tell you what you want them to tell.
+
+NOTE: Current JVM experimentally supports Compiler Blackholes, and they are in use. Please exercise
+extra caution when trusting the results, look into the generated code to check the benchmark still
+works, and factor in a small probability of new VM bugs. Additionally, while comparisons between
+different JVMs are already problematic, the performance difference caused by different Blackhole
+modes can be very significant. Please make sure you use the consistent Blackhole mode for comparisons.
+
+Benchmark                               (mode)  (particles)  Mode  Cnt          Score   Error   Units
+IdentityE3.identity                        N/A          N/A  avgt    2          6.209           ns/op
+IdentityE3.identity:gc.alloc.rate          N/A          N/A  avgt    2       6202.402          MB/sec
+IdentityE3.identity:gc.alloc.rate.norm     N/A          N/A  avgt    2         40.000            B/op
+IdentityE3.identity:gc.count               N/A          N/A  avgt    2         11.000          counts
+IdentityE3.identity:gc.time                N/A          N/A  avgt    2         23.000              ms
+IdentitySim.frame                            1       150000  avgt    2          5.238           ms/op
+IdentitySim.frame:gc.alloc.rate              1       150000  avgt    2          0.214          MB/sec
+IdentitySim.frame:gc.alloc.rate.norm         1       150000  avgt    2       1173.651            B/op
+IdentitySim.frame:gc.count                   1       150000  avgt    2            ≈ 0          counts
+IdentitySim.frame                            3       150000  avgt    2          5.939           ms/op
+IdentitySim.frame:gc.alloc.rate              3       150000  avgt    2          0.229          MB/sec
+IdentitySim.frame:gc.alloc.rate.norm         3       150000  avgt    2       1426.979            B/op
+IdentitySim.frame:gc.count                   3       150000  avgt    2            ≈ 0          counts
+IdentitySim.frame                            5       150000  avgt    2         26.164           ms/op
+IdentitySim.frame:gc.alloc.rate              5       150000  avgt    2       4330.366          MB/sec
+IdentitySim.frame:gc.alloc.rate.norm         5       150000  avgt    2  118794398.358            B/op
+IdentitySim.frame:gc.count                   5       150000  avgt    2          7.000          counts
+IdentitySim.frame:gc.time                    5       150000  avgt    2          7.000              ms
+
+Benchmark result is saved to ~/src.local/valhalla-test/results/jmh/m2-laptop-c2-25-smoke-2026-10-14-202604.json

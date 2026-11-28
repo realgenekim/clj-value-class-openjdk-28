@@ -5,7 +5,7 @@ Astra reviewed the research, and I cross-checked the harness and raw fork data. 
 Ranked by how much they change the story:
 
 1. **Oracle Graal’s x86 average hides two different compiler outcomes.**  
-   The reported **65 MB/frame, 19.575 ms** is not a consistent intermediate result. In the [raw Oracle JSON](/Users/genekim/src.local/valhalla-test/results/jmh/anvil/anvil-server-graal-oracle-2026-10-15.json), three forks allocate approximately **108 MB/frame** and run near **21 ms**; two allocate approximately **62 bytes/frame** and run near **17.44 ms**. Oracle *can* eliminate the allocation here. The interesting problem is why compilation succeeds inconsistently.
+   The reported **65 MB/frame, 19.575 ms** is not a consistent intermediate result. In the [raw Oracle JSON](../results/jmh/anvil/x86-vm-graal-oracle-2026-10-15.json), three forks allocate approximately **108 MB/frame** and run near **21 ms**; two allocate approximately **62 bytes/frame** and run near **17.44 ms**. Oracle *can* eliminate the allocation here. The interesting problem is why compilation succeeds inconsistently.
 
 2. **The unexplained 72 B/particle may be Clojure overhead, not failed value scalarization.**  
    Astra noticed this accounting identity for 150,000 particles and eight substeps:
@@ -20,7 +20,7 @@ Ranked by how much they change the story:
    Eighteen matches **two initial vectors plus two carried vectors per substep**. Small differences fit early exits when particles are eaten. This strongly suggests two independently removable allocation sources. It is an inference, but a remarkably specific one.
 
 3. **Graal CE makes the apparent Valhalla scalarization advantage largely disappear.**  
-   The accumulator drops from C2’s **32–40 B/iteration** to effectively zero with either values or Graal identity objects. On M2, Graal CE identity carry runs in **10.864 ms**, beating C2 value carry at **11.565 ms**. The distinction between language semantics and compiler capability becomes unusually tangible here. [docs/06 §2](/Users/genekim/src.local/valhalla-test/docs/06-jmh-results.md)
+   The accumulator drops from C2’s **32–40 B/iteration** to effectively zero with either values or Graal identity objects. On M2, Graal CE identity carry runs in **10.864 ms**, beating C2 value carry at **11.565 ms**. The distinction between language semantics and compiler capability becomes unusually tangible here. [docs/06 §2](../docs/06-jmh-results.md)
 
 4. **Flattening exposes checked arithmetic as a substantial cost.**  
    On the x86 flat array, unchecked Clojure improves **5.662 → 3.776 ms**, approximately **1.50×**. Java with checked long arithmetic takes **5.832 ms**, supporting the explanation. A storage improvement has moved the bottleneck into language semantics.
@@ -33,7 +33,7 @@ Ranked by how much they change the story:
 
 ## 2. Cool things
 
-**For Clojure:** the [94-line macro](/Users/genekim/src.local/valhalla-test/src/valhalla/defvalue.clj) is an excellent demonstration of language extensibility. It reaches a new JVM representation through the ClassFile API without waiting for a Clojure compiler release. That is a useful prototype, even with its acknowledged AOT and interoperability limitations.
+**For Clojure:** the [94-line macro](../src/valhalla/defvalue.clj) is an excellent demonstration of language extensibility. It reaches a new JVM representation through the ClassFile API without waiting for a Clojure compiler release. That is a useful prototype, even with its acknowledged AOT and interoperability limitations.
 
 The same-source identity/value kernels are also valuable. They let readers separate:
 
@@ -53,7 +53,7 @@ I would describe the novelty as **a useful cross-language experiment and diagnos
 
 ### The five public claims
 
-The list in [docs/06](/Users/genekim/src.local/valhalla-test/docs/06-jmh-results.md) needs these qualifications:
+The list in [docs/06](../docs/06-jmh-results.md) needs these qualifications:
 
 | Claim | Assessment |
 |---|---|
@@ -75,7 +75,7 @@ The probes change more than an access method:
 - Probe: Java-defined `IPPixel` and `PPixel`.
 - Construction, allocation history, namespace loading, and setup execution differ.
 
-See [E6PixelCsumClj.java](/Users/genekim/src.local/valhalla-test/bench/java/valhalla/jmh/E6PixelCsumClj.java), [E6AgetProbe.java](/Users/genekim/src.local/valhalla-test/bench/java-preview/valhalla/jmh/E6AgetProbe.java), and [value.clj](/Users/genekim/src.local/valhalla-test/bench/clj/valhalla/bench/value.clj).
+See [E6PixelCsumClj.java](../bench/java/valhalla/jmh/E6PixelCsumClj.java), [E6AgetProbe.java](../bench/java-preview/valhalla/jmh/E6AgetProbe.java), and [value.clj](../bench/clj/valhalla/bench/value.clj).
 
 The arithmetic experiment convincingly explains a large cost on the flat path. It does **not yet explain why the original identity path was so much faster**.
 
@@ -91,13 +91,13 @@ Also, `E6LoopShape` does not measure checked identity itself: the displayed **1.
 
 ### Several documentation claims need correction
 
-- [docs/05](/Users/genekim/src.local/valhalla-test/docs/05-when-to-use-value-classes.md) still reports the discredited **2.3× boxed-loop regression**.
+- [docs/05](../docs/05-when-to-use-value-classes.md) still reports the discredited **2.3× boxed-loop regression**.
 - Its “allocation → 0” description improperly groups accumulator and carry results.
 - “Value-carry is not fully scalarized” is unproven without allocation attribution.
-- [docs/04](/Users/genekim/src.local/valhalla-test/docs/04-roadmap-and-ceiling.md) treats primitive-array performance as a universal ceiling and future array-of-structs performance as equivalent. Neither follows automatically.
+- [docs/04](../docs/04-roadmap-and-ceiling.md) treats primitive-array performance as a universal ceiling and future array-of-structs performance as equivalent. Neither follows automatically.
 - Its bandwidth arithmetic is inconsistent: **200k × 48 B = 9.6 MB**. Reading and writing six doubles is **96 B/particle**, giving 19.2 MB of logical traffic.
 - Its SIMD and multicore forecasts are hypotheses, not measured consequences of Valhalla.
-- Carry and sweep are not strictly the same simulation schedule: [viz.clj](/Users/genekim/src.local/valhalla-test/src/valhalla/viz.clj:115) explicitly says eaten carry particles sit out the remaining substeps. This does not invalidate identity-versus-value carry, but weakens an exact sweep-versus-carry causal comparison.
+- Carry and sweep are not strictly the same simulation schedule: [viz.clj](../src/valhalla/viz.clj#L115) explicitly says eaten carry particles sit out the remaining substeps. This does not invalidate identity-versus-value carry, but weakens an exact sweep-versus-carry causal comparison.
 - The current identity-only copy has different function signatures from current `viz.clj`. Benchmark receipts should identify source commits, not assume the present checkout reproduces the historical compiled shape.
 
 ## 4. Unexplained results

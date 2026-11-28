@@ -109,7 +109,6 @@ This project started from, and replicates parts of:
 4. [`docs/06-jmh-results.md`](docs/06-jmh-results.md): **the quotable numbers**: JMH on x86 and Apple M2, value vs identity, C2 vs Graal, with app-mode key
 5. [`docs/04-roadmap-and-ceiling.md`](docs/04-roadmap-and-ceiling.md): what future Valhalla work (null-restricted, tearable values, specialization) and the Vector API could add, and the ceiling
 6. [`docs/05-when-to-use-value-classes.md`](docs/05-when-to-use-value-classes.md): guidance on whether and when to use value classes and the JDK 28 EA
-7. [`logs/`](logs/): captain's log, the narrative of the session
 
 ## Setup
 ```sh

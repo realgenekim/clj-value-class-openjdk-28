@@ -1,0 +1,2443 @@
+WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:~/.m2/repository/org/openjdk/jmh/jmh-core/1.37/jmh-core-1.37.jar)
+WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
+WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
+# JMH version: 1.37
+# VM version: JDK 28-ea, OpenJDK 64-Bit Server VM, 28-ea+19-1485
+# VM invoker: ~/jdks/jdk-28/bin/java
+# VM options: --enable-preview -Dclojure.compiler.direct-linking=true -Xms2g -Xmx2g
+# Blackhole mode: compiler (auto-detected, use -Djmh.blackhole.autoDetect=false to disable)
+# Warmup: 5 iterations, 2 s each
+# Measurement: 10 iterations, 2 s each
+# Timeout: 10 min per iteration
+# Threads: 1 thread, will synchronize iterations
+# Benchmark mode: Average time, time/op
+# Benchmark: valhalla.jmh.E6LoopShape.cljCheckedValue
+
+# Run progress: 0.00% complete, ETA 00:17:30
+# Fork: 1 of 5
+WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:~/.m2/repository/org/openjdk/jmh/jmh-core/1.37/jmh-core-1.37.jar)
+WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
+WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
+# Warmup Iteration   1: 5.656 ms/op
+# Warmup Iteration   2: 5.645 ms/op
+# Warmup Iteration   3: 5.682 ms/op
+# Warmup Iteration   4: 5.653 ms/op
+# Warmup Iteration   5: 5.779 ms/op
+Iteration   1: 5.632 ms/op
+                 gc.alloc.rate:      0.003 MB/sec
+                 gc.alloc.rate.norm: 17.843 B/op
+                 gc.count:           ≈ 0 counts
+
+Iteration   2: 5.583 ms/op
+                 gc.alloc.rate:      0.003 MB/sec
+                 gc.alloc.rate.norm: 17.694 B/op
+                 gc.count:           ≈ 0 counts
+
+Iteration   3: 5.611 ms/op
+                 gc.alloc.rate:      0.003 MB/sec
+                 gc.alloc.rate.norm: 17.793 B/op
+                 gc.count:           ≈ 0 counts
+
+Iteration   4: 5.603 ms/op
+                 gc.alloc.rate:      0.003 MB/sec
+                 gc.alloc.rate.norm: 17.793 B/op
+                 gc.count:           ≈ 0 counts
+
+Iteration   5: 5.598 ms/op
+                 gc.alloc.rate:      0.003 MB/sec
+                 gc.alloc.rate.norm: 17.743 B/op
+                 gc.count:           ≈ 0 counts
+
+Iteration   6: 5.634 ms/op
+                 gc.alloc.rate:      0.003 MB/sec
+                 gc.alloc.rate.norm: 17.843 B/op
+                 gc.count:           ≈ 0 counts
+
+Iteration   7: 5.669 ms/op
+                 gc.alloc.rate:      0.003 MB/sec
+                 gc.alloc.rate.norm: 17.853 B/op
+                 gc.count:           ≈ 0 counts
+
+Iteration   8: 5.832 ms/op
+                 gc.alloc.rate:      0.003 MB/sec
+                 gc.alloc.rate.norm: 18.519 B/op
+                 gc.count:           ≈ 0 counts
+
+Iteration   9: 5.732 ms/op
+                 gc.alloc.rate:      0.003 MB/sec
+                 gc.alloc.rate.norm: 18.201 B/op
+                 gc.count:           ≈ 0 counts
+
+Iteration  10: 5.699 ms/op
+                 gc.alloc.rate:      0.003 MB/sec
+                 gc.alloc.rate.norm: 18.097 B/op
+                 gc.count:           ≈ 0 counts
+
+
+# Run progress: 2.86% complete, ETA 00:17:37
+# Fork: 2 of 5
+WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:~/.m2/repository/org/openjdk/jmh/jmh-core/1.37/jmh-core-1.37.jar)
+WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
+WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
+# Warmup Iteration   1: 5.750 ms/op
+# Warmup Iteration   2: 5.717 ms/op
+# Warmup Iteration   3: 5.673 ms/op
+# Warmup Iteration   4: 5.791 ms/op
+# Warmup Iteration   5: 5.673 ms/op
+Iteration   1: 5.718 ms/op
+                 gc.alloc.rate:      0.003 MB/sec
+                 gc.alloc.rate.norm: 18.149 B/op
+                 gc.count:           ≈ 0 counts
+
+Iteration   2: 5.680 ms/op
+                 gc.alloc.rate:      0.003 MB/sec
+                 gc.alloc.rate.norm: 17.994 B/op
+                 gc.count:           ≈ 0 counts
+
+Iteration   3: 5.631 ms/op
+                 gc.alloc.rate:      0.003 MB/sec
+                 gc.alloc.rate.norm: 17.843 B/op
+                 gc.count:           ≈ 0 counts
+
+Iteration   4: 5.644 ms/op
+                 gc.alloc.rate:      0.003 MB/sec
+                 gc.alloc.rate.norm: 17.893 B/op
+                 gc.count:           ≈ 0 counts
+
+Iteration   5: 5.719 ms/op
+                 gc.alloc.rate:      0.003 MB/sec
+                 gc.alloc.rate.norm: 18.149 B/op
+                 gc.count:           ≈ 0 counts
+
+Iteration   6: 5.659 ms/op
+                 gc.alloc.rate:      0.003 MB/sec
+                 gc.alloc.rate.norm: 17.944 B/op
+                 gc.count:           ≈ 0 counts
+
+Iteration   7: 5.714 ms/op
+                 gc.alloc.rate:      0.003 MB/sec
+                 gc.alloc.rate.norm: 18.097 B/op
+                 gc.count:           ≈ 0 counts
+
+Iteration   8: 5.689 ms/op
+                 gc.alloc.rate:      0.003 MB/sec
+                 gc.alloc.rate.norm: 18.045 B/op
+                 gc.count:           ≈ 0 counts
+
+Iteration   9: 5.682 ms/op
+                 gc.alloc.rate:      0.003 MB/sec
+                 gc.alloc.rate.norm: 17.994 B/op
+                 gc.count:           ≈ 0 counts
+
+Iteration  10: 5.789 ms/op
+                 gc.alloc.rate:      0.003 MB/sec
+                 gc.alloc.rate.norm: 18.358 B/op
+                 gc.count:           ≈ 0 counts
+
+
+# Run progress: 5.71% complete, ETA 00:17:05
+# Fork: 3 of 5
+WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:~/.m2/repository/org/openjdk/jmh/jmh-core/1.37/jmh-core-1.37.jar)
+WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
+WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
+# Warmup Iteration   1: 5.810 ms/op
+# Warmup Iteration   2: 5.608 ms/op
+# Warmup Iteration   3: 5.630 ms/op
+# Warmup Iteration   4: 5.726 ms/op
+# Warmup Iteration   5: 5.625 ms/op
+Iteration   1: 5.636 ms/op
+                 gc.alloc.rate:      0.003 MB/sec
+                 gc.alloc.rate.norm: 17.893 B/op
+                 gc.count:           ≈ 0 counts
+
+Iteration   2: 5.652 ms/op
+                 gc.alloc.rate:      0.003 MB/sec
+                 gc.alloc.rate.norm: 17.944 B/op
+                 gc.count:           ≈ 0 counts
+
+Iteration   3: 5.606 ms/op
+                 gc.alloc.rate:      0.003 MB/sec
+                 gc.alloc.rate.norm: 17.793 B/op
+                 gc.count:           ≈ 0 counts
+
+Iteration   4: 5.638 ms/op
+                 gc.alloc.rate:      0.003 MB/sec
+                 gc.alloc.rate.norm: 17.893 B/op
+                 gc.count:           ≈ 0 counts
+
+Iteration   5: 5.669 ms/op
+                 gc.alloc.rate:      0.003 MB/sec
+                 gc.alloc.rate.norm: 17.904 B/op
+                 gc.count:           ≈ 0 counts
+
+Iteration   6: 5.675 ms/op
+                 gc.alloc.rate:      0.003 MB/sec
+                 gc.alloc.rate.norm: 17.994 B/op
+                 gc.count:           ≈ 0 counts
+
+Iteration   7: 5.748 ms/op
+                 gc.alloc.rate:      0.003 MB/sec
+                 gc.alloc.rate.norm: 18.201 B/op
+                 gc.count:           ≈ 0 counts
+
+Iteration   8: 5.735 ms/op
+                 gc.alloc.rate:      0.003 MB/sec
+                 gc.alloc.rate.norm: 18.109 B/op
+                 gc.count:           ≈ 0 counts
+
+Iteration   9: 5.616 ms/op
+                 gc.alloc.rate:      0.003 MB/sec
+                 gc.alloc.rate.norm: 17.793 B/op
+                 gc.count:           ≈ 0 counts
+
+Iteration  10: 5.637 ms/op
+                 gc.alloc.rate:      0.003 MB/sec
+                 gc.alloc.rate.norm: 17.893 B/op
+                 gc.count:           ≈ 0 counts
+
+
+# Run progress: 8.57% complete, ETA 00:16:34
+# Fork: 4 of 5
+WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:~/.m2/repository/org/openjdk/jmh/jmh-core/1.37/jmh-core-1.37.jar)
+WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
+WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
+# Warmup Iteration   1: 5.686 ms/op
+# Warmup Iteration   2: 5.688 ms/op
+# Warmup Iteration   3: 5.620 ms/op
+# Warmup Iteration   4: 5.647 ms/op
+# Warmup Iteration   5: 5.617 ms/op
+Iteration   1: 5.587 ms/op
+                 gc.alloc.rate:      0.003 MB/sec
+                 gc.alloc.rate.norm: 17.694 B/op
+                 gc.count:           ≈ 0 counts
+
+Iteration   2: 5.620 ms/op
+                 gc.alloc.rate:      0.003 MB/sec
+                 gc.alloc.rate.norm: 17.843 B/op
+                 gc.count:           ≈ 0 counts
+
+Iteration   3: 5.602 ms/op
+                 gc.alloc.rate:      0.003 MB/sec
+                 gc.alloc.rate.norm: 17.743 B/op
+                 gc.count:           ≈ 0 counts
+
+Iteration   4: 5.617 ms/op
+                 gc.alloc.rate:      0.003 MB/sec
+                 gc.alloc.rate.norm: 17.793 B/op
+                 gc.count:           ≈ 0 counts
+
+Iteration   5: 5.633 ms/op
+                 gc.alloc.rate:      0.003 MB/sec
+                 gc.alloc.rate.norm: 17.843 B/op
+                 gc.count:           ≈ 0 counts
+
+Iteration   6: 5.666 ms/op
+                 gc.alloc.rate:      0.003 MB/sec
+                 gc.alloc.rate.norm: 17.944 B/op
+                 gc.count:           ≈ 0 counts
+
+Iteration   7: 5.657 ms/op
+                 gc.alloc.rate:      0.003 MB/sec
+                 gc.alloc.rate.norm: 17.944 B/op
+                 gc.count:           ≈ 0 counts
+
+Iteration   8: 5.681 ms/op
+                 gc.alloc.rate:      0.003 MB/sec
+                 gc.alloc.rate.norm: 17.994 B/op
+                 gc.count:           ≈ 0 counts
+
+Iteration   9: 5.692 ms/op
+                 gc.alloc.rate:      0.003 MB/sec
+                 gc.alloc.rate.norm: 17.955 B/op
+                 gc.count:           ≈ 0 counts
+
+Iteration  10: 5.638 ms/op
+                 gc.alloc.rate:      0.003 MB/sec
+                 gc.alloc.rate.norm: 17.893 B/op
+                 gc.count:           ≈ 0 counts
+
+
+# Run progress: 11.43% complete, ETA 00:16:03
+# Fork: 5 of 5
+WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:~/.m2/repository/org/openjdk/jmh/jmh-core/1.37/jmh-core-1.37.jar)
+WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
+WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
+# Warmup Iteration   1: 5.804 ms/op
+# Warmup Iteration   2: 5.685 ms/op
+# Warmup Iteration   3: 5.599 ms/op
+# Warmup Iteration   4: 5.653 ms/op
+# Warmup Iteration   5: 5.645 ms/op
+Iteration   1: 5.647 ms/op
+                 gc.alloc.rate:      0.003 MB/sec
+                 gc.alloc.rate.norm: 17.893 B/op
+                 gc.count:           ≈ 0 counts
+
+Iteration   2: 5.702 ms/op
+                 gc.alloc.rate:      0.003 MB/sec
+                 gc.alloc.rate.norm: 18.097 B/op
+                 gc.count:           ≈ 0 counts
+
+Iteration   3: 5.671 ms/op
+                 gc.alloc.rate:      0.003 MB/sec
+                 gc.alloc.rate.norm: 17.994 B/op
+                 gc.count:           ≈ 0 counts
+
+Iteration   4: 5.624 ms/op
+                 gc.alloc.rate:      0.003 MB/sec
+                 gc.alloc.rate.norm: 17.843 B/op
+                 gc.count:           ≈ 0 counts
+
+Iteration   5: 5.630 ms/op
+                 gc.alloc.rate:      0.003 MB/sec
+                 gc.alloc.rate.norm: 17.843 B/op
+                 gc.count:           ≈ 0 counts
+
+Iteration   6: 5.637 ms/op
+                 gc.alloc.rate:      0.003 MB/sec
+                 gc.alloc.rate.norm: 17.893 B/op
+                 gc.count:           ≈ 0 counts
+
+Iteration   7: 5.664 ms/op
+                 gc.alloc.rate:      0.003 MB/sec
+                 gc.alloc.rate.norm: 17.944 B/op
+                 gc.count:           ≈ 0 counts
+
+Iteration   8: 5.651 ms/op
+                 gc.alloc.rate:      0.003 MB/sec
+                 gc.alloc.rate.norm: 17.944 B/op
+                 gc.count:           ≈ 0 counts
+
+Iteration   9: 5.665 ms/op
+                 gc.alloc.rate:      0.003 MB/sec
+                 gc.alloc.rate.norm: 17.944 B/op
+                 gc.count:           ≈ 0 counts
+
+Iteration  10: 5.711 ms/op
+                 gc.alloc.rate:      0.003 MB/sec
+                 gc.alloc.rate.norm: 18.097 B/op
+                 gc.count:           ≈ 0 counts
+
+
+
+Result "valhalla.jmh.E6LoopShape.cljCheckedValue":
+  5.662 ±(99.9%) 0.025 ms/op [Average]
+  (min, avg, max) = (5.583, 5.662, 5.832), stdev = 0.050
+  CI (99.9%): [5.638, 5.687] (assumes normal distribution)
+
+Secondary result "valhalla.jmh.E6LoopShape.cljCheckedValue:gc.alloc.rate":
+  0.003 ±(99.9%) 0.001 MB/sec [Average]
+  (min, avg, max) = (0.003, 0.003, 0.003), stdev = 0.001
+  CI (99.9%): [0.003, 0.003] (assumes normal distribution)
+
+Secondary result "valhalla.jmh.E6LoopShape.cljCheckedValue:gc.alloc.rate.norm":
+  17.948 ±(99.9%) 0.080 B/op [Average]
+  (min, avg, max) = (17.694, 17.948, 18.519), stdev = 0.162
+  CI (99.9%): [17.868, 18.028] (assumes normal distribution)
+
+Secondary result "valhalla.jmh.E6LoopShape.cljCheckedValue:gc.count":
+  ≈ 0 counts
+
+
+# JMH version: 1.37
+# VM version: JDK 28-ea, OpenJDK 64-Bit Server VM, 28-ea+19-1485
+# VM invoker: ~/jdks/jdk-28/bin/java
+# VM options: --enable-preview -Dclojure.compiler.direct-linking=true -Xms2g -Xmx2g
+# Blackhole mode: compiler (auto-detected, use -Djmh.blackhole.autoDetect=false to disable)
+# Warmup: 5 iterations, 2 s each
+# Measurement: 10 iterations, 2 s each
+# Timeout: 10 min per iteration
+# Threads: 1 thread, will synchronize iterations
+# Benchmark mode: Average time, time/op
+# Benchmark: valhalla.jmh.E6LoopShape.cljUncheckedIdentity
+
+# Run progress: 14.29% complete, ETA 00:15:32
+# Fork: 1 of 5
+WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:~/.m2/repository/org/openjdk/jmh/jmh-core/1.37/jmh-core-1.37.jar)
+WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
+WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
+# Warmup Iteration   1: 6.336 ms/op
+# Warmup Iteration   2: 6.342 ms/op
+# Warmup Iteration   3: 6.131 ms/op
+# Warmup Iteration   4: 6.083 ms/op
+# Warmup Iteration   5: 6.185 ms/op
+Iteration   1: 6.099 ms/op
+                 gc.alloc.rate:      0.003 MB/sec
+                 gc.alloc.rate.norm: 19.210 B/op
+                 gc.count:           ≈ 0 counts
+
+Iteration   2: 6.174 ms/op
+                 gc.alloc.rate:      0.003 MB/sec
+                 gc.alloc.rate.norm: 19.605 B/op
+                 gc.count:           ≈ 0 counts
+
+Iteration   3: 6.186 ms/op
+                 gc.alloc.rate:      0.003 MB/sec
+                 gc.alloc.rate.norm: 19.605 B/op
+                 gc.count:           ≈ 0 counts
+
+Iteration   4: 6.294 ms/op
+                 gc.alloc.rate:      0.003 MB/sec
+                 gc.alloc.rate.norm: 19.975 B/op
+                 gc.count:           ≈ 0 counts
+
+Iteration   5: 6.247 ms/op
+                 gc.alloc.rate:      0.003 MB/sec
+                 gc.alloc.rate.norm: 19.788 B/op
+                 gc.count:           ≈ 0 counts
+
+Iteration   6: 6.140 ms/op
+                 gc.alloc.rate:      0.003 MB/sec
+                 gc.alloc.rate.norm: 19.485 B/op
+                 gc.count:           ≈ 0 counts
+
+Iteration   7: 6.134 ms/op
+                 gc.alloc.rate:      0.003 MB/sec
+                 gc.alloc.rate.norm: 19.425 B/op
+                 gc.count:           ≈ 0 counts
+
+Iteration   8: 6.378 ms/op
+                 gc.alloc.rate:      0.003 MB/sec
+                 gc.alloc.rate.norm: 20.229 B/op
+                 gc.count:           ≈ 0 counts
+
+Iteration   9: 6.165 ms/op
+                 gc.alloc.rate:      0.003 MB/sec
+                 gc.alloc.rate.norm: 19.545 B/op
+                 gc.count:           ≈ 0 counts
+
+Iteration  10: 6.103 ms/op
+                 gc.alloc.rate:      0.003 MB/sec
+                 gc.alloc.rate.norm: 19.366 B/op
+                 gc.count:           ≈ 0 counts
+
+
+# Run progress: 17.14% complete, ETA 00:15:01
+# Fork: 2 of 5
+WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:~/.m2/repository/org/openjdk/jmh/jmh-core/1.37/jmh-core-1.37.jar)
+WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
+WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
+# Warmup Iteration   1: 6.266 ms/op
+# Warmup Iteration   2: 6.322 ms/op
+# Warmup Iteration   3: 6.366 ms/op
+# Warmup Iteration   4: 6.149 ms/op
+# Warmup Iteration   5: 6.151 ms/op
+Iteration   1: 6.199 ms/op
+                 gc.alloc.rate:      0.003 MB/sec
+                 gc.alloc.rate.norm: 19.666 B/op
+                 gc.count:           ≈ 0 counts
+
+Iteration   2: 6.136 ms/op
+                 gc.alloc.rate:      0.003 MB/sec
+                 gc.alloc.rate.norm: 19.485 B/op
+                 gc.count:           ≈ 0 counts
+
+Iteration   3: 6.131 ms/op
+                 gc.alloc.rate:      0.003 MB/sec
+                 gc.alloc.rate.norm: 19.425 B/op
+                 gc.count:           ≈ 0 counts
+
+Iteration   4: 6.271 ms/op
+                 gc.alloc.rate:      0.003 MB/sec
+                 gc.alloc.rate.norm: 19.912 B/op
+                 gc.count:           ≈ 0 counts
+
+Iteration   5: 6.327 ms/op
+                 gc.alloc.rate:      0.003 MB/sec
+                 gc.alloc.rate.norm: 20.038 B/op
+                 gc.count:           ≈ 0 counts
+
+Iteration   6: 6.265 ms/op
+                 gc.alloc.rate:      0.003 MB/sec
+                 gc.alloc.rate.norm: 19.850 B/op
+                 gc.count:           ≈ 0 counts
+
+Iteration   7: 6.352 ms/op
+                 gc.alloc.rate:      0.003 MB/sec
+                 gc.alloc.rate.norm: 20.165 B/op
+                 gc.count:           ≈ 0 counts
+
+Iteration   8: 6.299 ms/op
+                 gc.alloc.rate:      0.003 MB/sec
+                 gc.alloc.rate.norm: 19.975 B/op
+                 gc.count:           ≈ 0 counts
+
+Iteration   9: 6.708 ms/op
+                 gc.alloc.rate:      0.003 MB/sec
+                 gc.alloc.rate.norm: 21.244 B/op
+                 gc.count:           ≈ 0 counts
+
+Iteration  10: 6.436 ms/op
+                 gc.alloc.rate:      0.003 MB/sec
+                 gc.alloc.rate.norm: 20.424 B/op
+                 gc.count:           ≈ 0 counts
+
+
+# Run progress: 20.00% complete, ETA 00:14:29
+# Fork: 3 of 5
+WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:~/.m2/repository/org/openjdk/jmh/jmh-core/1.37/jmh-core-1.37.jar)
+WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
+WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
+# Warmup Iteration   1: 6.637 ms/op
+# Warmup Iteration   2: 6.558 ms/op
+# Warmup Iteration   3: 6.562 ms/op
+# Warmup Iteration   4: 6.378 ms/op
+# Warmup Iteration   5: 6.323 ms/op
+Iteration   1: 6.157 ms/op
+                 gc.alloc.rate:      0.003 MB/sec
+                 gc.alloc.rate.norm: 19.545 B/op
+                 gc.count:           ≈ 0 counts
+
+Iteration   2: 6.126 ms/op
+                 gc.alloc.rate:      0.003 MB/sec
+                 gc.alloc.rate.norm: 19.425 B/op
+                 gc.count:           ≈ 0 counts
+
+Iteration   3: 6.239 ms/op
+                 gc.alloc.rate:      0.003 MB/sec
+                 gc.alloc.rate.norm: 19.788 B/op
+                 gc.count:           ≈ 0 counts
+
+Iteration   4: 6.237 ms/op
+                 gc.alloc.rate:      0.003 MB/sec
+                 gc.alloc.rate.norm: 19.788 B/op
+                 gc.count:           ≈ 0 counts
+
+Iteration   5: 6.288 ms/op
+                 gc.alloc.rate:      0.003 MB/sec
+                 gc.alloc.rate.norm: 19.912 B/op
+                 gc.count:           ≈ 0 counts
+
+Iteration   6: 6.322 ms/op
+                 gc.alloc.rate:      0.003 MB/sec
+                 gc.alloc.rate.norm: 20.038 B/op
+                 gc.count:           ≈ 0 counts
+
+Iteration   7: 6.346 ms/op
+                 gc.alloc.rate:      0.003 MB/sec
+                 gc.alloc.rate.norm: 20.000 B/op
+                 gc.count:           ≈ 0 counts
+
+Iteration   8: 6.364 ms/op
+                 gc.alloc.rate:      0.003 MB/sec
+                 gc.alloc.rate.norm: 20.165 B/op
+                 gc.count:           ≈ 0 counts
+
+Iteration   9: 6.299 ms/op
+                 gc.alloc.rate:      0.003 MB/sec
+                 gc.alloc.rate.norm: 19.975 B/op
+                 gc.count:           ≈ 0 counts
+
+Iteration  10: 6.343 ms/op
+                 gc.alloc.rate:      0.003 MB/sec
+                 gc.alloc.rate.norm: 20.101 B/op
+                 gc.count:           ≈ 0 counts
+
+
+# Run progress: 22.86% complete, ETA 00:13:59
+# Fork: 4 of 5
+WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:~/.m2/repository/org/openjdk/jmh/jmh-core/1.37/jmh-core-1.37.jar)
+WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
+WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
+# Warmup Iteration   1: 6.374 ms/op
+# Warmup Iteration   2: 6.491 ms/op
+# Warmup Iteration   3: 6.430 ms/op
+# Warmup Iteration   4: 6.292 ms/op
+# Warmup Iteration   5: 6.245 ms/op
+Iteration   1: 6.357 ms/op
+                 gc.alloc.rate:      0.003 MB/sec
+                 gc.alloc.rate.norm: 20.165 B/op
+                 gc.count:           ≈ 0 counts
+
+Iteration   2: 6.302 ms/op
+                 gc.alloc.rate:      0.003 MB/sec
+                 gc.alloc.rate.norm: 19.874 B/op
+                 gc.count:           ≈ 0 counts
+
+Iteration   3: 6.287 ms/op
+                 gc.alloc.rate:      0.003 MB/sec
+                 gc.alloc.rate.norm: 19.812 B/op
+                 gc.count:           ≈ 0 counts
+
+Iteration   4: 6.314 ms/op
+                 gc.alloc.rate:      0.003 MB/sec
+                 gc.alloc.rate.norm: 20.038 B/op
+                 gc.count:           ≈ 0 counts
+
+Iteration   5: 6.207 ms/op
+                 gc.alloc.rate:      0.003 MB/sec
+                 gc.alloc.rate.norm: 19.666 B/op
+                 gc.count:           ≈ 0 counts
+
+Iteration   6: 6.229 ms/op
+                 gc.alloc.rate:      0.003 MB/sec
+                 gc.alloc.rate.norm: 19.627 B/op
+                 gc.count:           ≈ 0 counts
+
+Iteration   7: 6.361 ms/op
+                 gc.alloc.rate:      0.003 MB/sec
+                 gc.alloc.rate.norm: 20.165 B/op
+                 gc.count:           ≈ 0 counts
+
+Iteration   8: 6.347 ms/op
+                 gc.alloc.rate:      0.003 MB/sec
+                 gc.alloc.rate.norm: 20.101 B/op
+                 gc.count:           ≈ 0 counts
+
+Iteration   9: 6.290 ms/op
+                 gc.alloc.rate:      0.003 MB/sec
+                 gc.alloc.rate.norm: 19.912 B/op
+                 gc.count:           ≈ 0 counts
+
+Iteration  10: 6.365 ms/op
+                 gc.alloc.rate:      0.003 MB/sec
+                 gc.alloc.rate.norm: 20.165 B/op
+                 gc.count:           ≈ 0 counts
+
+
+# Run progress: 25.71% complete, ETA 00:13:27
+# Fork: 5 of 5
+WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:~/.m2/repository/org/openjdk/jmh/jmh-core/1.37/jmh-core-1.37.jar)
+WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
+WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
+# Warmup Iteration   1: 6.817 ms/op
+# Warmup Iteration   2: 6.658 ms/op
+# Warmup Iteration   3: 6.423 ms/op
+# Warmup Iteration   4: 6.534 ms/op
+# Warmup Iteration   5: 6.438 ms/op
+Iteration   1: 6.262 ms/op
+                 gc.alloc.rate:      0.003 MB/sec
+                 gc.alloc.rate.norm: 19.850 B/op
+                 gc.count:           ≈ 0 counts
+
+Iteration   2: 6.374 ms/op
+                 gc.alloc.rate:      0.003 MB/sec
+                 gc.alloc.rate.norm: 20.229 B/op
+                 gc.count:           ≈ 0 counts
+
+Iteration   3: 6.768 ms/op
+                 gc.alloc.rate:      0.003 MB/sec
+                 gc.alloc.rate.norm: 21.351 B/op
+                 gc.count:           ≈ 0 counts
+
+Iteration   4: 6.647 ms/op
+                 gc.alloc.rate:      0.003 MB/sec
+                 gc.alloc.rate.norm: 21.103 B/op
+                 gc.count:           ≈ 0 counts
+
+Iteration   5: 6.616 ms/op
+                 gc.alloc.rate:      0.003 MB/sec
+                 gc.alloc.rate.norm: 20.964 B/op
+                 gc.count:           ≈ 0 counts
+
+Iteration   6: 6.549 ms/op
+                 gc.alloc.rate:      0.003 MB/sec
+                 gc.alloc.rate.norm: 20.758 B/op
+                 gc.count:           ≈ 0 counts
+
+Iteration   7: 6.393 ms/op
+                 gc.alloc.rate:      0.003 MB/sec
+                 gc.alloc.rate.norm: 20.294 B/op
+                 gc.count:           ≈ 0 counts
+
+Iteration   8: 6.679 ms/op
+                 gc.alloc.rate:      0.003 MB/sec
+                 gc.alloc.rate.norm: 21.173 B/op
+                 gc.count:           ≈ 0 counts
+
+Iteration   9: 6.619 ms/op
+                 gc.alloc.rate:      0.003 MB/sec
+                 gc.alloc.rate.norm: 20.964 B/op
+                 gc.count:           ≈ 0 counts
+
+Iteration  10: 6.540 ms/op
+                 gc.alloc.rate:      0.003 MB/sec
+                 gc.alloc.rate.norm: 20.758 B/op
+                 gc.count:           ≈ 0 counts
+
+
+
+Result "valhalla.jmh.E6LoopShape.cljUncheckedIdentity":
+  6.325 ±(99.9%) 0.081 ms/op [Average]
+  (min, avg, max) = (6.099, 6.325, 6.768), stdev = 0.165
+  CI (99.9%): [6.244, 6.407] (assumes normal distribution)
+
+Secondary result "valhalla.jmh.E6LoopShape.cljUncheckedIdentity:gc.alloc.rate":
+  0.003 ±(99.9%) 0.001 MB/sec [Average]
+  (min, avg, max) = (0.003, 0.003, 0.003), stdev = 0.001
+  CI (99.9%): [0.003, 0.003] (assumes normal distribution)
+
+Secondary result "valhalla.jmh.E6LoopShape.cljUncheckedIdentity:gc.alloc.rate.norm":
+  20.042 ±(99.9%) 0.258 B/op [Average]
+  (min, avg, max) = (19.210, 20.042, 21.351), stdev = 0.521
+  CI (99.9%): [19.784, 20.300] (assumes normal distribution)
+
+Secondary result "valhalla.jmh.E6LoopShape.cljUncheckedIdentity:gc.count":
+  ≈ 0 counts
+
+
+# JMH version: 1.37
+# VM version: JDK 28-ea, OpenJDK 64-Bit Server VM, 28-ea+19-1485
+# VM invoker: ~/jdks/jdk-28/bin/java
+# VM options: --enable-preview -Dclojure.compiler.direct-linking=true -Xms2g -Xmx2g
+# Blackhole mode: compiler (auto-detected, use -Djmh.blackhole.autoDetect=false to disable)
+# Warmup: 5 iterations, 2 s each
+# Measurement: 10 iterations, 2 s each
+# Timeout: 10 min per iteration
+# Threads: 1 thread, will synchronize iterations
+# Benchmark mode: Average time, time/op
+# Benchmark: valhalla.jmh.E6LoopShape.cljUncheckedValue
+
+# Run progress: 28.57% complete, ETA 00:12:56
+# Fork: 1 of 5
+WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:~/.m2/repository/org/openjdk/jmh/jmh-core/1.37/jmh-core-1.37.jar)
+WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
+WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
+# Warmup Iteration   1: 3.802 ms/op
+# Warmup Iteration   2: 3.843 ms/op
+# Warmup Iteration   3: 3.755 ms/op
+# Warmup Iteration   4: 3.756 ms/op
+# Warmup Iteration   5: 3.769 ms/op
+Iteration   1: 3.764 ms/op
+                 gc.alloc.rate:      0.003 MB/sec
+                 gc.alloc.rate.norm: 11.940 B/op
+                 gc.count:           ≈ 0 counts
+
+Iteration   2: 3.885 ms/op
+                 gc.alloc.rate:      0.003 MB/sec
+                 gc.alloc.rate.norm: 12.334 B/op
+                 gc.count:           ≈ 0 counts
+
+Iteration   3: 3.765 ms/op
+                 gc.alloc.rate:      0.003 MB/sec
+                 gc.alloc.rate.norm: 11.880 B/op
+                 gc.count:           ≈ 0 counts
+
+Iteration   4: 3.818 ms/op
+                 gc.alloc.rate:      0.003 MB/sec
+                 gc.alloc.rate.norm: 12.122 B/op
+                 gc.count:           ≈ 0 counts
+
+Iteration   5: 3.874 ms/op
+                 gc.alloc.rate:      0.003 MB/sec
+                 gc.alloc.rate.norm: 12.286 B/op
+                 gc.count:           ≈ 0 counts
+
+Iteration   6: 3.670 ms/op
+                 gc.alloc.rate:      0.003 MB/sec
+                 gc.alloc.rate.norm: 11.883 B/op
+                 gc.count:           ≈ 0 counts
+
+Iteration   7: 3.687 ms/op
+                 gc.alloc.rate:      0.003 MB/sec
+                 gc.alloc.rate.norm: 11.698 B/op
+                 gc.count:           ≈ 0 counts
+
+Iteration   8: 3.717 ms/op
+                 gc.alloc.rate:      0.003 MB/sec
+                 gc.alloc.rate.norm: 11.785 B/op
+                 gc.count:           ≈ 0 counts
+
+Iteration   9: 3.723 ms/op
+                 gc.alloc.rate:      0.003 MB/sec
+                 gc.alloc.rate.norm: 11.807 B/op
+                 gc.count:           ≈ 0 counts
+
+Iteration  10: 3.870 ms/op
+                 gc.alloc.rate:      0.003 MB/sec
+                 gc.alloc.rate.norm: 12.286 B/op
+                 gc.count:           ≈ 0 counts
+
+
+# Run progress: 31.43% complete, ETA 00:12:25
+# Fork: 2 of 5
+WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:~/.m2/repository/org/openjdk/jmh/jmh-core/1.37/jmh-core-1.37.jar)
+WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
+WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
+# Warmup Iteration   1: 3.950 ms/op
+# Warmup Iteration   2: 3.822 ms/op
+# Warmup Iteration   3: 3.712 ms/op
+# Warmup Iteration   4: 3.731 ms/op
+# Warmup Iteration   5: 3.750 ms/op
+Iteration   1: 3.771 ms/op
+                 gc.alloc.rate:      0.003 MB/sec
+                 gc.alloc.rate.norm: 11.962 B/op
+                 gc.count:           ≈ 0 counts
+
+Iteration   2: 3.841 ms/op
+                 gc.alloc.rate:      0.003 MB/sec
+                 gc.alloc.rate.norm: 12.192 B/op
+                 gc.count:           ≈ 0 counts
+
+Iteration   3: 3.835 ms/op
+                 gc.alloc.rate:      0.003 MB/sec
+                 gc.alloc.rate.norm: 12.084 B/op
+                 gc.count:           ≈ 0 counts
+
+Iteration   4: 3.902 ms/op
+                 gc.alloc.rate:      0.003 MB/sec
+                 gc.alloc.rate.norm: 12.382 B/op
+                 gc.count:           ≈ 0 counts
+
+Iteration   5: 3.755 ms/op
+                 gc.alloc.rate:      0.003 MB/sec
+                 gc.alloc.rate.norm: 11.917 B/op
+                 gc.count:           ≈ 0 counts
+
+Iteration   6: 3.697 ms/op
+                 gc.alloc.rate:      0.003 MB/sec
+                 gc.alloc.rate.norm: 11.970 B/op
+                 gc.count:           ≈ 0 counts
+
+Iteration   7: 3.881 ms/op
+                 gc.alloc.rate:      0.003 MB/sec
+                 gc.alloc.rate.norm: 12.248 B/op
+                 gc.count:           ≈ 0 counts
+
+Iteration   8: 3.806 ms/op
+                 gc.alloc.rate:      0.003 MB/sec
+                 gc.alloc.rate.norm: 12.076 B/op
+                 gc.count:           ≈ 0 counts
+
+Iteration   9: 3.656 ms/op
+                 gc.alloc.rate:      0.003 MB/sec
+                 gc.alloc.rate.norm: 11.591 B/op
+                 gc.count:           ≈ 0 counts
+
+Iteration  10: 3.784 ms/op
+                 gc.alloc.rate:      0.003 MB/sec
+                 gc.alloc.rate.norm: 12.008 B/op
+                 gc.count:           ≈ 0 counts
+
+
+# Run progress: 34.29% complete, ETA 00:11:54
+# Fork: 3 of 5
+WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:~/.m2/repository/org/openjdk/jmh/jmh-core/1.37/jmh-core-1.37.jar)
+WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
+WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
+# Warmup Iteration   1: 3.873 ms/op
+# Warmup Iteration   2: 3.807 ms/op
+# Warmup Iteration   3: 3.810 ms/op
+# Warmup Iteration   4: 3.788 ms/op
+# Warmup Iteration   5: 3.715 ms/op
+Iteration   1: 3.756 ms/op
+                 gc.alloc.rate:      0.003 MB/sec
+                 gc.alloc.rate.norm: 11.917 B/op
+                 gc.count:           ≈ 0 counts
+
+Iteration   2: 3.827 ms/op
+                 gc.alloc.rate:      0.003 MB/sec
+                 gc.alloc.rate.norm: 12.145 B/op
+                 gc.count:           ≈ 0 counts
+
+Iteration   3: 3.804 ms/op
+                 gc.alloc.rate:      0.003 MB/sec
+                 gc.alloc.rate.norm: 12.076 B/op
+                 gc.count:           ≈ 0 counts
+
+Iteration   4: 3.832 ms/op
+                 gc.alloc.rate:      0.003 MB/sec
+                 gc.alloc.rate.norm: 12.145 B/op
+                 gc.count:           ≈ 0 counts
+
+Iteration   5: 3.763 ms/op
+                 gc.alloc.rate:      0.003 MB/sec
+                 gc.alloc.rate.norm: 11.940 B/op
+                 gc.count:           ≈ 0 counts
+
+Iteration   6: 3.722 ms/op
+                 gc.alloc.rate:      0.003 MB/sec
+                 gc.alloc.rate.norm: 12.059 B/op
+                 gc.count:           ≈ 0 counts
+
+Iteration   7: 3.679 ms/op
+                 gc.alloc.rate:      0.003 MB/sec
+                 gc.alloc.rate.norm: 11.676 B/op
+                 gc.count:           ≈ 0 counts
+
+Iteration   8: 3.784 ms/op
+                 gc.alloc.rate:      0.003 MB/sec
+                 gc.alloc.rate.norm: 12.008 B/op
+                 gc.count:           ≈ 0 counts
+
+Iteration   9: 3.671 ms/op
+                 gc.alloc.rate:      0.003 MB/sec
+                 gc.alloc.rate.norm: 11.655 B/op
+                 gc.count:           ≈ 0 counts
+
+Iteration  10: 3.710 ms/op
+                 gc.alloc.rate:      0.003 MB/sec
+                 gc.alloc.rate.norm: 11.763 B/op
+                 gc.count:           ≈ 0 counts
+
+
+# Run progress: 37.14% complete, ETA 00:11:23
+# Fork: 4 of 5
+WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:~/.m2/repository/org/openjdk/jmh/jmh-core/1.37/jmh-core-1.37.jar)
+WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
+WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
+# Warmup Iteration   1: 3.808 ms/op
+# Warmup Iteration   2: 3.882 ms/op
+# Warmup Iteration   3: 3.871 ms/op
+# Warmup Iteration   4: 3.756 ms/op
+# Warmup Iteration   5: 3.757 ms/op
+Iteration   1: 3.824 ms/op
+                 gc.alloc.rate:      0.003 MB/sec
+                 gc.alloc.rate.norm: 12.122 B/op
+                 gc.count:           ≈ 0 counts
+
+Iteration   2: 3.794 ms/op
+                 gc.alloc.rate:      0.003 MB/sec
+                 gc.alloc.rate.norm: 12.030 B/op
+                 gc.count:           ≈ 0 counts
+
+Iteration   3: 4.014 ms/op
+                 gc.alloc.rate:      0.003 MB/sec
+                 gc.alloc.rate.norm: 12.729 B/op
+                 gc.count:           ≈ 0 counts
+
+Iteration   4: 3.756 ms/op
+                 gc.alloc.rate:      0.003 MB/sec
+                 gc.alloc.rate.norm: 11.917 B/op
+                 gc.count:           ≈ 0 counts
+
+Iteration   5: 3.838 ms/op
+                 gc.alloc.rate:      0.003 MB/sec
+                 gc.alloc.rate.norm: 12.169 B/op
+                 gc.count:           ≈ 0 counts
+
+Iteration   6: 3.792 ms/op
+                 gc.alloc.rate:      0.003 MB/sec
+                 gc.alloc.rate.norm: 12.288 B/op
+                 gc.count:           ≈ 0 counts
+
+Iteration   7: 3.679 ms/op
+                 gc.alloc.rate:      0.003 MB/sec
+                 gc.alloc.rate.norm: 11.676 B/op
+                 gc.count:           ≈ 0 counts
+
+Iteration   8: 3.739 ms/op
+                 gc.alloc.rate:      0.003 MB/sec
+                 gc.alloc.rate.norm: 11.873 B/op
+                 gc.count:           ≈ 0 counts
+
+Iteration   9: 3.851 ms/op
+                 gc.alloc.rate:      0.003 MB/sec
+                 gc.alloc.rate.norm: 12.215 B/op
+                 gc.count:           ≈ 0 counts
+
+Iteration  10: 3.681 ms/op
+                 gc.alloc.rate:      0.003 MB/sec
+                 gc.alloc.rate.norm: 11.676 B/op
+                 gc.count:           ≈ 0 counts
+
+
+# Run progress: 40.00% complete, ETA 00:10:52
+# Fork: 5 of 5
+WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:~/.m2/repository/org/openjdk/jmh/jmh-core/1.37/jmh-core-1.37.jar)
+WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
+WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
+# Warmup Iteration   1: 3.775 ms/op
+# Warmup Iteration   2: 3.691 ms/op
+# Warmup Iteration   3: 3.716 ms/op
+# Warmup Iteration   4: 3.688 ms/op
+# Warmup Iteration   5: 3.763 ms/op
+Iteration   1: 3.768 ms/op
+                 gc.alloc.rate:      0.003 MB/sec
+                 gc.alloc.rate.norm: 11.962 B/op
+                 gc.count:           ≈ 0 counts
+
+Iteration   2: 3.752 ms/op
+                 gc.alloc.rate:      0.003 MB/sec
+                 gc.alloc.rate.norm: 11.895 B/op
+                 gc.count:           ≈ 0 counts
+
+Iteration   3: 3.768 ms/op
+                 gc.alloc.rate:      0.003 MB/sec
+                 gc.alloc.rate.norm: 11.962 B/op
+                 gc.count:           ≈ 0 counts
+
+Iteration   4: 3.787 ms/op
+                 gc.alloc.rate:      0.003 MB/sec
+                 gc.alloc.rate.norm: 12.008 B/op
+                 gc.count:           ≈ 0 counts
+
+Iteration   5: 3.933 ms/op
+                 gc.alloc.rate:      0.003 MB/sec
+                 gc.alloc.rate.norm: 12.479 B/op
+                 gc.count:           ≈ 0 counts
+
+Iteration   6: 3.662 ms/op
+                 gc.alloc.rate:      0.003 MB/sec
+                 gc.alloc.rate.norm: 11.861 B/op
+                 gc.count:           ≈ 0 counts
+
+Iteration   7: 3.731 ms/op
+                 gc.alloc.rate:      0.003 MB/sec
+                 gc.alloc.rate.norm: 11.829 B/op
+                 gc.count:           ≈ 0 counts
+
+Iteration   8: 3.756 ms/op
+                 gc.alloc.rate:      0.003 MB/sec
+                 gc.alloc.rate.norm: 11.917 B/op
+                 gc.count:           ≈ 0 counts
+
+Iteration   9: 3.643 ms/op
+                 gc.alloc.rate:      0.003 MB/sec
+                 gc.alloc.rate.norm: 11.549 B/op
+                 gc.count:           ≈ 0 counts
+
+Iteration  10: 3.794 ms/op
+                 gc.alloc.rate:      0.003 MB/sec
+                 gc.alloc.rate.norm: 12.030 B/op
+                 gc.count:           ≈ 0 counts
+
+
+
+Result "valhalla.jmh.E6LoopShape.cljUncheckedValue":
+  3.776 ±(99.9%) 0.039 ms/op [Average]
+  (min, avg, max) = (3.643, 3.776, 4.014), stdev = 0.078
+  CI (99.9%): [3.738, 3.815] (assumes normal distribution)
+
+Secondary result "valhalla.jmh.E6LoopShape.cljUncheckedValue:gc.alloc.rate":
+  0.003 ±(99.9%) 0.001 MB/sec [Average]
+  (min, avg, max) = (0.003, 0.003, 0.003), stdev = 0.001
+  CI (99.9%): [0.003, 0.003] (assumes normal distribution)
+
+Secondary result "valhalla.jmh.E6LoopShape.cljUncheckedValue:gc.alloc.rate.norm":
+  12.001 ±(99.9%) 0.117 B/op [Average]
+  (min, avg, max) = (11.549, 12.001, 12.729), stdev = 0.235
+  CI (99.9%): [11.884, 12.117] (assumes normal distribution)
+
+Secondary result "valhalla.jmh.E6LoopShape.cljUncheckedValue:gc.count":
+  ≈ 0 counts
+
+
+# JMH version: 1.37
+# VM version: JDK 28-ea, OpenJDK 64-Bit Server VM, 28-ea+19-1485
+# VM invoker: ~/jdks/jdk-28/bin/java
+# VM options: --enable-preview -Dclojure.compiler.direct-linking=true -Xms2g -Xmx2g
+# Blackhole mode: compiler (auto-detected, use -Djmh.blackhole.autoDetect=false to disable)
+# Warmup: 5 iterations, 2 s each
+# Measurement: 10 iterations, 2 s each
+# Timeout: 10 min per iteration
+# Threads: 1 thread, will synchronize iterations
+# Benchmark mode: Average time, time/op
+# Benchmark: valhalla.jmh.E6LoopShape.javaIntIndex
+
+# Run progress: 42.86% complete, ETA 00:10:21
+# Fork: 1 of 5
+WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:~/.m2/repository/org/openjdk/jmh/jmh-core/1.37/jmh-core-1.37.jar)
+WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
+WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
+# Warmup Iteration   1: 3.238 ms/op
+# Warmup Iteration   2: 3.159 ms/op
+# Warmup Iteration   3: 3.182 ms/op
+# Warmup Iteration   4: 3.198 ms/op
+# Warmup Iteration   5: 3.174 ms/op
+Iteration   1: 3.187 ms/op
+                 gc.alloc.rate:      0.003 MB/sec
+                 gc.alloc.rate.norm: 10.115 B/op
+                 gc.count:           ≈ 0 counts
+
+Iteration   2: 3.179 ms/op
+                 gc.alloc.rate:      0.003 MB/sec
+                 gc.alloc.rate.norm: 10.083 B/op
+                 gc.count:           ≈ 0 counts
+
+Iteration   3: 3.166 ms/op
+                 gc.alloc.rate:      0.003 MB/sec
+                 gc.alloc.rate.norm: 10.051 B/op
+                 gc.count:           ≈ 0 counts
+
+Iteration   4: 3.117 ms/op
+                 gc.alloc.rate:      0.003 MB/sec
+                 gc.alloc.rate.norm: 10.106 B/op
+                 gc.count:           ≈ 0 counts
+
+Iteration   5: 3.219 ms/op
+                 gc.alloc.rate:      0.003 MB/sec
+                 gc.alloc.rate.norm: 10.212 B/op
+                 gc.count:           ≈ 0 counts
+
+Iteration   6: 3.154 ms/op
+                 gc.alloc.rate:      0.003 MB/sec
+                 gc.alloc.rate.norm: 10.003 B/op
+                 gc.count:           ≈ 0 counts
+
+Iteration   7: 3.141 ms/op
+                 gc.alloc.rate:      0.003 MB/sec
+                 gc.alloc.rate.norm: 9.972 B/op
+                 gc.count:           ≈ 0 counts
+
+Iteration   8: 3.274 ms/op
+                 gc.alloc.rate:      0.003 MB/sec
+                 gc.alloc.rate.norm: 10.396 B/op
+                 gc.count:           ≈ 0 counts
+
+Iteration   9: 3.418 ms/op
+                 gc.alloc.rate:      0.003 MB/sec
+                 gc.alloc.rate.norm: 10.840 B/op
+                 gc.count:           ≈ 0 counts
+
+Iteration  10: 3.214 ms/op
+                 gc.alloc.rate:      0.003 MB/sec
+                 gc.alloc.rate.norm: 10.196 B/op
+                 gc.count:           ≈ 0 counts
+
+
+# Run progress: 45.71% complete, ETA 00:09:50
+# Fork: 2 of 5
+WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:~/.m2/repository/org/openjdk/jmh/jmh-core/1.37/jmh-core-1.37.jar)
+WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
+WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
+# Warmup Iteration   1: 3.204 ms/op
+# Warmup Iteration   2: 3.165 ms/op
+# Warmup Iteration   3: 3.113 ms/op
+# Warmup Iteration   4: 3.150 ms/op
+# Warmup Iteration   5: 3.157 ms/op
+Iteration   1: 3.094 ms/op
+                 gc.alloc.rate:      0.003 MB/sec
+                 gc.alloc.rate.norm: 9.818 B/op
+                 gc.count:           ≈ 0 counts
+
+Iteration   2: 3.132 ms/op
+                 gc.alloc.rate:      0.003 MB/sec
+                 gc.alloc.rate.norm: 9.890 B/op
+                 gc.count:           ≈ 0 counts
+
+Iteration   3: 3.155 ms/op
+                 gc.alloc.rate:      0.003 MB/sec
+                 gc.alloc.rate.norm: 10.019 B/op
+                 gc.count:           ≈ 0 counts
+
+Iteration   4: 3.179 ms/op
+                 gc.alloc.rate:      0.003 MB/sec
+                 gc.alloc.rate.norm: 10.298 B/op
+                 gc.count:           ≈ 0 counts
+
+Iteration   5: 3.114 ms/op
+                 gc.alloc.rate:      0.003 MB/sec
+                 gc.alloc.rate.norm: 9.879 B/op
+                 gc.count:           ≈ 0 counts
+
+Iteration   6: 3.087 ms/op
+                 gc.alloc.rate:      0.003 MB/sec
+                 gc.alloc.rate.norm: 9.802 B/op
+                 gc.count:           ≈ 0 counts
+
+Iteration   7: 3.169 ms/op
+                 gc.alloc.rate:      0.003 MB/sec
+                 gc.alloc.rate.norm: 10.051 B/op
+                 gc.count:           ≈ 0 counts
+
+Iteration   8: 3.148 ms/op
+                 gc.alloc.rate:      0.003 MB/sec
+                 gc.alloc.rate.norm: 9.987 B/op
+                 gc.count:           ≈ 0 counts
+
+Iteration   9: 3.140 ms/op
+                 gc.alloc.rate:      0.003 MB/sec
+                 gc.alloc.rate.norm: 9.956 B/op
+                 gc.count:           ≈ 0 counts
+
+Iteration  10: 3.198 ms/op
+                 gc.alloc.rate:      0.003 MB/sec
+                 gc.alloc.rate.norm: 10.147 B/op
+                 gc.count:           ≈ 0 counts
+
+
+# Run progress: 48.57% complete, ETA 00:09:19
+# Fork: 3 of 5
+WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:~/.m2/repository/org/openjdk/jmh/jmh-core/1.37/jmh-core-1.37.jar)
+WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
+WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
+# Warmup Iteration   1: 3.208 ms/op
+# Warmup Iteration   2: 3.241 ms/op
+# Warmup Iteration   3: 3.249 ms/op
+# Warmup Iteration   4: 3.181 ms/op
+# Warmup Iteration   5: 3.200 ms/op
+Iteration   1: 3.220 ms/op
+                 gc.alloc.rate:      0.003 MB/sec
+                 gc.alloc.rate.norm: 10.212 B/op
+                 gc.count:           ≈ 0 counts
+
+Iteration   2: 3.205 ms/op
+                 gc.alloc.rate:      0.003 MB/sec
+                 gc.alloc.rate.norm: 10.163 B/op
+                 gc.count:           ≈ 0 counts
+
+Iteration   3: 3.181 ms/op
+                 gc.alloc.rate:      0.003 MB/sec
+                 gc.alloc.rate.norm: 10.099 B/op
+                 gc.count:           ≈ 0 counts
+
+Iteration   4: 3.225 ms/op
+                 gc.alloc.rate:      0.003 MB/sec
+                 gc.alloc.rate.norm: 10.448 B/op
+                 gc.count:           ≈ 0 counts
+
+Iteration   5: 3.131 ms/op
+                 gc.alloc.rate:      0.003 MB/sec
+                 gc.alloc.rate.norm: 9.941 B/op
+                 gc.count:           ≈ 0 counts
+
+Iteration   6: 3.182 ms/op
+                 gc.alloc.rate:      0.003 MB/sec
+                 gc.alloc.rate.norm: 10.099 B/op
+                 gc.count:           ≈ 0 counts
+
+Iteration   7: 3.237 ms/op
+                 gc.alloc.rate:      0.003 MB/sec
+                 gc.alloc.rate.norm: 10.278 B/op
+                 gc.count:           ≈ 0 counts
+
+Iteration   8: 3.183 ms/op
+                 gc.alloc.rate:      0.003 MB/sec
+                 gc.alloc.rate.norm: 10.099 B/op
+                 gc.count:           ≈ 0 counts
+
+Iteration   9: 3.202 ms/op
+                 gc.alloc.rate:      0.003 MB/sec
+                 gc.alloc.rate.norm: 10.163 B/op
+                 gc.count:           ≈ 0 counts
+
+Iteration  10: 3.171 ms/op
+                 gc.alloc.rate:      0.003 MB/sec
+                 gc.alloc.rate.norm: 10.067 B/op
+                 gc.count:           ≈ 0 counts
+
+
+# Run progress: 51.43% complete, ETA 00:08:48
+# Fork: 4 of 5
+WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:~/.m2/repository/org/openjdk/jmh/jmh-core/1.37/jmh-core-1.37.jar)
+WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
+WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
+# Warmup Iteration   1: 3.201 ms/op
+# Warmup Iteration   2: 3.149 ms/op
+# Warmup Iteration   3: 3.169 ms/op
+# Warmup Iteration   4: 3.157 ms/op
+# Warmup Iteration   5: 3.230 ms/op
+Iteration   1: 3.144 ms/op
+                 gc.alloc.rate:      0.003 MB/sec
+                 gc.alloc.rate.norm: 9.972 B/op
+                 gc.count:           ≈ 0 counts
+
+Iteration   2: 3.153 ms/op
+                 gc.alloc.rate:      0.003 MB/sec
+                 gc.alloc.rate.norm: 10.003 B/op
+                 gc.count:           ≈ 0 counts
+
+Iteration   3: 3.251 ms/op
+                 gc.alloc.rate:      0.003 MB/sec
+                 gc.alloc.rate.norm: 10.312 B/op
+                 gc.count:           ≈ 0 counts
+
+Iteration   4: 3.194 ms/op
+                 gc.alloc.rate:      0.003 MB/sec
+                 gc.alloc.rate.norm: 10.348 B/op
+                 gc.count:           ≈ 0 counts
+
+Iteration   5: 3.156 ms/op
+                 gc.alloc.rate:      0.003 MB/sec
+                 gc.alloc.rate.norm: 10.019 B/op
+                 gc.count:           ≈ 0 counts
+
+Iteration   6: 3.163 ms/op
+                 gc.alloc.rate:      0.003 MB/sec
+                 gc.alloc.rate.norm: 10.035 B/op
+                 gc.count:           ≈ 0 counts
+
+Iteration   7: 3.178 ms/op
+                 gc.alloc.rate:      0.003 MB/sec
+                 gc.alloc.rate.norm: 10.032 B/op
+                 gc.count:           ≈ 0 counts
+
+Iteration   8: 3.152 ms/op
+                 gc.alloc.rate:      0.003 MB/sec
+                 gc.alloc.rate.norm: 10.003 B/op
+                 gc.count:           ≈ 0 counts
+
+Iteration   9: 3.212 ms/op
+                 gc.alloc.rate:      0.003 MB/sec
+                 gc.alloc.rate.norm: 10.196 B/op
+                 gc.count:           ≈ 0 counts
+
+Iteration  10: 3.275 ms/op
+                 gc.alloc.rate:      0.003 MB/sec
+                 gc.alloc.rate.norm: 10.396 B/op
+                 gc.count:           ≈ 0 counts
+
+
+# Run progress: 54.29% complete, ETA 00:08:17
+# Fork: 5 of 5
+WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:~/.m2/repository/org/openjdk/jmh/jmh-core/1.37/jmh-core-1.37.jar)
+WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
+WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
+# Warmup Iteration   1: 3.195 ms/op
+# Warmup Iteration   2: 3.141 ms/op
+# Warmup Iteration   3: 3.186 ms/op
+# Warmup Iteration   4: 3.165 ms/op
+# Warmup Iteration   5: 3.185 ms/op
+Iteration   1: 3.200 ms/op
+                 gc.alloc.rate:      0.003 MB/sec
+                 gc.alloc.rate.norm: 10.147 B/op
+                 gc.count:           ≈ 0 counts
+
+Iteration   2: 3.193 ms/op
+                 gc.alloc.rate:      0.003 MB/sec
+                 gc.alloc.rate.norm: 10.131 B/op
+                 gc.count:           ≈ 0 counts
+
+Iteration   3: 3.147 ms/op
+                 gc.alloc.rate:      0.003 MB/sec
+                 gc.alloc.rate.norm: 9.987 B/op
+                 gc.count:           ≈ 0 counts
+
+Iteration   4: 3.089 ms/op
+                 gc.alloc.rate:      0.003 MB/sec
+                 gc.alloc.rate.norm: 10.012 B/op
+                 gc.count:           ≈ 0 counts
+
+Iteration   5: 3.148 ms/op
+                 gc.alloc.rate:      0.003 MB/sec
+                 gc.alloc.rate.norm: 9.987 B/op
+                 gc.count:           ≈ 0 counts
+
+Iteration   6: 3.145 ms/op
+                 gc.alloc.rate:      0.003 MB/sec
+                 gc.alloc.rate.norm: 9.987 B/op
+                 gc.count:           ≈ 0 counts
+
+Iteration   7: 3.155 ms/op
+                 gc.alloc.rate:      0.003 MB/sec
+                 gc.alloc.rate.norm: 10.019 B/op
+                 gc.count:           ≈ 0 counts
+
+Iteration   8: 3.095 ms/op
+                 gc.alloc.rate:      0.003 MB/sec
+                 gc.alloc.rate.norm: 9.818 B/op
+                 gc.count:           ≈ 0 counts
+
+Iteration   9: 3.122 ms/op
+                 gc.alloc.rate:      0.003 MB/sec
+                 gc.alloc.rate.norm: 9.910 B/op
+                 gc.count:           ≈ 0 counts
+
+Iteration  10: 3.132 ms/op
+                 gc.alloc.rate:      0.003 MB/sec
+                 gc.alloc.rate.norm: 9.941 B/op
+                 gc.count:           ≈ 0 counts
+
+
+
+Result "valhalla.jmh.E6LoopShape.javaIntIndex":
+  3.175 ±(99.9%) 0.028 ms/op [Average]
+  (min, avg, max) = (3.087, 3.175, 3.418), stdev = 0.056
+  CI (99.9%): [3.147, 3.202] (assumes normal distribution)
+
+Secondary result "valhalla.jmh.E6LoopShape.javaIntIndex:gc.alloc.rate":
+  0.003 ±(99.9%) 0.001 MB/sec [Average]
+  (min, avg, max) = (0.003, 0.003, 0.003), stdev = 0.001
+  CI (99.9%): [0.003, 0.003] (assumes normal distribution)
+
+Secondary result "valhalla.jmh.E6LoopShape.javaIntIndex:gc.alloc.rate.norm":
+  10.093 ±(99.9%) 0.092 B/op [Average]
+  (min, avg, max) = (9.802, 10.093, 10.840), stdev = 0.185
+  CI (99.9%): [10.001, 10.184] (assumes normal distribution)
+
+Secondary result "valhalla.jmh.E6LoopShape.javaIntIndex:gc.count":
+  ≈ 0 counts
+
+
+# JMH version: 1.37
+# VM version: JDK 28-ea, OpenJDK 64-Bit Server VM, 28-ea+19-1485
+# VM invoker: ~/jdks/jdk-28/bin/java
+# VM options: --enable-preview -Dclojure.compiler.direct-linking=true -Xms2g -Xmx2g
+# Blackhole mode: compiler (auto-detected, use -Djmh.blackhole.autoDetect=false to disable)
+# Warmup: 5 iterations, 2 s each
+# Measurement: 10 iterations, 2 s each
+# Timeout: 10 min per iteration
+# Threads: 1 thread, will synchronize iterations
+# Benchmark mode: Average time, time/op
+# Benchmark: valhalla.jmh.E6LoopShape.javaIntIndexIdentity
+
+# Run progress: 57.14% complete, ETA 00:07:46
+# Fork: 1 of 5
+WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:~/.m2/repository/org/openjdk/jmh/jmh-core/1.37/jmh-core-1.37.jar)
+WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
+WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
+# Warmup Iteration   1: 6.333 ms/op
+# Warmup Iteration   2: 6.423 ms/op
+# Warmup Iteration   3: 6.444 ms/op
+# Warmup Iteration   4: 6.380 ms/op
+# Warmup Iteration   5: 6.315 ms/op
+Iteration   1: 6.264 ms/op
+                 gc.alloc.rate:      0.003 MB/sec
+                 gc.alloc.rate.norm: 19.850 B/op
+                 gc.count:           ≈ 0 counts
+
+Iteration   2: 6.431 ms/op
+                 gc.alloc.rate:      0.003 MB/sec
+                 gc.alloc.rate.norm: 20.359 B/op
+                 gc.count:           ≈ 0 counts
+
+Iteration   3: 6.378 ms/op
+                 gc.alloc.rate:      0.003 MB/sec
+                 gc.alloc.rate.norm: 20.229 B/op
+                 gc.count:           ≈ 0 counts
+
+Iteration   4: 6.268 ms/op
+                 gc.alloc.rate:      0.003 MB/sec
+                 gc.alloc.rate.norm: 19.850 B/op
+                 gc.count:           ≈ 0 counts
+
+Iteration   5: 6.319 ms/op
+                 gc.alloc.rate:      0.003 MB/sec
+                 gc.alloc.rate.norm: 20.038 B/op
+                 gc.count:           ≈ 0 counts
+
+Iteration   6: 6.384 ms/op
+                 gc.alloc.rate:      0.003 MB/sec
+                 gc.alloc.rate.norm: 20.229 B/op
+                 gc.count:           ≈ 0 counts
+
+Iteration   7: 6.366 ms/op
+                 gc.alloc.rate:      0.003 MB/sec
+                 gc.alloc.rate.norm: 20.165 B/op
+                 gc.count:           ≈ 0 counts
+
+Iteration   8: 6.389 ms/op
+                 gc.alloc.rate:      0.003 MB/sec
+                 gc.alloc.rate.norm: 20.229 B/op
+                 gc.count:           ≈ 0 counts
+
+Iteration   9: 6.353 ms/op
+                 gc.alloc.rate:      0.003 MB/sec
+                 gc.alloc.rate.norm: 20.165 B/op
+                 gc.count:           ≈ 0 counts
+
+Iteration  10: 6.304 ms/op
+                 gc.alloc.rate:      0.003 MB/sec
+                 gc.alloc.rate.norm: 19.975 B/op
+                 gc.count:           ≈ 0 counts
+
+
+# Run progress: 60.00% complete, ETA 00:07:14
+# Fork: 2 of 5
+WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:~/.m2/repository/org/openjdk/jmh/jmh-core/1.37/jmh-core-1.37.jar)
+WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
+WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
+# Warmup Iteration   1: 6.176 ms/op
+# Warmup Iteration   2: 6.341 ms/op
+# Warmup Iteration   3: 6.456 ms/op
+# Warmup Iteration   4: 6.367 ms/op
+# Warmup Iteration   5: 6.196 ms/op
+Iteration   1: 6.227 ms/op
+                 gc.alloc.rate:      0.003 MB/sec
+                 gc.alloc.rate.norm: 19.727 B/op
+                 gc.count:           ≈ 0 counts
+
+Iteration   2: 6.384 ms/op
+                 gc.alloc.rate:      0.003 MB/sec
+                 gc.alloc.rate.norm: 20.229 B/op
+                 gc.count:           ≈ 0 counts
+
+Iteration   3: 6.196 ms/op
+                 gc.alloc.rate:      0.003 MB/sec
+                 gc.alloc.rate.norm: 19.666 B/op
+                 gc.count:           ≈ 0 counts
+
+Iteration   4: 6.165 ms/op
+                 gc.alloc.rate:      0.003 MB/sec
+                 gc.alloc.rate.norm: 19.545 B/op
+                 gc.count:           ≈ 0 counts
+
+Iteration   5: 6.269 ms/op
+                 gc.alloc.rate:      0.003 MB/sec
+                 gc.alloc.rate.norm: 19.850 B/op
+                 gc.count:           ≈ 0 counts
+
+Iteration   6: 6.192 ms/op
+                 gc.alloc.rate:      0.003 MB/sec
+                 gc.alloc.rate.norm: 19.605 B/op
+                 gc.count:           ≈ 0 counts
+
+Iteration   7: 6.251 ms/op
+                 gc.alloc.rate:      0.003 MB/sec
+                 gc.alloc.rate.norm: 19.850 B/op
+                 gc.count:           ≈ 0 counts
+
+Iteration   8: 6.248 ms/op
+                 gc.alloc.rate:      0.003 MB/sec
+                 gc.alloc.rate.norm: 19.788 B/op
+                 gc.count:           ≈ 0 counts
+
+Iteration   9: 6.230 ms/op
+                 gc.alloc.rate:      0.003 MB/sec
+                 gc.alloc.rate.norm: 19.727 B/op
+                 gc.count:           ≈ 0 counts
+
+Iteration  10: 6.107 ms/op
+                 gc.alloc.rate:      0.003 MB/sec
+                 gc.alloc.rate.norm: 19.366 B/op
+                 gc.count:           ≈ 0 counts
+
+
+# Run progress: 62.86% complete, ETA 00:06:43
+# Fork: 3 of 5
+WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:~/.m2/repository/org/openjdk/jmh/jmh-core/1.37/jmh-core-1.37.jar)
+WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
+WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
+# Warmup Iteration   1: 6.111 ms/op
+# Warmup Iteration   2: 6.087 ms/op
+# Warmup Iteration   3: 6.064 ms/op
+# Warmup Iteration   4: 5.876 ms/op
+# Warmup Iteration   5: 6.133 ms/op
+Iteration   1: 6.127 ms/op
+                 gc.alloc.rate:      0.003 MB/sec
+                 gc.alloc.rate.norm: 19.425 B/op
+                 gc.count:           ≈ 0 counts
+
+Iteration   2: 6.192 ms/op
+                 gc.alloc.rate:      0.003 MB/sec
+                 gc.alloc.rate.norm: 19.605 B/op
+                 gc.count:           ≈ 0 counts
+
+Iteration   3: 6.128 ms/op
+                 gc.alloc.rate:      0.003 MB/sec
+                 gc.alloc.rate.norm: 19.425 B/op
+                 gc.count:           ≈ 0 counts
+
+Iteration   4: 6.101 ms/op
+                 gc.alloc.rate:      0.003 MB/sec
+                 gc.alloc.rate.norm: 19.210 B/op
+                 gc.count:           ≈ 0 counts
+
+Iteration   5: 6.044 ms/op
+                 gc.alloc.rate:      0.003 MB/sec
+                 gc.alloc.rate.norm: 19.190 B/op
+                 gc.count:           ≈ 0 counts
+
+Iteration   6: 6.042 ms/op
+                 gc.alloc.rate:      0.003 MB/sec
+                 gc.alloc.rate.norm: 19.133 B/op
+                 gc.count:           ≈ 0 counts
+
+Iteration   7: 6.119 ms/op
+                 gc.alloc.rate:      0.003 MB/sec
+                 gc.alloc.rate.norm: 19.425 B/op
+                 gc.count:           ≈ 0 counts
+
+Iteration   8: 6.120 ms/op
+                 gc.alloc.rate:      0.003 MB/sec
+                 gc.alloc.rate.norm: 19.425 B/op
+                 gc.count:           ≈ 0 counts
+
+Iteration   9: 5.998 ms/op
+                 gc.alloc.rate:      0.003 MB/sec
+                 gc.alloc.rate.norm: 19.018 B/op
+                 gc.count:           ≈ 0 counts
+
+Iteration  10: 6.051 ms/op
+                 gc.alloc.rate:      0.003 MB/sec
+                 gc.alloc.rate.norm: 19.190 B/op
+                 gc.count:           ≈ 0 counts
+
+
+# Run progress: 65.71% complete, ETA 00:06:12
+# Fork: 4 of 5
+WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:~/.m2/repository/org/openjdk/jmh/jmh-core/1.37/jmh-core-1.37.jar)
+WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
+WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
+# Warmup Iteration   1: 6.145 ms/op
+# Warmup Iteration   2: 6.082 ms/op
+# Warmup Iteration   3: 6.121 ms/op
+# Warmup Iteration   4: 6.249 ms/op
+# Warmup Iteration   5: 6.410 ms/op
+Iteration   1: 6.204 ms/op
+                 gc.alloc.rate:      0.003 MB/sec
+                 gc.alloc.rate.norm: 19.666 B/op
+                 gc.count:           ≈ 0 counts
+
+Iteration   2: 6.308 ms/op
+                 gc.alloc.rate:      0.003 MB/sec
+                 gc.alloc.rate.norm: 19.975 B/op
+                 gc.count:           ≈ 0 counts
+
+Iteration   3: 6.474 ms/op
+                 gc.alloc.rate:      0.003 MB/sec
+                 gc.alloc.rate.norm: 20.557 B/op
+                 gc.count:           ≈ 0 counts
+
+Iteration   4: 6.437 ms/op
+                 gc.alloc.rate:      0.003 MB/sec
+                 gc.alloc.rate.norm: 20.424 B/op
+                 gc.count:           ≈ 0 counts
+
+Iteration   5: 6.503 ms/op
+                 gc.alloc.rate:      0.003 MB/sec
+                 gc.alloc.rate.norm: 20.623 B/op
+                 gc.count:           ≈ 0 counts
+
+Iteration   6: 6.383 ms/op
+                 gc.alloc.rate:      0.003 MB/sec
+                 gc.alloc.rate.norm: 20.229 B/op
+                 gc.count:           ≈ 0 counts
+
+Iteration   7: 6.233 ms/op
+                 gc.alloc.rate:      0.003 MB/sec
+                 gc.alloc.rate.norm: 19.788 B/op
+                 gc.count:           ≈ 0 counts
+
+Iteration   8: 6.222 ms/op
+                 gc.alloc.rate:      0.003 MB/sec
+                 gc.alloc.rate.norm: 19.727 B/op
+                 gc.count:           ≈ 0 counts
+
+Iteration   9: 6.271 ms/op
+                 gc.alloc.rate:      0.003 MB/sec
+                 gc.alloc.rate.norm: 19.912 B/op
+                 gc.count:           ≈ 0 counts
+
+Iteration  10: 6.254 ms/op
+                 gc.alloc.rate:      0.003 MB/sec
+                 gc.alloc.rate.norm: 19.850 B/op
+                 gc.count:           ≈ 0 counts
+
+
+# Run progress: 68.57% complete, ETA 00:05:41
+# Fork: 5 of 5
+WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:~/.m2/repository/org/openjdk/jmh/jmh-core/1.37/jmh-core-1.37.jar)
+WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
+WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
+# Warmup Iteration   1: 6.134 ms/op
+# Warmup Iteration   2: 6.317 ms/op
+# Warmup Iteration   3: 6.141 ms/op
+# Warmup Iteration   4: 6.211 ms/op
+# Warmup Iteration   5: 6.263 ms/op
+Iteration   1: 6.262 ms/op
+                 gc.alloc.rate:      0.003 MB/sec
+                 gc.alloc.rate.norm: 19.850 B/op
+                 gc.count:           ≈ 0 counts
+
+Iteration   2: 6.191 ms/op
+                 gc.alloc.rate:      0.003 MB/sec
+                 gc.alloc.rate.norm: 19.605 B/op
+                 gc.count:           ≈ 0 counts
+
+Iteration   3: 6.150 ms/op
+                 gc.alloc.rate:      0.003 MB/sec
+                 gc.alloc.rate.norm: 19.485 B/op
+                 gc.count:           ≈ 0 counts
+
+Iteration   4: 6.250 ms/op
+                 gc.alloc.rate:      0.003 MB/sec
+                 gc.alloc.rate.norm: 19.788 B/op
+                 gc.count:           ≈ 0 counts
+
+Iteration   5: 6.165 ms/op
+                 gc.alloc.rate:      0.003 MB/sec
+                 gc.alloc.rate.norm: 19.545 B/op
+                 gc.count:           ≈ 0 counts
+
+Iteration   6: 6.060 ms/op
+                 gc.alloc.rate:      0.003 MB/sec
+                 gc.alloc.rate.norm: 19.190 B/op
+                 gc.count:           ≈ 0 counts
+
+Iteration   7: 6.028 ms/op
+                 gc.alloc.rate:      0.003 MB/sec
+                 gc.alloc.rate.norm: 19.133 B/op
+                 gc.count:           ≈ 0 counts
+
+Iteration   8: 6.034 ms/op
+                 gc.alloc.rate:      0.003 MB/sec
+                 gc.alloc.rate.norm: 19.133 B/op
+                 gc.count:           ≈ 0 counts
+
+Iteration   9: 6.055 ms/op
+                 gc.alloc.rate:      0.003 MB/sec
+                 gc.alloc.rate.norm: 19.190 B/op
+                 gc.count:           ≈ 0 counts
+
+Iteration  10: 6.194 ms/op
+                 gc.alloc.rate:      0.003 MB/sec
+                 gc.alloc.rate.norm: 19.666 B/op
+                 gc.count:           ≈ 0 counts
+
+
+
+Result "valhalla.jmh.E6LoopShape.javaIntIndexIdentity":
+  6.227 ±(99.9%) 0.063 ms/op [Average]
+  (min, avg, max) = (5.998, 6.227, 6.503), stdev = 0.127
+  CI (99.9%): [6.164, 6.289] (assumes normal distribution)
+
+Secondary result "valhalla.jmh.E6LoopShape.javaIntIndexIdentity:gc.alloc.rate":
+  0.003 ±(99.9%) 0.001 MB/sec [Average]
+  (min, avg, max) = (0.003, 0.003, 0.003), stdev = 0.001
+  CI (99.9%): [0.003, 0.003] (assumes normal distribution)
+
+Secondary result "valhalla.jmh.E6LoopShape.javaIntIndexIdentity:gc.alloc.rate.norm":
+  19.736 ±(99.9%) 0.200 B/op [Average]
+  (min, avg, max) = (19.018, 19.736, 20.623), stdev = 0.405
+  CI (99.9%): [19.536, 19.937] (assumes normal distribution)
+
+Secondary result "valhalla.jmh.E6LoopShape.javaIntIndexIdentity:gc.count":
+  ≈ 0 counts
+
+
+# JMH version: 1.37
+# VM version: JDK 28-ea, OpenJDK 64-Bit Server VM, 28-ea+19-1485
+# VM invoker: ~/jdks/jdk-28/bin/java
+# VM options: --enable-preview -Dclojure.compiler.direct-linking=true -Xms2g -Xmx2g
+# Blackhole mode: compiler (auto-detected, use -Djmh.blackhole.autoDetect=false to disable)
+# Warmup: 5 iterations, 2 s each
+# Measurement: 10 iterations, 2 s each
+# Timeout: 10 min per iteration
+# Threads: 1 thread, will synchronize iterations
+# Benchmark mode: Average time, time/op
+# Benchmark: valhalla.jmh.E6LoopShape.javaLongIndex
+
+# Run progress: 71.43% complete, ETA 00:05:10
+# Fork: 1 of 5
+WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:~/.m2/repository/org/openjdk/jmh/jmh-core/1.37/jmh-core-1.37.jar)
+WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
+WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
+# Warmup Iteration   1: 3.608 ms/op
+# Warmup Iteration   2: 3.538 ms/op
+# Warmup Iteration   3: 3.490 ms/op
+# Warmup Iteration   4: 3.490 ms/op
+# Warmup Iteration   5: 3.562 ms/op
+Iteration   1: 3.528 ms/op
+                 gc.alloc.rate:      0.003 MB/sec
+                 gc.alloc.rate.norm: 11.203 B/op
+                 gc.count:           ≈ 0 counts
+
+Iteration   2: 3.461 ms/op
+                 gc.alloc.rate:      0.003 MB/sec
+                 gc.alloc.rate.norm: 10.990 B/op
+                 gc.count:           ≈ 0 counts
+
+Iteration   3: 3.523 ms/op
+                 gc.alloc.rate:      0.003 MB/sec
+                 gc.alloc.rate.norm: 11.183 B/op
+                 gc.count:           ≈ 0 counts
+
+Iteration   4: 3.499 ms/op
+                 gc.alloc.rate:      0.003 MB/sec
+                 gc.alloc.rate.norm: 11.105 B/op
+                 gc.count:           ≈ 0 counts
+
+Iteration   5: 3.511 ms/op
+                 gc.alloc.rate:      0.003 MB/sec
+                 gc.alloc.rate.norm: 11.382 B/op
+                 gc.count:           ≈ 0 counts
+
+Iteration   6: 3.545 ms/op
+                 gc.alloc.rate:      0.003 MB/sec
+                 gc.alloc.rate.norm: 11.242 B/op
+                 gc.count:           ≈ 0 counts
+
+Iteration   7: 3.524 ms/op
+                 gc.alloc.rate:      0.003 MB/sec
+                 gc.alloc.rate.norm: 11.183 B/op
+                 gc.count:           ≈ 0 counts
+
+Iteration   8: 3.604 ms/op
+                 gc.alloc.rate:      0.003 MB/sec
+                 gc.alloc.rate.norm: 11.445 B/op
+                 gc.count:           ≈ 0 counts
+
+Iteration   9: 3.554 ms/op
+                 gc.alloc.rate:      0.003 MB/sec
+                 gc.alloc.rate.norm: 11.282 B/op
+                 gc.count:           ≈ 0 counts
+
+Iteration  10: 3.431 ms/op
+                 gc.alloc.rate:      0.003 MB/sec
+                 gc.alloc.rate.norm: 10.877 B/op
+                 gc.count:           ≈ 0 counts
+
+
+# Run progress: 74.29% complete, ETA 00:04:39
+# Fork: 2 of 5
+WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:~/.m2/repository/org/openjdk/jmh/jmh-core/1.37/jmh-core-1.37.jar)
+WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
+WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
+# Warmup Iteration   1: 3.551 ms/op
+# Warmup Iteration   2: 3.481 ms/op
+# Warmup Iteration   3: 3.533 ms/op
+# Warmup Iteration   4: 3.637 ms/op
+# Warmup Iteration   5: 3.559 ms/op
+Iteration   1: 3.434 ms/op
+                 gc.alloc.rate:      0.003 MB/sec
+                 gc.alloc.rate.norm: 10.895 B/op
+                 gc.count:           ≈ 0 counts
+
+Iteration   2: 3.455 ms/op
+                 gc.alloc.rate:      0.003 MB/sec
+                 gc.alloc.rate.norm: 10.971 B/op
+                 gc.count:           ≈ 0 counts
+
+Iteration   3: 3.474 ms/op
+                 gc.alloc.rate:      0.003 MB/sec
+                 gc.alloc.rate.norm: 11.028 B/op
+                 gc.count:           ≈ 0 counts
+
+Iteration   4: 3.425 ms/op
+                 gc.alloc.rate:      0.003 MB/sec
+                 gc.alloc.rate.norm: 10.858 B/op
+                 gc.count:           ≈ 0 counts
+
+Iteration   5: 3.509 ms/op
+                 gc.alloc.rate:      0.003 MB/sec
+                 gc.alloc.rate.norm: 11.363 B/op
+                 gc.count:           ≈ 0 counts
+
+Iteration   6: 3.500 ms/op
+                 gc.alloc.rate:      0.003 MB/sec
+                 gc.alloc.rate.norm: 11.105 B/op
+                 gc.count:           ≈ 0 counts
+
+Iteration   7: 3.462 ms/op
+                 gc.alloc.rate:      0.003 MB/sec
+                 gc.alloc.rate.norm: 10.990 B/op
+                 gc.count:           ≈ 0 counts
+
+Iteration   8: 3.459 ms/op
+                 gc.alloc.rate:      0.003 MB/sec
+                 gc.alloc.rate.norm: 10.971 B/op
+                 gc.count:           ≈ 0 counts
+
+Iteration   9: 3.466 ms/op
+                 gc.alloc.rate:      0.003 MB/sec
+                 gc.alloc.rate.norm: 10.990 B/op
+                 gc.count:           ≈ 0 counts
+
+Iteration  10: 3.422 ms/op
+                 gc.alloc.rate:      0.003 MB/sec
+                 gc.alloc.rate.norm: 10.858 B/op
+                 gc.count:           ≈ 0 counts
+
+
+# Run progress: 77.14% complete, ETA 00:04:08
+# Fork: 3 of 5
+WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:~/.m2/repository/org/openjdk/jmh/jmh-core/1.37/jmh-core-1.37.jar)
+WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
+WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
+# Warmup Iteration   1: 3.526 ms/op
+# Warmup Iteration   2: 3.589 ms/op
+# Warmup Iteration   3: 3.470 ms/op
+# Warmup Iteration   4: 3.493 ms/op
+# Warmup Iteration   5: 3.554 ms/op
+Iteration   1: 3.502 ms/op
+                 gc.alloc.rate:      0.003 MB/sec
+                 gc.alloc.rate.norm: 11.105 B/op
+                 gc.count:           ≈ 0 counts
+
+Iteration   2: 3.548 ms/op
+                 gc.alloc.rate:      0.003 MB/sec
+                 gc.alloc.rate.norm: 11.262 B/op
+                 gc.count:           ≈ 0 counts
+
+Iteration   3: 3.513 ms/op
+                 gc.alloc.rate:      0.003 MB/sec
+                 gc.alloc.rate.norm: 11.144 B/op
+                 gc.count:           ≈ 0 counts
+
+Iteration   4: 3.505 ms/op
+                 gc.alloc.rate:      0.003 MB/sec
+                 gc.alloc.rate.norm: 11.124 B/op
+                 gc.count:           ≈ 0 counts
+
+Iteration   5: 3.419 ms/op
+                 gc.alloc.rate:      0.003 MB/sec
+                 gc.alloc.rate.norm: 11.072 B/op
+                 gc.count:           ≈ 0 counts
+
+Iteration   6: 3.459 ms/op
+                 gc.alloc.rate:      0.003 MB/sec
+                 gc.alloc.rate.norm: 10.971 B/op
+                 gc.count:           ≈ 0 counts
+
+Iteration   7: 3.537 ms/op
+                 gc.alloc.rate:      0.003 MB/sec
+                 gc.alloc.rate.norm: 11.166 B/op
+                 gc.count:           ≈ 0 counts
+
+Iteration   8: 3.522 ms/op
+                 gc.alloc.rate:      0.003 MB/sec
+                 gc.alloc.rate.norm: 11.183 B/op
+                 gc.count:           ≈ 0 counts
+
+Iteration   9: 3.452 ms/op
+                 gc.alloc.rate:      0.003 MB/sec
+                 gc.alloc.rate.norm: 10.952 B/op
+                 gc.count:           ≈ 0 counts
+
+Iteration  10: 3.477 ms/op
+                 gc.alloc.rate:      0.003 MB/sec
+                 gc.alloc.rate.norm: 11.028 B/op
+                 gc.count:           ≈ 0 counts
+
+
+# Run progress: 80.00% complete, ETA 00:03:37
+# Fork: 4 of 5
+WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:~/.m2/repository/org/openjdk/jmh/jmh-core/1.37/jmh-core-1.37.jar)
+WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
+WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
+# Warmup Iteration   1: 3.537 ms/op
+# Warmup Iteration   2: 3.449 ms/op
+# Warmup Iteration   3: 3.476 ms/op
+# Warmup Iteration   4: 3.504 ms/op
+# Warmup Iteration   5: 3.511 ms/op
+Iteration   1: 3.449 ms/op
+                 gc.alloc.rate:      0.003 MB/sec
+                 gc.alloc.rate.norm: 10.933 B/op
+                 gc.count:           ≈ 0 counts
+
+Iteration   2: 3.451 ms/op
+                 gc.alloc.rate:      0.003 MB/sec
+                 gc.alloc.rate.norm: 10.897 B/op
+                 gc.count:           ≈ 0 counts
+
+Iteration   3: 3.488 ms/op
+                 gc.alloc.rate:      0.003 MB/sec
+                 gc.alloc.rate.norm: 11.066 B/op
+                 gc.count:           ≈ 0 counts
+
+Iteration   4: 3.471 ms/op
+                 gc.alloc.rate:      0.003 MB/sec
+                 gc.alloc.rate.norm: 11.009 B/op
+                 gc.count:           ≈ 0 counts
+
+Iteration   5: 3.426 ms/op
+                 gc.alloc.rate:      0.003 MB/sec
+                 gc.alloc.rate.norm: 11.110 B/op
+                 gc.count:           ≈ 0 counts
+
+Iteration   6: 3.415 ms/op
+                 gc.alloc.rate:      0.003 MB/sec
+                 gc.alloc.rate.norm: 10.840 B/op
+                 gc.count:           ≈ 0 counts
+
+Iteration   7: 3.491 ms/op
+                 gc.alloc.rate:      0.003 MB/sec
+                 gc.alloc.rate.norm: 11.086 B/op
+                 gc.count:           ≈ 0 counts
+
+Iteration   8: 3.448 ms/op
+                 gc.alloc.rate:      0.003 MB/sec
+                 gc.alloc.rate.norm: 10.878 B/op
+                 gc.count:           ≈ 0 counts
+
+Iteration   9: 3.480 ms/op
+                 gc.alloc.rate:      0.003 MB/sec
+                 gc.alloc.rate.norm: 11.047 B/op
+                 gc.count:           ≈ 0 counts
+
+Iteration  10: 3.494 ms/op
+                 gc.alloc.rate:      0.003 MB/sec
+                 gc.alloc.rate.norm: 11.086 B/op
+                 gc.count:           ≈ 0 counts
+
+
+# Run progress: 82.86% complete, ETA 00:03:06
+# Fork: 5 of 5
+WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:~/.m2/repository/org/openjdk/jmh/jmh-core/1.37/jmh-core-1.37.jar)
+WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
+WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
+# Warmup Iteration   1: 3.491 ms/op
+# Warmup Iteration   2: 3.427 ms/op
+# Warmup Iteration   3: 3.410 ms/op
+# Warmup Iteration   4: 3.508 ms/op
+# Warmup Iteration   5: 3.430 ms/op
+Iteration   1: 3.448 ms/op
+                 gc.alloc.rate:      0.003 MB/sec
+                 gc.alloc.rate.norm: 10.933 B/op
+                 gc.count:           ≈ 0 counts
+
+Iteration   2: 3.491 ms/op
+                 gc.alloc.rate:      0.003 MB/sec
+                 gc.alloc.rate.norm: 11.086 B/op
+                 gc.count:           ≈ 0 counts
+
+Iteration   3: 3.582 ms/op
+                 gc.alloc.rate:      0.003 MB/sec
+                 gc.alloc.rate.norm: 11.363 B/op
+                 gc.count:           ≈ 0 counts
+
+Iteration   4: 3.410 ms/op
+                 gc.alloc.rate:      0.003 MB/sec
+                 gc.alloc.rate.norm: 10.821 B/op
+                 gc.count:           ≈ 0 counts
+
+Iteration   5: 3.581 ms/op
+                 gc.alloc.rate:      0.003 MB/sec
+                 gc.alloc.rate.norm: 11.606 B/op
+                 gc.count:           ≈ 0 counts
+
+Iteration   6: 3.482 ms/op
+                 gc.alloc.rate:      0.003 MB/sec
+                 gc.alloc.rate.norm: 11.047 B/op
+                 gc.count:           ≈ 0 counts
+
+Iteration   7: 3.428 ms/op
+                 gc.alloc.rate:      0.003 MB/sec
+                 gc.alloc.rate.norm: 10.877 B/op
+                 gc.count:           ≈ 0 counts
+
+Iteration   8: 3.462 ms/op
+                 gc.alloc.rate:      0.003 MB/sec
+                 gc.alloc.rate.norm: 10.990 B/op
+                 gc.count:           ≈ 0 counts
+
+Iteration   9: 3.455 ms/op
+                 gc.alloc.rate:      0.003 MB/sec
+                 gc.alloc.rate.norm: 10.971 B/op
+                 gc.count:           ≈ 0 counts
+
+Iteration  10: 3.413 ms/op
+                 gc.alloc.rate:      0.003 MB/sec
+                 gc.alloc.rate.norm: 10.821 B/op
+                 gc.count:           ≈ 0 counts
+
+
+
+Result "valhalla.jmh.E6LoopShape.javaLongIndex":
+  3.482 ±(99.9%) 0.023 ms/op [Average]
+  (min, avg, max) = (3.410, 3.482, 3.604), stdev = 0.047
+  CI (99.9%): [3.458, 3.505] (assumes normal distribution)
+
+Secondary result "valhalla.jmh.E6LoopShape.javaLongIndex:gc.alloc.rate":
+  0.003 ±(99.9%) 0.001 MB/sec [Average]
+  (min, avg, max) = (0.003, 0.003, 0.003), stdev = 0.001
+  CI (99.9%): [0.003, 0.003] (assumes normal distribution)
+
+Secondary result "valhalla.jmh.E6LoopShape.javaLongIndex:gc.alloc.rate.norm":
+  11.068 ±(99.9%) 0.085 B/op [Average]
+  (min, avg, max) = (10.821, 11.068, 11.606), stdev = 0.172
+  CI (99.9%): [10.983, 11.153] (assumes normal distribution)
+
+Secondary result "valhalla.jmh.E6LoopShape.javaLongIndex:gc.count":
+  ≈ 0 counts
+
+
+# JMH version: 1.37
+# VM version: JDK 28-ea, OpenJDK 64-Bit Server VM, 28-ea+19-1485
+# VM invoker: ~/jdks/jdk-28/bin/java
+# VM options: --enable-preview -Dclojure.compiler.direct-linking=true -Xms2g -Xmx2g
+# Blackhole mode: compiler (auto-detected, use -Djmh.blackhole.autoDetect=false to disable)
+# Warmup: 5 iterations, 2 s each
+# Measurement: 10 iterations, 2 s each
+# Timeout: 10 min per iteration
+# Threads: 1 thread, will synchronize iterations
+# Benchmark mode: Average time, time/op
+# Benchmark: valhalla.jmh.E6LoopShape.javaLongIndexChecked
+
+# Run progress: 85.71% complete, ETA 00:02:35
+# Fork: 1 of 5
+WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:~/.m2/repository/org/openjdk/jmh/jmh-core/1.37/jmh-core-1.37.jar)
+WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
+WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
+# Warmup Iteration   1: 5.808 ms/op
+# Warmup Iteration   2: 5.815 ms/op
+# Warmup Iteration   3: 5.855 ms/op
+# Warmup Iteration   4: 5.791 ms/op
+# Warmup Iteration   5: 5.838 ms/op
+Iteration   1: 5.809 ms/op
+                 gc.alloc.rate:      0.003 MB/sec
+                 gc.alloc.rate.norm: 18.412 B/op
+                 gc.count:           ≈ 0 counts
+
+Iteration   2: 5.848 ms/op
+                 gc.alloc.rate:      0.003 MB/sec
+                 gc.alloc.rate.norm: 18.426 B/op
+                 gc.count:           ≈ 0 counts
+
+Iteration   3: 5.823 ms/op
+                 gc.alloc.rate:      0.003 MB/sec
+                 gc.alloc.rate.norm: 18.465 B/op
+                 gc.count:           ≈ 0 counts
+
+Iteration   4: 5.768 ms/op
+                 gc.alloc.rate:      0.003 MB/sec
+                 gc.alloc.rate.norm: 18.305 B/op
+                 gc.count:           ≈ 0 counts
+
+Iteration   5: 5.774 ms/op
+                 gc.alloc.rate:      0.003 MB/sec
+                 gc.alloc.rate.norm: 18.305 B/op
+                 gc.count:           ≈ 0 counts
+
+Iteration   6: 5.821 ms/op
+                 gc.alloc.rate:      0.003 MB/sec
+                 gc.alloc.rate.norm: 18.465 B/op
+                 gc.count:           ≈ 0 counts
+
+Iteration   7: 5.807 ms/op
+                 gc.alloc.rate:      0.003 MB/sec
+                 gc.alloc.rate.norm: 18.412 B/op
+                 gc.count:           ≈ 0 counts
+
+Iteration   8: 5.790 ms/op
+                 gc.alloc.rate:      0.003 MB/sec
+                 gc.alloc.rate.norm: 18.358 B/op
+                 gc.count:           ≈ 0 counts
+
+Iteration   9: 5.787 ms/op
+                 gc.alloc.rate:      0.003 MB/sec
+                 gc.alloc.rate.norm: 18.358 B/op
+                 gc.count:           ≈ 0 counts
+
+Iteration  10: 5.749 ms/op
+                 gc.alloc.rate:      0.003 MB/sec
+                 gc.alloc.rate.norm: 18.253 B/op
+                 gc.count:           ≈ 0 counts
+
+
+# Run progress: 88.57% complete, ETA 00:02:04
+# Fork: 2 of 5
+WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:~/.m2/repository/org/openjdk/jmh/jmh-core/1.37/jmh-core-1.37.jar)
+WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
+WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
+# Warmup Iteration   1: 5.856 ms/op
+# Warmup Iteration   2: 5.937 ms/op
+# Warmup Iteration   3: 5.964 ms/op
+# Warmup Iteration   4: 5.913 ms/op
+# Warmup Iteration   5: 5.809 ms/op
+Iteration   1: 5.916 ms/op
+                 gc.alloc.rate:      0.003 MB/sec
+                 gc.alloc.rate.norm: 18.737 B/op
+                 gc.count:           ≈ 0 counts
+
+Iteration   2: 5.917 ms/op
+                 gc.alloc.rate:      0.003 MB/sec
+                 gc.alloc.rate.norm: 18.737 B/op
+                 gc.count:           ≈ 0 counts
+
+Iteration   3: 5.886 ms/op
+                 gc.alloc.rate:      0.003 MB/sec
+                 gc.alloc.rate.norm: 18.682 B/op
+                 gc.count:           ≈ 0 counts
+
+Iteration   4: 5.907 ms/op
+                 gc.alloc.rate:      0.003 MB/sec
+                 gc.alloc.rate.norm: 18.737 B/op
+                 gc.count:           ≈ 0 counts
+
+Iteration   5: 5.848 ms/op
+                 gc.alloc.rate:      0.003 MB/sec
+                 gc.alloc.rate.norm: 18.426 B/op
+                 gc.count:           ≈ 0 counts
+
+Iteration   6: 5.813 ms/op
+                 gc.alloc.rate:      0.003 MB/sec
+                 gc.alloc.rate.norm: 18.412 B/op
+                 gc.count:           ≈ 0 counts
+
+Iteration   7: 5.807 ms/op
+                 gc.alloc.rate:      0.003 MB/sec
+                 gc.alloc.rate.norm: 18.412 B/op
+                 gc.count:           ≈ 0 counts
+
+Iteration   8: 5.797 ms/op
+                 gc.alloc.rate:      0.003 MB/sec
+                 gc.alloc.rate.norm: 18.358 B/op
+                 gc.count:           ≈ 0 counts
+
+Iteration   9: 5.791 ms/op
+                 gc.alloc.rate:      0.003 MB/sec
+                 gc.alloc.rate.norm: 18.358 B/op
+                 gc.count:           ≈ 0 counts
+
+Iteration  10: 5.815 ms/op
+                 gc.alloc.rate:      0.003 MB/sec
+                 gc.alloc.rate.norm: 18.465 B/op
+                 gc.count:           ≈ 0 counts
+
+
+# Run progress: 91.43% complete, ETA 00:01:33
+# Fork: 3 of 5
+WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:~/.m2/repository/org/openjdk/jmh/jmh-core/1.37/jmh-core-1.37.jar)
+WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
+WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
+# Warmup Iteration   1: 5.856 ms/op
+# Warmup Iteration   2: 5.752 ms/op
+# Warmup Iteration   3: 5.852 ms/op
+# Warmup Iteration   4: 5.806 ms/op
+# Warmup Iteration   5: 5.855 ms/op
+Iteration   1: 5.837 ms/op
+                 gc.alloc.rate:      0.003 MB/sec
+                 gc.alloc.rate.norm: 18.426 B/op
+                 gc.count:           ≈ 0 counts
+
+Iteration   2: 5.848 ms/op
+                 gc.alloc.rate:      0.003 MB/sec
+                 gc.alloc.rate.norm: 18.519 B/op
+                 gc.count:           ≈ 0 counts
+
+Iteration   3: 5.860 ms/op
+                 gc.alloc.rate:      0.003 MB/sec
+                 gc.alloc.rate.norm: 18.573 B/op
+                 gc.count:           ≈ 0 counts
+
+Iteration   4: 5.857 ms/op
+                 gc.alloc.rate:      0.003 MB/sec
+                 gc.alloc.rate.norm: 18.573 B/op
+                 gc.count:           ≈ 0 counts
+
+Iteration   5: 5.834 ms/op
+                 gc.alloc.rate:      0.003 MB/sec
+                 gc.alloc.rate.norm: 18.519 B/op
+                 gc.count:           ≈ 0 counts
+
+Iteration   6: 5.902 ms/op
+                 gc.alloc.rate:      0.003 MB/sec
+                 gc.alloc.rate.norm: 18.737 B/op
+                 gc.count:           ≈ 0 counts
+
+Iteration   7: 5.812 ms/op
+                 gc.alloc.rate:      0.003 MB/sec
+                 gc.alloc.rate.norm: 18.412 B/op
+                 gc.count:           ≈ 0 counts
+
+Iteration   8: 5.803 ms/op
+                 gc.alloc.rate:      0.003 MB/sec
+                 gc.alloc.rate.norm: 18.412 B/op
+                 gc.count:           ≈ 0 counts
+
+Iteration   9: 5.809 ms/op
+                 gc.alloc.rate:      0.003 MB/sec
+                 gc.alloc.rate.norm: 18.412 B/op
+                 gc.count:           ≈ 0 counts
+
+Iteration  10: 5.823 ms/op
+                 gc.alloc.rate:      0.003 MB/sec
+                 gc.alloc.rate.norm: 18.465 B/op
+                 gc.count:           ≈ 0 counts
+
+
+# Run progress: 94.29% complete, ETA 00:01:02
+# Fork: 4 of 5
+WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:~/.m2/repository/org/openjdk/jmh/jmh-core/1.37/jmh-core-1.37.jar)
+WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
+WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
+# Warmup Iteration   1: 5.882 ms/op
+# Warmup Iteration   2: 5.888 ms/op
+# Warmup Iteration   3: 5.924 ms/op
+# Warmup Iteration   4: 5.965 ms/op
+# Warmup Iteration   5: 5.804 ms/op
+Iteration   1: 5.776 ms/op
+                 gc.alloc.rate:      0.003 MB/sec
+                 gc.alloc.rate.norm: 18.305 B/op
+                 gc.count:           ≈ 0 counts
+
+Iteration   2: 5.825 ms/op
+                 gc.alloc.rate:      0.003 MB/sec
+                 gc.alloc.rate.norm: 18.372 B/op
+                 gc.count:           ≈ 0 counts
+
+Iteration   3: 5.905 ms/op
+                 gc.alloc.rate:      0.003 MB/sec
+                 gc.alloc.rate.norm: 18.737 B/op
+                 gc.count:           ≈ 0 counts
+
+Iteration   4: 5.809 ms/op
+                 gc.alloc.rate:      0.003 MB/sec
+                 gc.alloc.rate.norm: 18.412 B/op
+                 gc.count:           ≈ 0 counts
+
+Iteration   5: 5.870 ms/op
+                 gc.alloc.rate:      0.003 MB/sec
+                 gc.alloc.rate.norm: 18.534 B/op
+                 gc.count:           ≈ 0 counts
+
+Iteration   6: 5.891 ms/op
+                 gc.alloc.rate:      0.003 MB/sec
+                 gc.alloc.rate.norm: 18.682 B/op
+                 gc.count:           ≈ 0 counts
+
+Iteration   7: 5.781 ms/op
+                 gc.alloc.rate:      0.003 MB/sec
+                 gc.alloc.rate.norm: 18.358 B/op
+                 gc.count:           ≈ 0 counts
+
+Iteration   8: 5.807 ms/op
+                 gc.alloc.rate:      0.003 MB/sec
+                 gc.alloc.rate.norm: 18.412 B/op
+                 gc.count:           ≈ 0 counts
+
+Iteration   9: 5.849 ms/op
+                 gc.alloc.rate:      0.003 MB/sec
+                 gc.alloc.rate.norm: 18.519 B/op
+                 gc.count:           ≈ 0 counts
+
+Iteration  10: 5.795 ms/op
+                 gc.alloc.rate:      0.003 MB/sec
+                 gc.alloc.rate.norm: 18.358 B/op
+                 gc.count:           ≈ 0 counts
+
+
+# Run progress: 97.14% complete, ETA 00:00:31
+# Fork: 5 of 5
+WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:~/.m2/repository/org/openjdk/jmh/jmh-core/1.37/jmh-core-1.37.jar)
+WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
+WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
+# Warmup Iteration   1: 5.839 ms/op
+# Warmup Iteration   2: 5.816 ms/op
+# Warmup Iteration   3: 5.947 ms/op
+# Warmup Iteration   4: 5.830 ms/op
+# Warmup Iteration   5: 5.866 ms/op
+Iteration   1: 5.819 ms/op
+                 gc.alloc.rate:      0.003 MB/sec
+                 gc.alloc.rate.norm: 18.465 B/op
+                 gc.count:           ≈ 0 counts
+
+Iteration   2: 5.802 ms/op
+                 gc.alloc.rate:      0.003 MB/sec
+                 gc.alloc.rate.norm: 18.412 B/op
+                 gc.count:           ≈ 0 counts
+
+Iteration   3: 5.842 ms/op
+                 gc.alloc.rate:      0.003 MB/sec
+                 gc.alloc.rate.norm: 18.519 B/op
+                 gc.count:           ≈ 0 counts
+
+Iteration   4: 5.801 ms/op
+                 gc.alloc.rate:      0.003 MB/sec
+                 gc.alloc.rate.norm: 18.412 B/op
+                 gc.count:           ≈ 0 counts
+
+Iteration   5: 5.804 ms/op
+                 gc.alloc.rate:      0.003 MB/sec
+                 gc.alloc.rate.norm: 18.412 B/op
+                 gc.count:           ≈ 0 counts
+
+Iteration   6: 5.865 ms/op
+                 gc.alloc.rate:      0.003 MB/sec
+                 gc.alloc.rate.norm: 18.480 B/op
+                 gc.count:           ≈ 0 counts
+
+Iteration   7: 5.857 ms/op
+                 gc.alloc.rate:      0.003 MB/sec
+                 gc.alloc.rate.norm: 18.573 B/op
+                 gc.count:           ≈ 0 counts
+
+Iteration   8: 5.766 ms/op
+                 gc.alloc.rate:      0.003 MB/sec
+                 gc.alloc.rate.norm: 18.305 B/op
+                 gc.count:           ≈ 0 counts
+
+Iteration   9: 6.000 ms/op
+                 gc.alloc.rate:      0.003 MB/sec
+                 gc.alloc.rate.norm: 19.018 B/op
+                 gc.count:           ≈ 0 counts
+
+Iteration  10: 5.886 ms/op
+                 gc.alloc.rate:      0.003 MB/sec
+                 gc.alloc.rate.norm: 18.682 B/op
+                 gc.count:           ≈ 0 counts
+
+
+
+Result "valhalla.jmh.E6LoopShape.javaLongIndexChecked":
+  5.832 ±(99.9%) 0.024 ms/op [Average]
+  (min, avg, max) = (5.749, 5.832, 6.000), stdev = 0.048
+  CI (99.9%): [5.808, 5.856] (assumes normal distribution)
+
+Secondary result "valhalla.jmh.E6LoopShape.javaLongIndexChecked:gc.alloc.rate":
+  0.003 ±(99.9%) 0.001 MB/sec [Average]
+  (min, avg, max) = (0.003, 0.003, 0.003), stdev = 0.001
+  CI (99.9%): [0.003, 0.003] (assumes normal distribution)
+
+Secondary result "valhalla.jmh.E6LoopShape.javaLongIndexChecked:gc.alloc.rate.norm":
+  18.482 ±(99.9%) 0.075 B/op [Average]
+  (min, avg, max) = (18.253, 18.482, 19.018), stdev = 0.151
+  CI (99.9%): [18.407, 18.557] (assumes normal distribution)
+
+Secondary result "valhalla.jmh.E6LoopShape.javaLongIndexChecked:gc.count":
+  ≈ 0 counts
+
+
+# Run complete. Total time: 00:18:06
+
+REMEMBER: The numbers below are just data. To gain reusable insights, you need to follow up on
+why the numbers are the way they are. Use profilers (see -prof, -lprof), design factorial
+experiments, perform baseline and negative tests that provide experimental control, make sure
+the benchmarking environment is safe on JVM/OS/HW level, ask for reviews from the domain experts.
+Do not assume the numbers tell you what you want them to tell.
+
+NOTE: Current JVM experimentally supports Compiler Blackholes, and they are in use. Please exercise
+extra caution when trusting the results, look into the generated code to check the benchmark still
+works, and factor in a small probability of new VM bugs. Additionally, while comparisons between
+different JVMs are already problematic, the performance difference caused by different Blackhole
+modes can be very significant. Please make sure you use the consistent Blackhole mode for comparisons.
+
+Benchmark                                            Mode  Cnt   Score    Error   Units
+E6LoopShape.cljCheckedValue                          avgt   50   5.662 ±  0.025   ms/op
+E6LoopShape.cljCheckedValue:gc.alloc.rate            avgt   50   0.003 ±  0.001  MB/sec
+E6LoopShape.cljCheckedValue:gc.alloc.rate.norm       avgt   50  17.948 ±  0.080    B/op
+E6LoopShape.cljCheckedValue:gc.count                 avgt   50     ≈ 0           counts
+E6LoopShape.cljUncheckedIdentity                     avgt   50   6.325 ±  0.081   ms/op
+E6LoopShape.cljUncheckedIdentity:gc.alloc.rate       avgt   50   0.003 ±  0.001  MB/sec
+E6LoopShape.cljUncheckedIdentity:gc.alloc.rate.norm  avgt   50  20.042 ±  0.258    B/op
+E6LoopShape.cljUncheckedIdentity:gc.count            avgt   50     ≈ 0           counts
+E6LoopShape.cljUncheckedValue                        avgt   50   3.776 ±  0.039   ms/op
+E6LoopShape.cljUncheckedValue:gc.alloc.rate          avgt   50   0.003 ±  0.001  MB/sec
+E6LoopShape.cljUncheckedValue:gc.alloc.rate.norm     avgt   50  12.001 ±  0.117    B/op
+E6LoopShape.cljUncheckedValue:gc.count               avgt   50     ≈ 0           counts
+E6LoopShape.javaIntIndex                             avgt   50   3.175 ±  0.028   ms/op
+E6LoopShape.javaIntIndex:gc.alloc.rate               avgt   50   0.003 ±  0.001  MB/sec
+E6LoopShape.javaIntIndex:gc.alloc.rate.norm          avgt   50  10.093 ±  0.092    B/op
+E6LoopShape.javaIntIndex:gc.count                    avgt   50     ≈ 0           counts
+E6LoopShape.javaIntIndexIdentity                     avgt   50   6.227 ±  0.063   ms/op
+E6LoopShape.javaIntIndexIdentity:gc.alloc.rate       avgt   50   0.003 ±  0.001  MB/sec
+E6LoopShape.javaIntIndexIdentity:gc.alloc.rate.norm  avgt   50  19.736 ±  0.200    B/op
+E6LoopShape.javaIntIndexIdentity:gc.count            avgt   50     ≈ 0           counts
+E6LoopShape.javaLongIndex                            avgt   50   3.482 ±  0.023   ms/op
+E6LoopShape.javaLongIndex:gc.alloc.rate              avgt   50   0.003 ±  0.001  MB/sec
+E6LoopShape.javaLongIndex:gc.alloc.rate.norm         avgt   50  11.068 ±  0.085    B/op
+E6LoopShape.javaLongIndex:gc.count                   avgt   50     ≈ 0           counts
+E6LoopShape.javaLongIndexChecked                     avgt   50   5.832 ±  0.024   ms/op
+E6LoopShape.javaLongIndexChecked:gc.alloc.rate       avgt   50   0.003 ±  0.001  MB/sec
+E6LoopShape.javaLongIndexChecked:gc.alloc.rate.norm  avgt   50  18.482 ±  0.075    B/op
+E6LoopShape.javaLongIndexChecked:gc.count            avgt   50     ≈ 0           counts
+
+Benchmark result is saved to ~/src/valhalla-test/results/jmh/x86-vm-full-loop-shape-2026-10-15.json
