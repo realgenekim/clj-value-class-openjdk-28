@@ -1,12 +1,13 @@
 (ns ^{:clj-kondo/config '{:linters {:unresolved-symbol {:exclude [V3 x y z vdot-val v*-val v+-val ->V3 pass!-id pass!-val carry!-id carry!-val]}}}}
  valhalla.viz
   "Live Swing renderer for a black-hole particle sim that actually eats.
-  Four switchable step implementations over the same particle state:
+  Seven switchable step implementations over the same particle state:
     1 identity - per-particle deftype IV3 objects, vector math in small defns
     2 value    - the identical source, compiled against a JEP 401 (defvalue V3)
     3 arrays   - hand-written primitive double math, no objects
     4 naive    - particles live in Object[] of V3 value objects (E2 in docs/03)
   Modes 5/6 carry p/v across substeps (identity / value, E9).
+  Mode 7 uses the JDK Vector API for the same physics as mode 3.
   Multicore: particles never interact, so each frame splits them into CHUNKS
   disjoint slices run on a fixed daemon pool (P toggles, ]/[ set threads).
   Results are bit-identical for any thread count.
@@ -14,7 +15,8 @@
         ./run28 -M:valhalla -m valhalla.viz --headless [n]
         ./run28 -M:valhalla -m valhalla.viz --headless [n] --threads 1,2,4,8"
   (:require [valhalla.defvalue :refer [defvalue]]
-            [valhalla.ui :as ui])
+            [valhalla.ui :as ui]
+            [valhalla.simd :as simd])
   (:import (java.awt Graphics2D GraphicsEnvironment)
            (java.awt.event KeyEvent)
            (java.awt.image BufferedImage)
@@ -166,6 +168,12 @@
                 (recur (inc i) eaten))))
         eaten))))
 
+;; Same chunk boundaries and random stream as mode 3.
+(defn- respawn-simd! [state ^long i _ rng]
+  (respawn! state i rng))
+
+(simd/def-pass pass-simd! :double :live respawn-simd!)
+
 ;; Mode 4: Object[] of V3 value objects. st = [pos vel arrs]; the range
 ;; slices the Object[] pair exactly as the other modes slice the double[]s.
 (defn pass-naive! [st dt damp rng start end]
@@ -231,7 +239,7 @@
 
 (defn run-chunk
   "All `substeps` of one frame for particles [start,end). Returns eaten.
-  Modes 1-4 loop substeps outside the particle loop, as before; with a single
+  Modes 1-4 and 7 loop substeps outside the particle loop, as before; with a single
   chunk over [0,n) that is exactly the original whole-array order."
   [mode arrs naive damp substeps rng start end]
   (let [damp (double damp) substeps (long substeps)]
@@ -246,7 +254,8 @@
                             1 (pass!-id arrs DT damp rng start end)
                             2 (pass!-val arrs DT damp rng start end)
                             3 (pass-arr! arrs DT damp rng start end)
-                            4 (pass-naive! naive DT damp rng start end)))))
+                            4 (pass-naive! naive DT damp rng start end)
+                            7 (pass-simd! arrs DT damp rng start end)))))
           eaten)))))
 
 ;; Pool: fixed-size, daemon threads; rebuilt when the size changes.
@@ -309,7 +318,8 @@
        (step-chunks mode arrs naive damp substeps rng ex)
        (run-chunk mode arrs naive damp substeps rng 0 (alength ^doubles (first arrs)))))))
 
-(def mode-names {1 "identity" 2 "value" 3 "arrays" 4 "naive" 5 "id-carry" 6 "val-carry"})
+(def modes [1 2 3 4 5 6 7])
+(def mode-names {1 "identity" 2 "value" 3 "arrays" 4 "naive" 5 "id-carry" 6 "val-carry" 7 "SIMD"})
 
 ;; ---------------------------------------------------------------------------
 ;; Headless benchmark
@@ -319,7 +329,7 @@
 (defn headless [n]
   (println "java" (System/getProperty "java.version") "| particles" n "| 300 frames/mode | substeps 8 | drag 0.15")
   (ui/table-header headless-cols)
-  (doseq [mode [1 2 3 4 5 6]]
+  (doseq [mode modes]
     (let [rng   (SplittableRandom. 42)
           arrs  (init-arrs! (make-arrs n) rng)
           naive (when (= mode 4) (naive-sync-in! arrs))
@@ -346,7 +356,7 @@
     (println "java" (System/getProperty "java.version") "| particles" n "| cores" (.availableProcessors (Runtime/getRuntime))
              "|" CHUNKS "chunks |" warm "warmup +" frames "timed frames | substeps 8 | drag 0.15")
     (ui/table-header threads-cols)
-    (doseq [mode [1 2 3 4 5 6]]
+    (doseq [mode modes]
       (let [base (volatile! nil)]
         (doseq [t thread-counts]
           (let [rng   (SplittableRandom. 42)
@@ -473,7 +483,7 @@
   (let [c (.getKeyChar e)]
     (case c
       \1 (switch-mode! 1) \2 (switch-mode! 2) \3 (switch-mode! 3) \4 (switch-mode! 4)
-      \5 (switch-mode! 5) \6 (switch-mode! 6)
+      \5 (switch-mode! 5) \6 (switch-mode! 6) \7 (switch-mode! 7)
       \space (swap! app update :paused not)
       (\p \P) (swap! app update :parallel not)
       \] (swap! app update :threads #(min (.availableProcessors (Runtime/getRuntime)) (inc (long %))))
@@ -521,7 +531,7 @@
         text! ui/text! pill! ui/pill! c-text ui/c-text c-active ui/c-active]
     (ui/antialias! g)
     ;; mode bar
-    (ui/mode-bar! g [1 2 3 4 5 6] mode #(str % " " (mode-names %)) #(get mode-ms [% eff]))
+    (ui/mode-bar! g modes mode #(str % " " (mode-names %)) #(get mode-ms [% eff]))
     ;; readouts
     (.setFont g (ui/bold 15))
     (text! g c-text (format "mode %d: %s   particles %,d   eaten %,d (%,.0f/s)"
@@ -541,7 +551,7 @@
     (ui/pause-or-running! g paused 180)))
 
 (def ^:const HUD-H 224)   ; control strip height (HUD content ends ~y=212)
-(def ^:const HUD-W 780)   ; natural width of the mode bar
+(def ^:const HUD-W 900)   ; natural width of the mode bar
 
 (defn display-size
   "Sim display size S given available screen height: min(SIZE, availH - HUD-H - 40)."

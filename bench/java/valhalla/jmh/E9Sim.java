@@ -9,14 +9,14 @@ import org.openjdk.jmh.annotations.*;
  * E8/E9: one frame (8 substeps) of the black-hole sim, 150k particles, through
  * valhalla.viz/step! exactly as the live renderer calls it. Modes:
  * 1 identity sweep, 2 value sweep, 3 arrays, 4 naive Object[] of V3,
- * 5 identity-carry, 6 value-carry. State is initialised once per trial
+ * 5 identity-carry, 6 value-carry. Use -p mode=7 to select SIMD. State is initialised once per trial
  * (seed 42) and keeps evolving across invocations (steady state).
  */
 @BenchmarkMode(Mode.AverageTime)
 @OutputTimeUnit(TimeUnit.MILLISECONDS)
 @Warmup(iterations = 5, time = 2)
 @Measurement(iterations = 10, time = 2)
-@Fork(value = 5, jvmArgs = {"--enable-preview", "-Dclojure.compiler.direct-linking=true", "-Xms2g", "-Xmx2g"})
+@Fork(value = 5, jvmArgs = {"--enable-preview", "--add-modules=jdk.incubator.vector", "-Dclojure.compiler.direct-linking=true", "-Xms2g", "-Xmx2g"})
 @State(Scope.Benchmark)
 public class E9Sim {
   @Param({"1", "2", "3", "4", "5", "6"}) public long mode;
