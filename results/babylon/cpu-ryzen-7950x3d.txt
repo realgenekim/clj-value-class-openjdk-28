@@ -1,0 +1,46 @@
+machine: Linux x86_64, AMD Ryzen 9 7950X3D 16-Core Processor, 32 hardware threads
+load at start: 7.30, 11.64, 11.50
+OpenJDK Runtime Environment (build 28-ea+29-2360)
+commit 1bf3fbe
+== checks
+Ran 5 tests containing 43162 assertions.
+0 failures, 0 errors.
+== lap 1: one step, 200,000 particles, one thread
+value        1.498 ms/step     16.00 MB alloc/step  gc    50 ms  eaten 0
+arrays       0.810 ms/step      0.00 MB alloc/step  gc     0 ms  eaten 0
+simd         0.163 ms/step      0.00 MB alloc/step  gc     0 ms  eaten 0
+simd32       0.076 ms/step      0.00 MB alloc/step  gc     0 ms  eaten 0
+== lap 1: whole frame, 200,000 particles, 8 substeps; mode 3 arrays, mode 7 SIMD
+mode 3 threads  1  math 7.53 ms  drawing 2.68 ms  whole 98 fps
+mode 7 threads  1  math 4.96 ms  drawing 2.62 ms  whole 132 fps
+mode 3 threads 32  math 1.30 ms  drawing 2.83 ms  whole 242 fps
+mode 7 threads 32  math 3.16 ms  drawing 2.87 ms  whole 166 fps
+== lap 1: cosine similarity, one query against many rows
+rows 2000 dim 768 | 512-bit vectors | plain | one core  | median 0.913 ms | largest error 9.4e-08 ok
+rows 2000 dim 768 | 512-bit vectors | simd  | one core  | median 0.076 ms | largest error 2.1e-08 ok
+rows 2000 dim 768 | 512-bit vectors | plain | all cores | median 0.071 ms | largest error 9.4e-08 ok
+rows 2000 dim 768 | 512-bit vectors | simd  | all cores | median 0.022 ms | largest error 2.1e-08 ok
+rows 50000 dim 768 | 512-bit vectors | plain | one core  | median 23.027 ms | largest error 1.8e-07 ok
+rows 50000 dim 768 | 512-bit vectors | simd  | one core  | median 3.925 ms | largest error 2.6e-08 ok
+rows 50000 dim 768 | 512-bit vectors | plain | all cores | median 2.203 ms | largest error 1.8e-07 ok
+rows 50000 dim 768 | 512-bit vectors | simd  | all cores | median 1.767 ms | largest error 2.6e-08 ok
+== lap 2: one step, 200,000 particles, one thread
+value        1.567 ms/step     16.00 MB alloc/step  gc    61 ms  eaten 0
+arrays       0.806 ms/step      0.00 MB alloc/step  gc     0 ms  eaten 0
+simd         0.180 ms/step      0.00 MB alloc/step  gc     0 ms  eaten 0
+simd32       0.074 ms/step      0.00 MB alloc/step  gc     0 ms  eaten 0
+== lap 2: whole frame, 200,000 particles, 8 substeps; mode 3 arrays, mode 7 SIMD
+mode 3 threads  1  math 7.52 ms  drawing 2.64 ms  whole 98 fps
+mode 7 threads  1  math 4.25 ms  drawing 2.64 ms  whole 145 fps
+mode 3 threads 32  math 1.15 ms  drawing 2.90 ms  whole 247 fps
+mode 7 threads 32  math 3.14 ms  drawing 2.82 ms  whole 168 fps
+== lap 2: cosine similarity, one query against many rows
+rows 2000 dim 768 | 512-bit vectors | plain | one core  | median 0.916 ms | largest error 9.4e-08 ok
+rows 2000 dim 768 | 512-bit vectors | simd  | one core  | median 0.078 ms | largest error 2.1e-08 ok
+rows 2000 dim 768 | 512-bit vectors | plain | all cores | median 0.067 ms | largest error 9.4e-08 ok
+rows 2000 dim 768 | 512-bit vectors | simd  | all cores | median 0.019 ms | largest error 2.1e-08 ok
+rows 50000 dim 768 | 512-bit vectors | plain | one core  | median 22.890 ms | largest error 1.8e-07 ok
+rows 50000 dim 768 | 512-bit vectors | simd  | one core  | median 3.724 ms | largest error 2.6e-08 ok
+rows 50000 dim 768 | 512-bit vectors | plain | all cores | median 2.079 ms | largest error 1.8e-07 ok
+rows 50000 dim 768 | 512-bit vectors | simd  | all cores | median 1.928 ms | largest error 2.6e-08 ok
+load at end: 11.73, 11.46, 11.41
