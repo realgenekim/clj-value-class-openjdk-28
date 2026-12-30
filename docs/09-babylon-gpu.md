@@ -12,9 +12,32 @@ Time for **one step**, 32-bit numbers, Ryzen 9 7950X3D and its small integrated 
 | CPU vectors in Java, one core, 100 steps a call | 0.143 ms | 5.1 ms (not explained) |
 | **CPU vectors in Java, all 16 cores, 100 steps a call** | **0.031 ms** | **0.31 ms** |
 
-So the small GPU beats one core and roughly equals all sixteen, once it gets enough work in a call. An Apple M2 (CPU) and a rented Nvidia L4 are to follow in [`results/babylon`](../results/babylon). The CPU code for 100 steps is simple: it works on one vector at a time and waits for each square root, so it can probably be made faster.
+So the small GPU beats one core and roughly equals all sixteen, once it gets enough work in a call. An Apple M2 and a rented Nvidia L4 follow [below](#nvidia-l4-and-apple-m2). The CPU code for 100 steps is simple: it works on one vector at a time and waits for each square root, so it can probably be made faster.
 
 The simulator's own modes, 64-bit, one core, 200,000 particles: value classes 1.53 ms, plain arrays 0.81 ms, vectors 0.17 ms.
+
+## Nvidia L4 and Apple M2
+
+Milliseconds for one step, 32-bit numbers. GPU rows are the middle of three laps, processor rows are the middle of two; where those differed by half or more, both are given.
+
+| Where it runs | 200,000 particles, 1 step a call | 200,000, 100 steps | 2 million, 1 step | 2 million, 100 steps |
+|---|---:|---:|---:|---:|
+| **Nvidia L4**, from Clojure through OpenCL | 0.082 | 0.0017 | 0.55 | 0.0082 |
+| Nvidia L4, through Babylon | 1.76 | 0.026 | 11.0 | 0.12 |
+| **Apple M2 GPU**, from Clojure through OpenCL | 0.37 | 0.030 | 1.75 | 0.13 |
+| Ryzen 9 small GPU, through Babylon | 1.56 | 0.039 | 15.6 | 0.31 |
+| Apple M2 processor, vectors, all cores | 0.26 to 8.19 | 0.19 | 3.28 | 2.00 |
+| Apple M2 processor, vectors, one core | 0.55 | 1.34 | 9.57 | 13.9 |
+| Ryzen 9 processor, vectors, all cores | 0.16 | 0.031 | 1.27 | 0.31 |
+| Ryzen 9 processor, vectors, one core | 0.20 | 0.14 | 2.93 | 5.14 |
+
+- **Babylon's cost per call.** On the L4, 100 steps for 200,000 particles took 2.65 ms a call through Babylon and 0.17 ms from Clojure through OpenCL, with the same physics on the same card. We did not take the difference apart. A hint: for 2 million particles a Babylon call takes about 11 ms with 1 step and about 12 ms with 100, and copying the result takes about 11 ms too. So it looks as if HAT moves the data on every call, while the direct version leaves it on the card.
+- **Copying back is outside these times.** For 2 million particles and seven arrays: L4 24 ms (direct) and 11 ms (Babylon), M2 7 ms. The first call is outside too, and the direct version builds its kernel before the clock starts.
+- **There is no Babylon JDK for the Mac** at the place we use, so the M2's GPU ran only the direct version: [`gpu_steps.clj`](../src/valhalla/gpu_steps.clj) with [`orbit_steps.cl`](../src/valhalla/orbit_steps.cl). Apple marks OpenCL as deprecated; it still works.
+- **Checks.** Every particle was compared with plain Java, and a planted error of 0.001 was called WRONG on each machine. On the M2 the GPU's numbers were identical to Java's.
+- **Apple's GPU event clock is left out.** Its figures were impossibly small, so it does not seem to count nanoseconds. We give the time that Clojure sees.
+- **Noise on the M2.** It was a laptop in use, on battery. The first processor run was disturbed by our own other work, so the step rows were repeated by themselves and the table uses only the repeat. The disturbed laps are kept in the raw file.
+- **The rented machine:** g2-standard-4 with an Intel Xeon at 2.2 GHz and driver 580.196.11. A first try that installed the driver on plain Ubuntu failed, because the driver never answered. Google's Ubuntu image with the driver in it worked at once.
 
 ## What we learned
 
@@ -49,11 +72,12 @@ The simulator's own modes, 64-bit, one core, 200,000 particles: value classes 1.
 bench/vectors/run.sh                                  # CPU, JDK 28; set J28 if it is not the SDKMAN one
 babylon/setup-linux.sh ~/babylon                      # x86-64 Linux: pinned JDK, Maven and HAT in one folder
 BABYLON_JDK=~/babylon/jdk HAT_DIR=~/babylon/babylon/hat babylon/run.sh
-PROJECT=my-project babylon/gcp-gpu-run.sh             # rents an Nvidia L4, measures, deletes the machine
+bench/opencl/run.sh                                   # GPU from Clojure without Babylon, Mac or Linux
+PROJECT=my-project KEEP=1 babylon/gcp-gpu-run.sh      # rents an Nvidia L4, measures, deletes the machine; KEEP=1 leaves it up for repair if the timings fail
 ```
 
 The Babylon JDK is an unofficial, experimental build from [builds.shipilev.net](https://builds.shipilev.net/openjdk-jdk-babylon-code-reflection/) (source `1792c001f457`). We could not read the publisher's checksum, so the script pins the one we saw. We ran it in a sandbox without network, home folder or logins; do the same or use a machine that holds nothing. There is no such build for the Mac.
 
-The cloud script deletes its machine when it ends or fails, and Google deletes it after 90 minutes in any case. Look afterwards that nothing named `blackhole-gpu-` is left.
+The cloud script deletes its machine when it ends, and when it fails unless `KEEP=1` is set. Google deletes it after 90 minutes in any case. Look afterwards that nothing named `blackhole-gpu-` is left.
 
 [Our notes on the talk](10-babylon-talk-notes.md) · [Direct OpenCL from Clojure, without Babylon](08-clojure-gpu.md)

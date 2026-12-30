@@ -29,6 +29,31 @@ One simulation step, 200,000 particles, Ryzen 9 7950X3D, 31 December 2026:
 
 **How we measured:** results are compared with plain Java before any time counts, and a planted error must be caught. Figures are medians after a warm-up, each CPU figure in its own JVM. The computer was shared, so differences of a few percent mean nothing. The 32-bit rows drift slightly from the 64-bit simulation. Method, mistakes, commands and raw output: [docs/09](docs/09-babylon-gpu.md). To repeat: `bench/vectors/run.sh` for the CPU, `babylon/gcp-gpu-run.sh` for a rented Nvidia GPU that is deleted afterwards.
 
+### The same step on an Nvidia L4 and an Apple M2
+
+Milliseconds for **one step**, 32-bit numbers, 30 December 2026. Lower is better.
+
+| Where it runs | 200,000 particles, 1 step a call | 200,000, 100 steps | 2 million, 1 step | 2 million, 100 steps |
+|---|---:|---:|---:|---:|
+| **Nvidia L4**, from Clojure through OpenCL | 0.082 | 0.0017 | 0.55 | 0.0082 |
+| Nvidia L4, through Babylon | 1.76 | 0.026 | 11.0 | 0.12 |
+| **Apple M2 GPU**, from Clojure through OpenCL | 0.37 | 0.030 | 1.75 | 0.13 |
+| Ryzen 9 small GPU, through Babylon | 1.56 | 0.039 | 15.6 | 0.31 |
+| Apple M2 processor, vectors, all cores | 0.26 to 8.19 | 0.19 | 3.28 | 2.00 |
+| Apple M2 processor, vectors, one core | 0.55 | 1.34 | 9.57 | 13.9 |
+| Ryzen 9 processor, vectors, all cores | 0.16 | 0.031 | 1.27 | 0.31 |
+| Ryzen 9 processor, vectors, one core | 0.20 | 0.14 | 2.93 | 5.14 |
+
+**Clojure can drive the GPU itself.** On the L4 the same step ran about 16 times faster when Clojure called OpenCL directly than through Babylon (200,000 particles, 100 steps a call). The physics is the same. We have not found out why; one suspect is that Babylon's toolkit moves all the data on every call. Babylon is unfinished, and it writes the GPU code for you from Java. Here we wrote that code by hand.
+
+**A laptop GPU is a real one.** With 2 million particles and 100 steps a call, the M2's GPU was about 16 times faster than our vector code on all of the M2's processor cores.
+
+**Bringing the results back costs extra** and is not in the table: for 2 million particles about 24 ms from the L4 and 7 ms on the M2. On the L4 that is far more than the 0.8 ms that 100 steps take. The GPU pays off when the particles stay there for many steps.
+
+The simulator's own modes on one M2 core, 200,000 particles: value classes 1.53 ms, plain arrays 0.69 ms, vectors 0.42 ms (64-bit), vectors 0.21 ms (32-bit).
+
+GPU rows are the middle of three laps. A particle that falls in is marked and stays, while the simulator replaces it. The M2 was a laptop in normal use, on battery. Where its laps differed by half or more, the table gives the lowest and the highest. Raw output: [`results/babylon`](results/babylon). To repeat the direct GPU runs on a Mac or Linux: `bench/opencl/run.sh`.
+
 ## What we found
 
 All numbers are JMH: 5 forks, 99.9% CI, on two machines, x86 (AMD EPYC Genoa) and Apple M2.

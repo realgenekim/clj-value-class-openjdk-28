@@ -1,0 +1,23 @@
+machine: Darwin arm64, Apple M2
+load at start: 12.65 21.44 42.60
+== planted fault, must say WRONG
+Apple M2 | 2000 particles, 50 calls of 1 steps | GPU from Clojure by OpenCL: median 0.219 ms a call = 0.2185 ms a step, first call 1.4 ms, copy back 1.48 ms | plain Java, one core: 0.0518 ms a step | largest difference place 1.0e-03 speed 0.0e+00 | fallen in 3, wrong 0 | WRONG
+== lap 1
+Apple M2 | 2000 particles, 300 calls of 1 steps | GPU from Clojure by OpenCL: median 0.187 ms a call = 0.1869 ms a step, first call 1.3 ms, copy back 2.66 ms | plain Java, one core: 0.0426 ms a step | largest difference place 0.0e+00 speed 0.0e+00 | fallen in 3, wrong 0 | ok
+Apple M2 | 200000 particles, 300 calls of 1 steps | GPU from Clojure by OpenCL: median 0.439 ms a call = 0.4394 ms a step, first call 3.1 ms, copy back 4.48 ms | plain Java, one core: 0.6677 ms a step | largest difference place 0.0e+00 speed 0.0e+00 | fallen in 3, wrong 0 | ok
+Apple M2 | 200000 particles, 20 calls of 100 steps | GPU from Clojure by OpenCL: median 3.003 ms a call = 0.0300 ms a step, first call 4.6 ms, copy back 4.00 ms | plain Java, one core: 3.2530 ms a step | largest difference place 0.0e+00 speed 0.0e+00 | fallen in 3, wrong 0 | ok
+Apple M2 | 2000000 particles, 40 calls of 1 steps | GPU from Clojure by OpenCL: median 1.685 ms a call = 1.6845 ms a step, first call 4.0 ms, copy back 7.36 ms | plain Java, one core: 7.2715 ms a step | largest difference place 0.0e+00 speed 0.0e+00 | fallen in 3, wrong 0 | ok
+Apple M2 | 2000000 particles, 5 calls of 100 steps | GPU from Clojure by OpenCL: median 8.855 ms a call = 0.0885 ms a step, first call 28.1 ms, copy back 6.69 ms | plain Java, one core: 31.6720 ms a step | largest difference place 0.0e+00 speed 0.0e+00 | fallen in 3, wrong 0 | ok
+== lap 2
+Apple M2 | 2000 particles, 300 calls of 1 steps | GPU from Clojure by OpenCL: median 0.190 ms a call = 0.1898 ms a step, first call 3.0 ms, copy back 1.83 ms | plain Java, one core: 0.0424 ms a step | largest difference place 0.0e+00 speed 0.0e+00 | fallen in 3, wrong 0 | ok
+Apple M2 | 200000 particles, 300 calls of 1 steps | GPU from Clojure by OpenCL: median 0.338 ms a call = 0.3381 ms a step, first call 2.2 ms, copy back 2.80 ms | plain Java, one core: 0.6293 ms a step | largest difference place 0.0e+00 speed 0.0e+00 | fallen in 3, wrong 0 | ok
+Apple M2 | 200000 particles, 20 calls of 100 steps | GPU from Clojure by OpenCL: median 2.976 ms a call = 0.0298 ms a step, first call 5.0 ms, copy back 2.37 ms | plain Java, one core: 3.1503 ms a step | largest difference place 0.0e+00 speed 0.0e+00 | fallen in 3, wrong 0 | ok
+Apple M2 | 2000000 particles, 40 calls of 1 steps | GPU from Clojure by OpenCL: median 1.747 ms a call = 1.7466 ms a step, first call 3.5 ms, copy back 6.92 ms | plain Java, one core: 6.9040 ms a step | largest difference place 0.0e+00 speed 0.0e+00 | fallen in 3, wrong 0 | ok
+Apple M2 | 2000000 particles, 5 calls of 100 steps | GPU from Clojure by OpenCL: median 12.799 ms a call = 0.1280 ms a step, first call 29.9 ms, copy back 8.26 ms | plain Java, one core: 32.4501 ms a step | largest difference place 0.0e+00 speed 0.0e+00 | fallen in 3, wrong 0 | ok
+== lap 3
+Apple M2 | 2000 particles, 300 calls of 1 steps | GPU from Clojure by OpenCL: median 0.184 ms a call = 0.1844 ms a step, first call 2.6 ms, copy back 1.75 ms | plain Java, one core: 0.0422 ms a step | largest difference place 0.0e+00 speed 0.0e+00 | fallen in 3, wrong 0 | ok
+Apple M2 | 200000 particles, 300 calls of 1 steps | GPU from Clojure by OpenCL: median 0.367 ms a call = 0.3670 ms a step, first call 2.3 ms, copy back 2.48 ms | plain Java, one core: 0.6269 ms a step | largest difference place 0.0e+00 speed 0.0e+00 | fallen in 3, wrong 0 | ok
+Apple M2 | 200000 particles, 20 calls of 100 steps | GPU from Clojure by OpenCL: median 2.923 ms a call = 0.0292 ms a step, first call 3.9 ms, copy back 2.16 ms | plain Java, one core: 3.1610 ms a step | largest difference place 0.0e+00 speed 0.0e+00 | fallen in 3, wrong 0 | ok
+Apple M2 | 2000000 particles, 40 calls of 1 steps | GPU from Clojure by OpenCL: median 1.778 ms a call = 1.7781 ms a step, first call 3.3 ms, copy back 8.20 ms | plain Java, one core: 7.3631 ms a step | largest difference place 0.0e+00 speed 0.0e+00 | fallen in 3, wrong 0 | ok
+Apple M2 | 2000000 particles, 5 calls of 100 steps | GPU from Clojure by OpenCL: median 12.687 ms a call = 0.1269 ms a step, first call 27.6 ms, copy back 6.15 ms | plain Java, one core: 32.9230 ms a step | largest difference place 0.0e+00 speed 0.0e+00 | fallen in 3, wrong 0 | ok
+load at end: 13.22 19.44 39.71

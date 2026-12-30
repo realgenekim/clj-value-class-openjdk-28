@@ -1,0 +1,59 @@
+Google Cloud g2-standard-4, NVIDIA L4, 580.196.11, Intel(R) Xeon(R) CPU @ 2.20GHz
+==== through Babylon
+== planted fault, must say WRONG
+2000 particles, 50 calls of 1 steps | GPU by Babylon: median 1.420 ms a call = 1.4199 ms a step, first call 643 ms, copy back 0.18 ms | plain Java, one core: 0.0764 ms a step | largest difference place 1.0e-03 speed 2.4e-07 | fallen in 3, wrong 0 | WRONG
+rows 200 dim 768 | GPU by HAT | median 1.521 ms with copying back, first 575 ms | largest error 1.0e-03 WRONG
+== lap 1
+2000 particles, 300 calls of 1 steps | GPU by Babylon: median 0.895 ms a call = 0.8948 ms a step, first call 641 ms, copy back 0.17 ms | plain Java, one core: 0.0719 ms a step | largest difference place 6.0e-08 speed 6.0e-07 | fallen in 3, wrong 0 | ok
+200000 particles, 300 calls of 1 steps | GPU by Babylon: median 1.743 ms a call = 1.7425 ms a step, first call 607 ms, copy back 1.31 ms | plain Java, one core: 3.1220 ms a step | largest difference place 1.2e-07 speed 1.6e-06 | fallen in 3, wrong 0 | ok
+200000 particles, 20 calls of 100 steps | GPU by Babylon: median 2.648 ms a call = 0.0265 ms a step, first call 606 ms, copy back 1.39 ms | plain Java, one core: 4.4684 ms a step | largest difference place 4.7e-06 speed 7.0e-05 | fallen in 3, wrong 0 | ok
+2000000 particles, 40 calls of 1 steps | GPU by Babylon: median 11.041 ms a call = 11.0406 ms a step, first call 625 ms, copy back 11.06 ms | plain Java, one core: 20.2058 ms a step | largest difference place 1.2e-07 speed 4.8e-07 | fallen in 3, wrong 0 | ok
+2000000 particles, 5 calls of 100 steps | GPU by Babylon: median 11.482 ms a call = 0.1148 ms a step, first call 609 ms, copy back 11.39 ms | plain Java, one core: 44.9821 ms a step | largest difference place 2.5e-07 speed 4.4e-06 | fallen in 3, wrong 0 | ok
+rows 2000 dim 768 | GPU by HAT | median 2.247 ms with copying back, first 583 ms | largest error 1.1e-07 ok
+== lap 2
+2000 particles, 300 calls of 1 steps | GPU by Babylon: median 0.793 ms a call = 0.7933 ms a step, first call 612 ms, copy back 0.17 ms | plain Java, one core: 0.0716 ms a step | largest difference place 6.0e-08 speed 6.0e-07 | fallen in 3, wrong 0 | ok
+200000 particles, 300 calls of 1 steps | GPU by Babylon: median 1.858 ms a call = 1.8584 ms a step, first call 613 ms, copy back 1.39 ms | plain Java, one core: 3.1265 ms a step | largest difference place 1.2e-07 speed 1.6e-06 | fallen in 3, wrong 0 | ok
+200000 particles, 20 calls of 100 steps | GPU by Babylon: median 2.583 ms a call = 0.0258 ms a step, first call 604 ms, copy back 1.41 ms | plain Java, one core: 4.4633 ms a step | largest difference place 4.7e-06 speed 7.0e-05 | fallen in 3, wrong 0 | ok
+2000000 particles, 40 calls of 1 steps | GPU by Babylon: median 11.025 ms a call = 11.0248 ms a step, first call 622 ms, copy back 11.17 ms | plain Java, one core: 20.1837 ms a step | largest difference place 1.2e-07 speed 4.8e-07 | fallen in 3, wrong 0 | ok
+2000000 particles, 5 calls of 100 steps | GPU by Babylon: median 12.447 ms a call = 0.1245 ms a step, first call 628 ms, copy back 11.31 ms | plain Java, one core: 45.0378 ms a step | largest difference place 2.5e-07 speed 4.4e-06 | fallen in 3, wrong 0 | ok
+rows 2000 dim 768 | GPU by HAT | median 2.150 ms with copying back, first 556 ms | largest error 1.1e-07 ok
+== lap 3
+2000 particles, 300 calls of 1 steps | GPU by Babylon: median 0.857 ms a call = 0.8570 ms a step, first call 618 ms, copy back 0.13 ms | plain Java, one core: 0.0372 ms a step | largest difference place 6.0e-08 speed 6.0e-07 | fallen in 3, wrong 0 | ok
+200000 particles, 300 calls of 1 steps | GPU by Babylon: median 1.757 ms a call = 1.7568 ms a step, first call 659 ms, copy back 1.37 ms | plain Java, one core: 3.1315 ms a step | largest difference place 1.2e-07 speed 1.6e-06 | fallen in 3, wrong 0 | ok
+200000 particles, 20 calls of 100 steps | GPU by Babylon: median 2.796 ms a call = 0.0280 ms a step, first call 629 ms, copy back 1.39 ms | plain Java, one core: 4.4627 ms a step | largest difference place 4.7e-06 speed 7.0e-05 | fallen in 3, wrong 0 | ok
+2000000 particles, 40 calls of 1 steps | GPU by Babylon: median 11.091 ms a call = 11.0912 ms a step, first call 623 ms, copy back 11.34 ms | plain Java, one core: 20.1453 ms a step | largest difference place 1.2e-07 speed 4.8e-07 | fallen in 3, wrong 0 | ok
+2000000 particles, 5 calls of 100 steps | GPU by Babylon: median 13.762 ms a call = 0.1376 ms a step, first call 637 ms, copy back 11.52 ms | plain Java, one core: 44.9112 ms a step | largest difference place 2.5e-07 speed 4.4e-06 | fallen in 3, wrong 0 | ok
+rows 2000 dim 768 | GPU by HAT | median 2.243 ms with copying back, first 558 ms | largest error 1.1e-07 ok
+==== from Clojure through OpenCL
+machine: Linux x86_64, Intel(R) Xeon(R) CPU @ 2.20GHz
+load at start: 1.48, 1.32, 0.84
+== planted fault, must say WRONG
+NVIDIA L4 | 2000 particles, 50 calls of 1 steps | GPU from Clojure by OpenCL: median 0.111 ms a call = 0.1107 ms a step, of it kernel 0.0113, first call 4.8 ms, copy back 1.05 ms | plain Java, one core: 0.1068 ms a step | largest difference place 1.0e-03 speed 2.4e-07 | fallen in 3, wrong 0 | WRONG
+== lap 1
+NVIDIA L4 | 2000 particles, 300 calls of 1 steps | GPU from Clojure by OpenCL: median 0.083 ms a call = 0.0833 ms a step, of it kernel 0.0102, first call 5.0 ms, copy back 1.42 ms | plain Java, one core: 0.0996 ms a step | largest difference place 4.5e-08 speed 4.8e-07 | fallen in 3, wrong 0 | ok
+NVIDIA L4 | 200000 particles, 300 calls of 1 steps | GPU from Clojure by OpenCL: median 0.082 ms a call = 0.0824 ms a step, of it kernel 0.0174, first call 5.1 ms, copy back 4.16 ms | plain Java, one core: 1.9812 ms a step | largest difference place 8.9e-08 speed 1.3e-06 | fallen in 3, wrong 0 | ok
+NVIDIA L4 | 200000 particles, 20 calls of 100 steps | GPU from Clojure by OpenCL: median 0.166 ms a call = 0.0017 ms a step, of it kernel 0.0008, first call 5.4 ms, copy back 3.93 ms | plain Java, one core: 4.5363 ms a step | largest difference place 4.4e-06 speed 7.4e-05 | fallen in 3, wrong 0 | ok
+NVIDIA L4 | 2000000 particles, 40 calls of 1 steps | GPU from Clojure by OpenCL: median 0.554 ms a call = 0.5539 ms a step, of it kernel 0.4782, first call 3.8 ms, copy back 23.11 ms | plain Java, one core: 20.1514 ms a step | largest difference place 6.0e-08 speed 4.8e-07 | fallen in 3, wrong 0 | ok
+NVIDIA L4 | 2000000 particles, 5 calls of 100 steps | GPU from Clojure by OpenCL: median 0.800 ms a call = 0.0080 ms a step, of it kernel 0.0073, first call 3.9 ms, copy back 23.67 ms | plain Java, one core: 45.3620 ms a step | largest difference place 1.9e-07 speed 4.1e-06 | fallen in 3, wrong 0 | ok
+== lap 2
+NVIDIA L4 | 2000 particles, 300 calls of 1 steps | GPU from Clojure by OpenCL: median 0.079 ms a call = 0.0793 ms a step, of it kernel 0.0102, first call 3.6 ms, copy back 1.47 ms | plain Java, one core: 0.1066 ms a step | largest difference place 4.5e-08 speed 4.8e-07 | fallen in 3, wrong 0 | ok
+NVIDIA L4 | 200000 particles, 300 calls of 1 steps | GPU from Clojure by OpenCL: median 0.082 ms a call = 0.0824 ms a step, of it kernel 0.0184, first call 4.4 ms, copy back 4.35 ms | plain Java, one core: 1.9852 ms a step | largest difference place 8.9e-08 speed 1.3e-06 | fallen in 3, wrong 0 | ok
+NVIDIA L4 | 200000 particles, 20 calls of 100 steps | GPU from Clojure by OpenCL: median 0.179 ms a call = 0.0018 ms a step, of it kernel 0.0008, first call 5.0 ms, copy back 3.60 ms | plain Java, one core: 4.5315 ms a step | largest difference place 4.4e-06 speed 7.4e-05 | fallen in 3, wrong 0 | ok
+NVIDIA L4 | 2000000 particles, 40 calls of 1 steps | GPU from Clojure by OpenCL: median 0.552 ms a call = 0.5518 ms a step, of it kernel 0.4782, first call 3.8 ms, copy back 23.13 ms | plain Java, one core: 20.0560 ms a step | largest difference place 6.0e-08 speed 4.8e-07 | fallen in 3, wrong 0 | ok
+NVIDIA L4 | 2000000 particles, 5 calls of 100 steps | GPU from Clojure by OpenCL: median 0.841 ms a call = 0.0084 ms a step, of it kernel 0.0073, first call 5.3 ms, copy back 24.00 ms | plain Java, one core: 45.2932 ms a step | largest difference place 1.9e-07 speed 4.1e-06 | fallen in 3, wrong 0 | ok
+== lap 3
+NVIDIA L4 | 2000 particles, 300 calls of 1 steps | GPU from Clojure by OpenCL: median 0.081 ms a call = 0.0811 ms a step, of it kernel 0.0102, first call 5.0 ms, copy back 1.40 ms | plain Java, one core: 0.1745 ms a step | largest difference place 4.5e-08 speed 4.8e-07 | fallen in 3, wrong 0 | ok
+NVIDIA L4 | 200000 particles, 300 calls of 1 steps | GPU from Clojure by OpenCL: median 0.083 ms a call = 0.0832 ms a step, of it kernel 0.0183, first call 5.1 ms, copy back 4.13 ms | plain Java, one core: 1.9772 ms a step | largest difference place 8.9e-08 speed 1.3e-06 | fallen in 3, wrong 0 | ok
+NVIDIA L4 | 200000 particles, 20 calls of 100 steps | GPU from Clojure by OpenCL: median 0.170 ms a call = 0.0017 ms a step, of it kernel 0.0008, first call 5.1 ms, copy back 3.46 ms | plain Java, one core: 4.5291 ms a step | largest difference place 4.4e-06 speed 7.4e-05 | fallen in 3, wrong 0 | ok
+NVIDIA L4 | 2000000 particles, 40 calls of 1 steps | GPU from Clojure by OpenCL: median 0.548 ms a call = 0.5482 ms a step, of it kernel 0.4783, first call 6.3 ms, copy back 23.11 ms | plain Java, one core: 20.0322 ms a step | largest difference place 6.0e-08 speed 4.8e-07 | fallen in 3, wrong 0 | ok
+NVIDIA L4 | 2000000 particles, 5 calls of 100 steps | GPU from Clojure by OpenCL: median 0.818 ms a call = 0.0082 ms a step, of it kernel 0.0073, first call 4.9 ms, copy back 23.19 ms | plain Java, one core: 45.2638 ms a step | largest difference place 1.9e-07 speed 4.1e-06 | fallen in 3, wrong 0 | ok
+load at end: 1.53, 1.44, 0.97
+==== HAT matrix example, results checked
+Result is correct!
+Result is correct!
+size 1024, ns per run: 586065691 6627505 3756830 3747329 3932233 3876662 4423666 3805244 3687242 3665461 3681169 3544514 3589054 3656095 3493536 3572439 3552489 3589344 3687598 4326690  
+size 4096, ns per run: 697840013 144131286 142199886 138077805 132332336 140474521 146116793 144714882 144253389 139414012 138165384 137694473 140984436 139583733 145035645 141794282 142784114 139684120 138358005 140859198  
+
+== more steps a call, a separate run on the same machine
+NVIDIA L4 | 2000000 particles, 3 calls of 1000 steps | GPU from Clojure by OpenCL: median 6.277 ms a call = 0.0063 ms a step, of it kernel 0.0061, first call 8.2 ms, copy back 23.50 ms | plain Java, one core: 48.7102 ms a step | largest difference place 1.2e-05 speed 1.8e-04 | fallen in 3, wrong 0 | ok
+NVIDIA L4 | 200000 particles, 5 calls of 1000 steps | GPU from Clojure by OpenCL: median 0.776 ms a call = 0.0008 ms a step, of it kernel 0.0006, first call 4.3 ms, copy back 4.45 ms | plain Java, one core: 4.5876 ms a step | largest difference place 3.1e-05 speed 4.4e-04 | fallen in 3, wrong 0 | ok

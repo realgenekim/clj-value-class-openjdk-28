@@ -1,5 +1,5 @@
 (ns valhalla.opencl
-  "Small synchronous OpenCL 1.2 runner for flat float buffers on 64-bit Linux.
+  "Small synchronous OpenCL 1.2 runner for flat float buffers on 64-bit Linux and macOS.
   Requires --enable-native-access=ALL-UNNAMED. Never falls back to a CPU."
   (:import (java.lang.foreign Arena MemoryLayout MemorySegment SymbolLookup
                               FunctionDescriptor Linker Linker$Option ValueLayout)
@@ -18,13 +18,18 @@
    :GetProgramBuildInfo "ippilpp" :CreateKernel "pppp"
    :CreateBuffer "ppllpp" :SetKernelArg "ipilp"
    :EnqueueWriteBuffer "ippillpipp" :EnqueueReadBuffer "ippillpipp"
-   :EnqueueNDRangeKernel "ippipppipp"
+   :EnqueueNDRangeKernel "ippipppipp" :Finish "ip"
    :GetEventInfo "ipilpp" :GetEventProfilingInfo "ipilpp"
    :ReleaseContext "ip" :ReleaseCommandQueue "ip" :ReleaseProgram "ip"
    :ReleaseKernel "ip" :ReleaseMemObject "ip" :ReleaseEvent "ip"})
 
+(def ^:private library
+  (if (.startsWith (System/getProperty "os.name") "Mac")
+    "/System/Library/Frameworks/OpenCL.framework/OpenCL"
+    "libOpenCL.so.1"))
+
 (defn- bind-api [^Arena arena]
-  (let [lib (SymbolLookup/libraryLookup "libOpenCL.so.1" arena)
+  (let [lib (SymbolLookup/libraryLookup ^String library arena)
         linker (Linker/nativeLinker)]
     (into {}
           (for [[op [result & args]] signatures
@@ -152,5 +157,65 @@
                   (assoc (evidence api arena platform device queue event)
                          :kernel entry :n n :upload-bytes (* (count buffers) bytes)
                          :read-bytes (* (count outputs) bytes) :transfer-and-run-ns elapsed)))))
+          (finally
+            (doseq [[release handle] @resources] (call api release handle))))))))
+
+(defn time-steps!
+  "Runs a kernel `calls` times on data that stays on the GPU. Kernel arguments: the buffers, then `sub`
+  as an int (steps in one call). Reads every array back in place. All times in nanoseconds;
+  :calls-ns is the whole call as Clojure sees it, :kernel-ns the GPU's own event clock."
+  [^String source ^String entry arrays calls sub]
+  (let [n (alength ^floats (first arrays)) bytes (* 4 n)]
+    (with-open [arena (Arena/ofConfined)]
+      (let [api (bind-api arena)
+            [platform device] (gpu api arena)
+            resources (atom ())
+            err (.allocate arena 4 4)
+            create (fn [op release & args]
+                     (let [h (apply (api op) (concat args [err]))]
+                       (check op (i32 err))
+                       (swap! resources conj [release h])
+                       h))
+            dev (put-ptr (.allocate arena 8 8) device)
+            tmp (.allocate arena 8 8)
+            stage (.allocate arena bytes 64)]
+        (try
+          (let [context (create :CreateContext :ReleaseContext null 1 dev null null)
+                queue (create :CreateCommandQueue :ReleaseCommandQueue context device 2)
+                program (create :CreateProgramWithSource :ReleaseProgram context 1
+                                (put-ptr tmp (.allocateFrom arena source)) null)
+                _ (build! api arena program device dev)
+                kernel (create :CreateKernel :ReleaseKernel program (.allocateFrom arena entry))
+                buffers (mapv (fn [_] (create :CreateBuffer :ReleaseMemObject context 1 bytes null)) arrays)
+                global (.allocate arena 8 8)
+                event-out (.allocate arena 8 8)
+                run (:EnqueueNDRangeKernel api)
+                finish (:Finish api)]
+            (.set global ValueLayout/JAVA_LONG 0 (long n))
+            (doseq [[i a] (map-indexed vector arrays)]
+              (MemorySegment/copy (MemorySegment/ofArray ^floats a) 0 stage 0 (long bytes))
+              (call api :EnqueueWriteBuffer queue (buffers i) 1 0 bytes stage 0 null null)
+              (call api :SetKernelArg kernel i 8 (put-ptr tmp (buffers i))))
+            (.set tmp ValueLayout/JAVA_INT 0 (int sub))
+            (call api :SetKernelArg kernel (count arrays) 4 tmp)
+            (let [times (mapv (fn [i]
+                                (let [start (System/nanoTime)
+                                      a (run queue kernel 1 null global null 0 null event-out)
+                                      b (finish queue)
+                                      elapsed (- (System/nanoTime) start)
+                                      _ (check :EnqueueNDRangeKernel a)
+                                      _ (check :Finish b)
+                                      event (ptr event-out)
+                                      proof (evidence api arena platform device queue event)]
+                                  (call api :ReleaseEvent event)
+                                  (assoc proof :call-ns elapsed)))
+                              (range calls))
+                  start (System/nanoTime)]
+              (doseq [[i a] (map-indexed vector arrays)]
+                (call api :EnqueueReadBuffer queue (buffers i) 1 0 bytes stage 0 null null)
+                (MemorySegment/copy stage 0 (MemorySegment/ofArray ^floats a) 0 (long bytes)))
+              (assoc (select-keys (peek times) [:platform :gpu :driver])
+                     :calls-ns (mapv :call-ns times) :kernel-ns (mapv :kernel-ns times)
+                     :copy-back-ns (- (System/nanoTime) start))))
           (finally
             (doseq [[release handle] @resources] (call api release handle))))))))
