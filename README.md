@@ -11,6 +11,24 @@ and notes on what Valhalla does and doesn't speed up.
 
 **CPU vectors on JDK 28** · Press **7** for SIMD and **3** for scalar arrays. **P** toggles the worker pool. Both modes use double precision. See [measurements and correctness checks](docs/07-blackhole-vectors.md).
 
+## Vectors and GPU: the timings
+
+One simulation step, 200,000 particles, Ryzen 9 7950X3D, 31 December 2026:
+
+| How | Numbers | Time |
+|---|---|---:|
+| Value classes, one core | 64-bit | 1.53 ms |
+| Plain arrays, one core | 64-bit | 0.81 ms |
+| Java vectors, one core | 64-bit | 0.17 ms |
+| Java vectors, one core | 32-bit | 0.075 ms |
+| Java vectors, 16 cores, 100 steps a call | 32-bit | 0.031 ms |
+| Small integrated GPU through [Project Babylon](https://openjdk.org/projects/babylon/), 1 step a call | 32-bit | 1.56 ms |
+| The same GPU, 100 steps a call | 32-bit | 0.040 ms |
+
+**What it says:** arrays that vectors can read are the big gain. A GPU pays off only when each call carries much work: here the small one beats one core and roughly equals all sixteen.
+
+**How we measured:** results are compared with plain Java before any time counts, and a planted error must be caught. Figures are medians after a warm-up, each CPU figure in its own JVM. The computer was shared, so differences of a few percent mean nothing. The 32-bit rows drift slightly from the 64-bit simulation. Method, mistakes, commands and raw output: [docs/09](docs/09-babylon-gpu.md). To repeat: `bench/vectors/run.sh` for the CPU, `babylon/gcp-gpu-run.sh` for a rented Nvidia GPU that is deleted afterwards.
+
 ## What we found
 
 All numbers are JMH: 5 forks, 99.9% CI, on two machines, x86 (AMD EPYC Genoa) and Apple M2.
@@ -130,6 +148,8 @@ sdk install java 28.0.0.0+ea.19-open     # answer "n" to "set as default"
 | `src/valhalla/blackhole.clj` | black-hole sim: identity / value / hybrid / arrays / SIMD (E2, E5, docs/07) |
 | `src/valhalla/simd.clj` | Vector API loop for the benchmark and live simulation |
 | `src/valhalla/viz.clj` | live black-hole sim, 7 modes, multicore (`P`, `[ ]`), sim/screen fps per mode (E8–E10) |
+| `bench/vectors/` | CPU timings for docs/09, checks first |
+| `babylon/` | the step on a GPU in Java through Babylon, setup, rented-GPU script (docs/09) |
 | `bench/` | JMH harness: `run-jmh.sh`, `run-all.sh` (with lock), C2 vs Graal configs (docs/06) |
 | `reviews/` | Astra's (gpt-6-astra) independent review of the findings |
 | `src/valhalla/boxed.clj` | `--enable-preview` on boxed-math Clojure (E7) |

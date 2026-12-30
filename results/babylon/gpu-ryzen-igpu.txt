@@ -1,0 +1,24 @@
+== planted fault, must say WRONG
+2000 particles, 50 calls of 1 steps | GPU by Babylon: median 0.970 ms a call = 0.9697 ms a step, first call 193 ms, copy back 0.07 ms | plain Java, one core: 0.0288 ms a step | largest difference place 1.0e-03 speed 2.4e-07 | fallen in 3, wrong 0 | WRONG
+rows 200 dim 768 | GPU by HAT | median 1.091 ms with copying back, first 174 ms | largest error 1.0e-03 WRONG
+== lap 1
+2000 particles, 300 calls of 1 steps | GPU by Babylon: median 0.676 ms a call = 0.6762 ms a step, first call 196 ms, copy back 0.06 ms | plain Java, one core: 0.0136 ms a step | largest difference place 6.0e-08 speed 6.0e-07 | fallen in 3, wrong 0 | ok
+200000 particles, 300 calls of 1 steps | GPU by Babylon: median 1.558 ms a call = 1.5578 ms a step, first call 207 ms, copy back 0.32 ms | plain Java, one core: 1.3121 ms a step | largest difference place 1.2e-07 speed 2.0e-06 | fallen in 3, wrong 0 | ok
+200000 particles, 20 calls of 100 steps | GPU by Babylon: median 4.474 ms a call = 0.0447 ms a step, first call 204 ms, copy back 0.41 ms | plain Java, one core: 2.1416 ms a step | largest difference place 6.9e-06 speed 1.0e-04 | fallen in 3, wrong 0 | ok
+2000000 particles, 40 calls of 1 steps | GPU by Babylon: median 15.627 ms a call = 15.6265 ms a step, first call 232 ms, copy back 2.82 ms | plain Java, one core: 12.5844 ms a step | largest difference place 1.2e-07 speed 7.2e-07 | fallen in 3, wrong 0 | ok
+2000000 particles, 5 calls of 100 steps | GPU by Babylon: median 30.862 ms a call = 0.3086 ms a step, first call 242 ms, copy back 2.22 ms | plain Java, one core: 21.4393 ms a step | largest difference place 2.7e-07 speed 5.3e-06 | fallen in 3, wrong 0 | ok
+rows 2000 dim 768 | GPU by HAT | median 10.307 ms with copying back, first 199 ms | largest error 1.1e-07 ok
+== lap 2
+2000 particles, 300 calls of 1 steps | GPU by Babylon: median 0.749 ms a call = 0.7490 ms a step, first call 201 ms, copy back 0.05 ms | plain Java, one core: 0.0136 ms a step | largest difference place 6.0e-08 speed 6.0e-07 | fallen in 3, wrong 0 | ok
+200000 particles, 300 calls of 1 steps | GPU by Babylon: median 1.620 ms a call = 1.6199 ms a step, first call 221 ms, copy back 0.48 ms | plain Java, one core: 1.3479 ms a step | largest difference place 1.2e-07 speed 2.0e-06 | fallen in 3, wrong 0 | ok
+200000 particles, 20 calls of 100 steps | GPU by Babylon: median 3.886 ms a call = 0.0389 ms a step, first call 217 ms, copy back 0.51 ms | plain Java, one core: 2.1587 ms a step | largest difference place 6.9e-06 speed 1.0e-04 | fallen in 3, wrong 0 | ok
+2000000 particles, 40 calls of 1 steps | GPU by Babylon: median 16.387 ms a call = 16.3869 ms a step, first call 230 ms, copy back 3.27 ms | plain Java, one core: 12.7135 ms a step | largest difference place 1.2e-07 speed 7.2e-07 | fallen in 3, wrong 0 | ok
+2000000 particles, 5 calls of 100 steps | GPU by Babylon: median 34.484 ms a call = 0.3448 ms a step, first call 270 ms, copy back 3.43 ms | plain Java, one core: 21.6055 ms a step | largest difference place 2.7e-07 speed 5.3e-06 | fallen in 3, wrong 0 | ok
+rows 2000 dim 768 | GPU by HAT | median 10.267 ms with copying back, first 198 ms | largest error 1.1e-07 ok
+== lap 3
+2000 particles, 300 calls of 1 steps | GPU by Babylon: median 0.705 ms a call = 0.7050 ms a step, first call 193 ms, copy back 0.06 ms | plain Java, one core: 0.0127 ms a step | largest difference place 6.0e-08 speed 6.0e-07 | fallen in 3, wrong 0 | ok
+200000 particles, 300 calls of 1 steps | GPU by Babylon: median 1.552 ms a call = 1.5521 ms a step, first call 210 ms, copy back 0.30 ms | plain Java, one core: 0.6855 ms a step | largest difference place 1.2e-07 speed 2.0e-06 | fallen in 3, wrong 0 | ok
+200000 particles, 20 calls of 100 steps | GPU by Babylon: median 3.949 ms a call = 0.0395 ms a step, first call 217 ms, copy back 0.66 ms | plain Java, one core: 2.1568 ms a step | largest difference place 6.9e-06 speed 1.0e-04 | fallen in 3, wrong 0 | ok
+2000000 particles, 40 calls of 1 steps | GPU by Babylon: median 15.403 ms a call = 15.4034 ms a step, first call 219 ms, copy back 3.25 ms | plain Java, one core: 12.5611 ms a step | largest difference place 1.2e-07 speed 7.2e-07 | fallen in 3, wrong 0 | ok
+2000000 particles, 5 calls of 100 steps | GPU by Babylon: median 31.002 ms a call = 0.3100 ms a step, first call 245 ms, copy back 3.14 ms | plain Java, one core: 21.5321 ms a step | largest difference place 2.7e-07 speed 5.3e-06 | fallen in 3, wrong 0 | ok
+rows 2000 dim 768 | GPU by HAT | median 10.486 ms with copying back, first 196 ms | largest error 1.1e-07 ok

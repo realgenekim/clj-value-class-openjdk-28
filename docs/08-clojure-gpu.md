@@ -1,6 +1,6 @@
 # How Clojure could reach a GPU
 
-**Clojure ran one 32-bit black-hole step on the Ryzen’s integrated GPU.** We called OpenCL through Java’s Foreign Function & Memory API. The Babylon route below remains a proposal. The [4.8× speedup](07-blackhole-vectors.md) came from the CPU. The Mac remains unmeasured.
+**Clojure ran one 32-bit black-hole step on the Ryzen’s integrated GPU.** We called OpenCL through Java’s Foreign Function & Memory API. Babylon itself has since run from Java, see [09](09-babylon-gpu.md). Calling it from Clojure, as proposed below, is still to do. The [4.8× speedup](07-blackhole-vectors.md) came from the CPU. The Mac remains unmeasured.
 
 ## Direct OpenCL from Clojure on the Ryzen
 

@@ -44,3 +44,21 @@ rows 50000 dim 768 | 512-bit vectors | simd  | one core  | median 3.724 ms | lar
 rows 50000 dim 768 | 512-bit vectors | plain | all cores | median 2.079 ms | largest error 1.8e-07 ok
 rows 50000 dim 768 | 512-bit vectors | simd  | all cores | median 1.928 ms | largest error 2.6e-08 ok
 load at end: 11.73, 11.46, 11.41
+
+== many steps a call, 32 bit, the opponent of the GPU; run by itself, load at start 9.04, 11.79, 11.75
+lap 1: 200000 particles, 1 steps a call | 512-bit vectors, one core | median 0.2014 ms a step | largest difference 0.0e+00, wrong 0 | ok
+lap 1: 200000 particles, 1 steps a call | 512-bit vectors, all cores | median 0.1531 ms a step | largest difference 0.0e+00, wrong 0 | ok
+lap 1: 200000 particles, 100 steps a call | 512-bit vectors, one core | median 0.1431 ms a step | largest difference 0.0e+00, wrong 0 | ok
+lap 1: 200000 particles, 100 steps a call | 512-bit vectors, all cores | median 0.0302 ms a step | largest difference 0.0e+00, wrong 0 | ok
+lap 1: 2000000 particles, 1 steps a call | 512-bit vectors, one core | median 2.8330 ms a step | largest difference 0.0e+00, wrong 0 | ok
+lap 1: 2000000 particles, 1 steps a call | 512-bit vectors, all cores | median 1.4109 ms a step | largest difference 0.0e+00, wrong 0 | ok
+lap 1: 2000000 particles, 100 steps a call | 512-bit vectors, one core | median 5.1343 ms a step | largest difference 0.0e+00, wrong 0 | ok
+lap 1: 2000000 particles, 100 steps a call | 512-bit vectors, all cores | median 0.3091 ms a step | largest difference 0.0e+00, wrong 0 | ok
+lap 2: 200000 particles, 1 steps a call | 512-bit vectors, one core | median 0.2071 ms a step | largest difference 0.0e+00, wrong 0 | ok
+lap 2: 200000 particles, 1 steps a call | 512-bit vectors, all cores | median 0.1573 ms a step | largest difference 0.0e+00, wrong 0 | ok
+lap 2: 200000 particles, 100 steps a call | 512-bit vectors, one core | median 0.1432 ms a step | largest difference 0.0e+00, wrong 0 | ok
+lap 2: 200000 particles, 100 steps a call | 512-bit vectors, all cores | median 0.0314 ms a step | largest difference 0.0e+00, wrong 0 | ok
+lap 2: 2000000 particles, 1 steps a call | 512-bit vectors, one core | median 3.0205 ms a step | largest difference 0.0e+00, wrong 0 | ok
+lap 2: 2000000 particles, 1 steps a call | 512-bit vectors, all cores | median 1.1376 ms a step | largest difference 0.0e+00, wrong 0 | ok
+lap 2: 2000000 particles, 100 steps a call | 512-bit vectors, one core | median 5.1384 ms a step | largest difference 0.0e+00, wrong 0 | ok
+lap 2: 2000000 particles, 100 steps a call | 512-bit vectors, all cores | median 0.3060 ms a step | largest difference 0.0e+00, wrong 0 | ok
