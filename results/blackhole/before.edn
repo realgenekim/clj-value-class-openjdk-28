@@ -1,0 +1,17 @@
+[
+{:kind :identity, :ms-per-step 1.3983758419999999, :alloc-MB-per-step 12.800401535999999, :gc-ms 24, :eaten 0, :alloc-bytes-per-step 1.2800401535999998E7}
+{:kind :value, :ms-per-step 1.5434240099999998, :alloc-MB-per-step 16.000014528, :gc-ms 31, :eaten 0, :alloc-bytes-per-step 1.6000014528E7}
+{:kind :hybrid-identity, :ms-per-step 0.868402774, :alloc-MB-per-step 1.2992E-5, :gc-ms 0, :eaten 0, :alloc-bytes-per-step 12.992}
+{:kind :hybrid-value, :ms-per-step 0.871489886, :alloc-MB-per-step 1.2992E-5, :gc-ms 0, :eaten 0, :alloc-bytes-per-step 12.992}
+{:kind :arrays, :ms-per-step 0.809527832, :alloc-MB-per-step 1.2992E-5, :gc-ms 0, :eaten 0, :alloc-bytes-per-step 12.992}
+{:kind :identity, :ms-per-step 1.4511040339999999, :alloc-MB-per-step 12.800401535999999, :gc-ms 31, :eaten 0, :alloc-bytes-per-step 1.2800401535999998E7}
+{:kind :value, :ms-per-step 1.4761407340000001, :alloc-MB-per-step 16.000012992, :gc-ms 27, :eaten 0, :alloc-bytes-per-step 1.6000012991999999E7}
+{:kind :hybrid-identity, :ms-per-step 0.867621708, :alloc-MB-per-step 1.2992E-5, :gc-ms 0, :eaten 0, :alloc-bytes-per-step 12.992}
+{:kind :hybrid-value, :ms-per-step 0.877300838, :alloc-MB-per-step 1.2992E-5, :gc-ms 0, :eaten 0, :alloc-bytes-per-step 12.992}
+{:kind :arrays, :ms-per-step 0.801717998, :alloc-MB-per-step 1.2992E-5, :gc-ms 0, :eaten 0, :alloc-bytes-per-step 12.992}
+{:kind :identity, :ms-per-step 1.4155839940000001, :alloc-MB-per-step 12.800401535999999, :gc-ms 29, :eaten 0, :alloc-bytes-per-step 1.2800401535999998E7}
+{:kind :value, :ms-per-step 1.451092594, :alloc-MB-per-step 16.000012992, :gc-ms 23, :eaten 0, :alloc-bytes-per-step 1.6000012991999999E7}
+{:kind :hybrid-identity, :ms-per-step 0.878028322, :alloc-MB-per-step 1.2992E-5, :gc-ms 0, :eaten 0, :alloc-bytes-per-step 12.992}
+{:kind :hybrid-value, :ms-per-step 0.880868246, :alloc-MB-per-step 1.2992E-5, :gc-ms 0, :eaten 0, :alloc-bytes-per-step 12.992}
+{:kind :arrays, :ms-per-step 0.802230452, :alloc-MB-per-step 1.2992E-5, :gc-ms 0, :eaten 0, :alloc-bytes-per-step 12.992}
+]

@@ -33,3 +33,15 @@
         (compare-steps bh/step-simd! n 48 width)))
     (testing "long trajectory including repeated respawn"
       (compare-steps bh/step-simd! 259 2000 width))))
+
+(deftest softened-horizon
+  ;; All positions are within radius 0.02. Adding SOFT before comparing
+  ;; keeps some alive. Exercise both full vectors and a partial vector.
+  (let [r (Math/sqrt (- bh/HORIZON2 bh/SOFT))
+        xs (double-array (take 19 (cycle [(Math/nextDown r) r (Math/nextUp r) 0.019 0.0])))
+        a (into [xs] (repeatedly 5 #(double-array (alength xs))))
+        b (mapv aclone a)
+        eaten (bh/step-arr! a 0.0)]
+    (is (< 0 eaten (alength xs)))
+    (is (= eaten (bh/step-simd! b 0.0)))
+    (is (every? true? (map same-bits? a b)))))
