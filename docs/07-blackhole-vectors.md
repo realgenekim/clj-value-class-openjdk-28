@@ -1,5 +1,7 @@
 # CPU vectors in the black hole
 
+Run `./run28 -M:valhalla -m valhalla.viz`. Press **3** for scalar arrays and **7** for SIMD. **P** toggles the worker pool. Use **[** and **]** to adjust the worker count. Mode 7 stays in double precision so switching modes keeps the same particle state.
+
 ## Before changing the math
 
 The fastest of the five original loops took 0.802 ms to move 200,000 particles one step. The two hybrids also kept memory use low. Storing each position and velocity as an object cost 12.8–16 MB every step.
@@ -30,11 +32,26 @@ The test compares every raw bit in all six arrays and the count eaten after each
       (prn (assoc r :alloc-bytes-per-step (* 1e6 (:alloc-MB-per-step r))))))'
 ```
 
+## What can go wrong
+
+- Counting hits alone missed a wrong orbit. In a separate fault probe, Neon reused the first hit’s seed count for a second particle. Both runs reported two hits, but a position component differed by 0.569.
+- Ignoring the last partial vector passed the exact-width test. Counting inactive lanes produced five phantom hits in an eight-lane vector with three particles.
+- Fusing a multiply and add changed a position by 5.55 × 10⁻¹⁷ within 200 steps in Neon's probe. Separate multiply and add preserve the scalar rounding order.
+- In isolated probes, reflection and a species stored in a Clojure Var caused allocation. The shared macro emits direct calls using the JDK static field for each precision. These probes are separate from the benchmark.
+
+## Precision and threads
+
+`./run28 -M:valhalla -m valhalla.blackhole 200000 500 simd32` opts into 32-bit storage and arithmetic. Its separate scalar test rounds after every operation. Over 2,000 steps with 259 ordinary orbits and no hits, the largest absolute difference from double precision across the six components grew from 5.96 × 10⁻⁸ at initialization to 1.20 × 10⁻⁵. This example gives no bound on future drift or on which particles cross the horizon.
+
+The live window uses drag, tests radius **before** softening and draws a new orbit from a per-chunk random stream. It runs eight substeps by default. Its frame times are a different workload from the one-step table. In headless checks, mode 7 matched mode 3 on 1, 2 and 32 threads, including the next random draw in every chunk. We checked switching, reset and the controls with offscreen rendering.
+
+## Recheck
+
 Run the correctness checks with the same JDK.
 
 ```sh
 ./run28 -M:valhalla:test -e '
-  (require (quote valhalla.blackhole-test))
-  (let [r (clojure.test/run-tests (quote valhalla.blackhole-test))]
+  (require (quote valhalla.blackhole-test) (quote valhalla.viz-simd-test))
+  (let [r (clojure.test/run-tests (quote valhalla.blackhole-test) (quote valhalla.viz-simd-test))]
     (System/exit (if (clojure.test/successful? r) 0 1)))'
 ```

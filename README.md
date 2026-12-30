@@ -7,7 +7,9 @@ and notes on what Valhalla does and doesn't speed up.
 
 ![Black hole sim: 150k particles in an accretion disk, rendered live from Clojure on JDK 28 EA](docs/blackhole.png)
 
-*`./run28 -M:valhalla -m valhalla.viz`: 150k particles, keys 1–6 switch identity / value / arrays / naive / identity-carry / value-carry.*
+*`./run28 -M:valhalla -m valhalla.viz`: 150k particles, keys 1–7 switch identity / value / arrays / naive / identity-carry / value-carry / SIMD.*
+
+**CPU vectors on JDK 28** · Press **7** for SIMD and **3** for scalar arrays. **P** toggles the worker pool. Both modes use double precision. See [measurements and correctness checks](docs/07-blackhole-vectors.md).
 
 ## What we found
 
@@ -111,6 +113,9 @@ This project started from, and replicates parts of:
 6. [`docs/05-when-to-use-value-classes.md`](docs/05-when-to-use-value-classes.md): guidance on whether and when to use value classes and the JDK 28 EA
 
 ## Setup
+
+If Java 28 is already installed elsewhere, set `J28` to its home directory. The `:valhalla` alias enables preview and the incubating Vector API.
+
 ```sh
 sdk install java 28.0.0.0+ea.19-open     # answer "n" to "set as default"
 ./run28 -M:valhalla -m valhalla.probe    # run28 = clojure on the JDK 28 EA, default JDK untouched
@@ -122,8 +127,9 @@ sdk install java 28.0.0.0+ea.19-open     # answer "n" to "set as default"
 |---|---|
 | `src/valhalla/defvalue.clj` | the `defvalue` macro |
 | `src/valhalla/probe.clj` | proves the class is a value class (E1) |
-| `src/valhalla/blackhole.clj` | black-hole sim: identity / value / hybrid / arrays (E2, E5) |
-| `src/valhalla/viz.clj` | live black-hole sim, 6 modes, multicore (`P`, `[ ]`), sim/screen fps per mode (E8–E10) |
+| `src/valhalla/blackhole.clj` | black-hole sim: identity / value / hybrid / arrays / SIMD (E2, E5, docs/07) |
+| `src/valhalla/simd.clj` | Vector API loop for the benchmark and live simulation |
+| `src/valhalla/viz.clj` | live black-hole sim, 7 modes, multicore (`P`, `[ ]`), sim/screen fps per mode (E8–E10) |
 | `bench/` | JMH harness: `run-jmh.sh`, `run-all.sh` (with lock), C2 vs Graal configs (docs/06) |
 | `reviews/` | Astra's (gpt-6-astra) independent review of the findings |
 | `src/valhalla/boxed.clj` | `--enable-preview` on boxed-math Clojure (E7) |
