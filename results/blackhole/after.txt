@@ -1,0 +1,62 @@
+=== SIMD BENCH START 2026-12-30T23:19:57+01:00 ===
+git_head: dea7415d56ae38f6829d8c1f3b921ec731f037a9
+git_status:
+loadavg_before: 6.18 15.00 11.44 1/3330 1376648
+openjdk version "28-ea" 2027-03-23
+OpenJDK Runtime Environment (build 28-ea+29-2360)
+OpenJDK 64-Bit Server VM (build 28-ea+29-2360, mixed mode, sharing)
+
+=== PART A: valhalla.blackhole/bench (200k, 300w+500m, dt=2e-4, 3 fresh JVMs) ===
+--- FORK 1 ---
+{:kind :arrays, :ms-per-step 0.79322845, :alloc-MB-per-step 3.1696000000000003E-4, :gc-ms 0, :eaten 0, :alloc-bytes-per-step 316.96000000000004}
+{:kind :simd, :ms-per-step 0.16427203199999998, :alloc-MB-per-step 2.8992E-5, :gc-ms 0, :eaten 0, :alloc-bytes-per-step 28.992}
+{:kind :simd32, :ms-per-step 0.072533782, :alloc-MB-per-step 2.8992E-5, :gc-ms 0, :eaten 0, :alloc-bytes-per-step 28.992}
+--- FORK 2 ---
+{:kind :arrays, :ms-per-step 0.8005553660000001, :alloc-MB-per-step 3.1696000000000003E-4, :gc-ms 0, :eaten 0, :alloc-bytes-per-step 316.96000000000004}
+{:kind :simd, :ms-per-step 0.162165124, :alloc-MB-per-step 2.8992E-5, :gc-ms 0, :eaten 0, :alloc-bytes-per-step 28.992}
+{:kind :simd32, :ms-per-step 0.075147554, :alloc-MB-per-step 2.8992E-5, :gc-ms 0, :eaten 0, :alloc-bytes-per-step 28.992}
+--- FORK 3 ---
+{:kind :arrays, :ms-per-step 0.789572736, :alloc-MB-per-step 3.17216E-4, :gc-ms 0, :eaten 0, :alloc-bytes-per-step 317.216}
+{:kind :simd, :ms-per-step 0.164890428, :alloc-MB-per-step 2.8992E-5, :gc-ms 0, :eaten 0, :alloc-bytes-per-step 28.992}
+{:kind :simd32, :ms-per-step 0.072944604, :alloc-MB-per-step 2.8992E-5, :gc-ms 0, :eaten 0, :alloc-bytes-per-step 28.992}
+
+=== PART B: Masked hot loop (Astra) vs Unmasked loopBound+tail (Neon) on AVX-512 vs AVX2 ===
+--- AVX512 ---
+java.lang.management.ManagementFactory
+#'user/alloc
+#'user/run-b
+double-lanes= 8 float-lanes= 16
+arrays                   0.821 ms/step         1.8 B/step  eaten=0
+astra-masked64           0.163 ms/step        17.5 B/step  eaten=0
+neon-unmasked64          0.169 ms/step       177.5 B/step  eaten=0
+astra-masked32           0.073 ms/step        17.5 B/step  eaten=0
+neon-unmasked32          0.073 ms/step       169.5 B/step  eaten=0
+--- AVX2 ---
+java.lang.management.ManagementFactory
+#'user/alloc
+#'user/run-b
+double-lanes= 4 float-lanes= 8
+arrays                   0.798 ms/step         1.8 B/step  eaten=0
+astra-masked64           0.239 ms/step        17.5 B/step  eaten=0
+neon-unmasked64          0.223 ms/step       145.5 B/step  eaten=0
+astra-masked32           0.102 ms/step        17.5 B/step  eaten=0
+neon-unmasked32          0.098 ms/step       137.5 B/step  eaten=0
+
+=== PART C: Multicore valhalla.viz (200k particles, 8 substeps/frame, drag=0.15, modes 3 vs 7) ===
+java.util.SplittableRandom
+cores= 32 chunks= 32
+mode=3(arrays) threads= 1    7.478 ms/frame ( 0.935 ms/step)     134 fps   1.00x  gc=0ms  eaten=0
+mode=3(arrays) threads= 2    3.823 ms/frame ( 0.478 ms/step)     262 fps   1.96x  gc=0ms  eaten=0
+mode=3(arrays) threads= 4    1.968 ms/frame ( 0.246 ms/step)     508 fps   3.80x  gc=0ms  eaten=0
+mode=3(arrays) threads= 8    1.282 ms/frame ( 0.160 ms/step)     780 fps   5.83x  gc=0ms  eaten=0
+mode=3(arrays) threads=16    0.918 ms/frame ( 0.115 ms/step)    1089 fps   8.14x  gc=0ms  eaten=0
+mode=3(arrays) threads=32    0.773 ms/frame ( 0.097 ms/step)    1293 fps   9.67x  gc=0ms  eaten=0
+mode=7(SIMD  ) threads= 1    2.445 ms/frame ( 0.306 ms/step)     409 fps   1.00x  gc=0ms  eaten=0
+mode=7(SIMD  ) threads= 2    1.267 ms/frame ( 0.158 ms/step)     789 fps   1.93x  gc=0ms  eaten=0
+mode=7(SIMD  ) threads= 4    0.668 ms/frame ( 0.083 ms/step)    1498 fps   3.66x  gc=0ms  eaten=0
+mode=7(SIMD  ) threads= 8    0.499 ms/frame ( 0.062 ms/step)    2003 fps   4.90x  gc=0ms  eaten=0
+mode=7(SIMD  ) threads=16    0.425 ms/frame ( 0.053 ms/step)    2352 fps   5.75x  gc=0ms  eaten=0
+mode=7(SIMD  ) threads=32    0.450 ms/frame ( 0.056 ms/step)    2222 fps   5.43x  gc=0ms  eaten=0
+
+loadavg_after: 5.93 14.37 11.31 2/3330 1379697
+=== SIMD BENCH END 2026-12-30T23:20:15+01:00 ===
