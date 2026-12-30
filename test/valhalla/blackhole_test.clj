@@ -45,3 +45,41 @@
     (is (< 0 eaten (alength xs)))
     (is (= eaten (bh/step-simd! b 0.0)))
     (is (every? true? (map same-bits? a b)))))
+
+;; Round after each operation, even intermediate products. Clojure would
+;; otherwise promote operands to double. This is a correctness reference.
+(defn- step-scalar32! [[^floats px ^floats py ^floats pz ^floats vx ^floats vy ^floats vz] dt]
+  (let [dt (float dt)]
+    (loop [i 0 eaten 0]
+      (if (< i (alength px))
+        (let [x (aget px i) y (aget py i) z (aget pz i)
+              xy (float (+ (float (* x x)) (float (* y y))))
+              d2 (float (+ (float (+ xy (float (* z z)))) (float bh/SOFT)))]
+          (if (< d2 (float bh/HORIZON2))
+            (let [[^valhalla.blackhole.IVec3 p ^valhalla.blackhole.IVec3 v]
+                  (bh/spawn-id (+ i (* 31 eaten)))]
+              (aset px i (float (.-x p))) (aset py i (float (.-y p))) (aset pz i (float (.-z p)))
+              (aset vx i (float (.-x v))) (aset vy i (float (.-y v))) (aset vz i (float (.-z v)))
+              (recur (inc i) (inc eaten)))
+            (let [den (float (* d2 (float (Math/sqrt d2))))
+                  k (float (* dt (float (/ (- bh/GM) den))))]
+              (doseq [[^floats p ^floats v] [[px vx] [py vy] [pz vz]]]
+                (let [vel (float (+ (aget v i) (float (* (aget p i) k))))]
+                  (aset v i vel)
+                  (aset p i (float (+ (aget p i) (float (* vel dt)))))))
+              (recur (inc i) eaten))))
+        eaten))))
+
+(deftest simd32-matches-rounded-scalar
+  (let [width (.length jdk.incubator.vector.FloatVector/SPECIES_PREFERRED)]
+    (doseq [n [0 1 (dec width) width (inc width) 259]]
+      (let [a (mapv float-array (bh/init-arr n))
+            b (mapv aclone a)]
+        (dotimes [s (if (= n 259) 2000 48)]
+          (when (zero? (mod s 17))
+            (doseq [idx [0 (dec width) (inc width) (dec n)] :when (< -1 idx n)
+                    state [a b] arr (take 3 state)]
+              (aset ^floats arr idx (float 0))))
+          (is (= (step-scalar32! a 2e-4) (bh/step-simd32! b 2e-4)) [n s :eaten])
+          (doseq [[^floats x ^floats y] (map vector a b)]
+            (is (java.util.Arrays/equals x y) [n s])))))))

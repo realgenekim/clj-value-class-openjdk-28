@@ -5,10 +5,11 @@
     :identity  - (deftype IVec3 ...)          classic heap object, has identity
     :value     - (defvalue Vec3 ...)          JEP 401 value class (JDK 28 preview)
     :arrays    - struct-of-arrays double[]    scalar math
-    :simd      - same double[] arrays, JDK Vector API"
-  (:require [valhalla.defvalue :refer [defvalue]])
-  (:import (java.lang.management ManagementFactory)
-           (jdk.incubator.vector DoubleVector)))
+    :simd      - same double[] arrays, JDK Vector API
+    :simd32    - float[] arrays, lower precision (opt in)"
+  (:require [valhalla.simd :as simd]
+            [valhalla.defvalue :refer [defvalue]])
+  (:import (java.lang.management ManagementFactory)))
 
 (set! *warn-on-reflection* true)
 (set! *unchecked-math* :warn-on-boxed)
@@ -102,52 +103,22 @@
                 (recur (inc i) eaten))))
         eaten))))
 
-;; The seed uses the number eaten *before* this particle. Walk hit lanes
-;; from low to high, overwriting all six components of each hit.
-(defn- respawn-hits! ^long
+(defn- respawn-double!
   [[^doubles px ^doubles py ^doubles pz ^doubles vx ^doubles vy ^doubles vz]
-   ^long base ^long bits ^long eaten]
-  (loop [hits bits e eaten]
-    (if (zero? hits)
-      e
-      (let [i (+ base (Long/numberOfTrailingZeros hits))
-            [^IVec3 p ^IVec3 v] (spawn-id (+ i (* 31 e)))]
-        (aset px i (.-x p)) (aset py i (.-y p)) (aset pz i (.-z p))
-        (aset vx i (.-x v)) (aset vy i (.-y v)) (aset vz i (.-z v))
-        (recur (bit-and hits (dec hits)) (inc e))))))
+   ^long i ^long eaten _]
+  (let [[^IVec3 p ^IVec3 v] (spawn-id (+ i (* 31 eaten)))]
+    (aset px i (.-x p)) (aset py i (.-y p)) (aset pz i (.-z p))
+    (aset vx i (.-x v)) (aset vy i (.-y v)) (aset vz i (.-z v))))
 
-(defn step-simd!
-  "As step-arr!, one preferred-width vector of particles at a time."
-  [[^doubles px ^doubles py ^doubles pz ^doubles vx ^doubles vy ^doubles vz :as state]
-   ^double dt]
-  (let [species DoubleVector/SPECIES_PREFERRED
-        width (.length species)
-        gravity (DoubleVector/broadcast species (- GM))
-        n (alength px)]
-    (loop [i 0 eaten 0]
-      (if (< i n)
-        (let [j (int i)
-              live (.indexInRange species j n)
-              x (DoubleVector/fromArray species px j live)
-              y (DoubleVector/fromArray species py j live)
-              z (DoubleVector/fromArray species pz j live)
-              d2 (-> (.mul x x) (.add (.mul y y)) (.add (.mul z z)) (.add SOFT))
-              k (.mul (.div gravity (.mul d2 (.sqrt d2))) dt)
-              nvx (.add (DoubleVector/fromArray species vx j live) (.mul x k))
-              nvy (.add (DoubleVector/fromArray species vy j live) (.mul y k))
-              nvz (.add (DoubleVector/fromArray species vz j live) (.mul z k))
-              hits (.and (.lt d2 HORIZON2) live)]
-          (.intoArray nvx vx j live)
-          (.intoArray nvy vy j live)
-          (.intoArray nvz vz j live)
-          (.intoArray (.add x (.mul nvx dt)) px j live)
-          (.intoArray (.add y (.mul nvy dt)) py j live)
-          (.intoArray (.add z (.mul nvz dt)) pz j live)
-          (recur (+ i width)
-                 (if (.anyTrue hits)
-                   (respawn-hits! state i (.toLong hits) eaten)
-                   eaten)))
-        eaten))))
+(defn- respawn-float!
+  [[^floats px ^floats py ^floats pz ^floats vx ^floats vy ^floats vz]
+   ^long i ^long eaten _]
+  (let [[^IVec3 p ^IVec3 v] (spawn-id (+ i (* 31 eaten)))]
+    (aset px i (float (.-x p))) (aset py i (float (.-y p))) (aset pz i (float (.-z p)))
+    (aset vx i (float (.-x v))) (aset vy i (float (.-y v))) (aset vz i (float (.-z v)))))
+
+(simd/def-pass step-simd! :double :disk respawn-double!)
+(simd/def-pass step-simd32! :float :disk respawn-float!)
 
 ;; ---------------------------------------------------------------------------
 ;; Hybrid: storage in double[] (what the JVM can lay out flat today), math in
@@ -198,6 +169,7 @@
                        :value    (let [[p v] (init-val n)] [[p v] #(step!-val (% 0) (% 1) dt)])
                        :hybrid-identity [(init-arr n) #(step-hybrid!-id % dt)]
                        :hybrid-value    [(init-arr n) #(step-hybrid!-val % dt)]
+                       :simd32   [(mapv float-array (init-arr n)) #(step-simd32! % dt)]
                        :simd     [(init-arr n) #(step-simd! % dt)]
                        :arrays   [(init-arr n) #(step-arr! % dt)])]
     (dotimes [_ 300] (step state))                 ; warm up / JIT
