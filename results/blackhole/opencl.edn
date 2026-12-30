@@ -1,0 +1,7 @@
+;; One invocation per kernel. Revision 9a4c70a. Driver reported missing patched Mesa libclc.
+[
+{:upload-bytes 3084, :n 257, :gpu "AMD Ryzen 9 7950X3D 16-Core Processor (radeonsi, raphael_mendocino, ACO, DRM 3.64, 7.0.0-43-generic)", :transfer-and-run-ns 6010342, :kernel-ns 26640, :event :completed-gpu-ndrange, :kernel "add", :driver "26.2.4-1ubuntu1~26.04.1", :read-bytes 1028, :platform "rusticl"}
+{:addition :pass, :exact 257, :first -7.0, :last 1017.0, :planted-error-detected-at 256}
+{:upload-bytes 5600000, :n 200000, :gpu "AMD Ryzen 9 7950X3D 16-Core Processor (radeonsi, raphael_mendocino, ACO, DRM 3.64, 7.0.0-43-generic)", :transfer-and-run-ns 8808635, :kernel-ns 222760, :event :completed-gpu-ndrange, :kernel "orbit", :driver "26.2.4-1ubuntu1~26.04.1", :read-bytes 5600000, :platform "rusticl"}
+{:orbit :pass, :components 1200000, :eaten 3, :flags 200000, :different-bits 35114, :max-abs 1.1920928955078125E-7, :including-transfers-and-hit-check-ns 20476738, :axes {:x {:different-bits 0, :max-abs 0.0}, :y {:different-bits 0, :max-abs 0.0}, :z {:different-bits 0, :max-abs 0.0}, :vx {:different-bits 119, :max-abs 1.1920928955078125E-7}, :vy {:different-bits 107, :max-abs 1.1920928955078125E-7}, :vz {:different-bits 34888, :max-abs 2.1827872842550278E-11}}}
+]
