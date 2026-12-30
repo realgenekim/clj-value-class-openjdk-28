@@ -83,3 +83,20 @@
           (is (= (step-scalar32! a 2e-4) (bh/step-simd32! b 2e-4)) [n s :eaten])
           (doseq [[^floats x ^floats y] (map vector a b)]
             (is (java.util.Arrays/equals x y) [n s])))))))
+
+(deftest natural-plunge
+  ;; Start outside the horizon. Unlike the forced hits above, particles
+  ;; cross it through integration on different steps (Neon's plunge case).
+  (let [a (bh/init-arr 67)
+        indices [0 1 7 8 15 16 23 31 40 63 64 66]]
+    (doseq [[k i] (map-indexed vector indices)
+            [^doubles axis v] (map vector a [(+ 0.025 (* 0.0025 k)) 0.0 0.0 -0.4 0.2 0.0])]
+      (aset axis i (double v)))
+    (let [b (mapv aclone a)]
+      (loop [s 0 total 0]
+        (if (< s 600)
+          (let [hits (bh/step-arr! a 2e-4)]
+            (is (= hits (bh/step-simd! b 2e-4)) [s :eaten])
+            (is (every? true? (map same-bits? a b)) [s :state])
+            (recur (inc s) (+ total hits)))
+          (is (= (count indices) total)))))))
