@@ -4,9 +4,11 @@
   representations of a 3-vector:
     :identity  - (deftype IVec3 ...)          classic heap object, has identity
     :value     - (defvalue Vec3 ...)          JEP 401 value class (JDK 28 preview)
-    :arrays    - struct-of-arrays double[]    the hand-optimized ceiling"
+    :arrays    - struct-of-arrays double[]    scalar math
+    :simd      - same double[] arrays, JDK Vector API"
   (:require [valhalla.defvalue :refer [defvalue]])
-  (:import (java.lang.management ManagementFactory)))
+  (:import (java.lang.management ManagementFactory)
+           (jdk.incubator.vector DoubleVector)))
 
 (set! *warn-on-reflection* true)
 (set! *unchecked-math* :warn-on-boxed)
@@ -72,7 +74,7 @@
 (def-sim Vec3 "-val")
 
 ;; ---------------------------------------------------------------------------
-;; Ceiling: struct-of-arrays, no objects at all.
+;; Scalar reference: struct-of-arrays, no objects at all.
 (defn init-arr [^long n]
   (let [a (repeatedly 6 #(double-array n))]
     (dotimes [i n]
@@ -98,6 +100,53 @@
             (do (aset vx i nvx) (aset vy i nvy) (aset vz i nvz)
                 (aset px i (+ x (* nvx dt))) (aset py i (+ y (* nvy dt))) (aset pz i (+ z (* nvz dt)))
                 (recur (inc i) eaten))))
+        eaten))))
+
+;; The seed uses the number eaten *before* this particle. Walk hit lanes
+;; from low to high, overwriting all six components of each hit.
+(defn- respawn-hits! ^long
+  [[^doubles px ^doubles py ^doubles pz ^doubles vx ^doubles vy ^doubles vz]
+   ^long base ^long bits ^long eaten]
+  (loop [hits bits e eaten]
+    (if (zero? hits)
+      e
+      (let [i (+ base (Long/numberOfTrailingZeros hits))
+            [^IVec3 p ^IVec3 v] (spawn-id (+ i (* 31 e)))]
+        (aset px i (.-x p)) (aset py i (.-y p)) (aset pz i (.-z p))
+        (aset vx i (.-x v)) (aset vy i (.-y v)) (aset vz i (.-z v))
+        (recur (bit-and hits (dec hits)) (inc e))))))
+
+(defn step-simd!
+  "As step-arr!, one preferred-width vector of particles at a time."
+  [[^doubles px ^doubles py ^doubles pz ^doubles vx ^doubles vy ^doubles vz :as state]
+   ^double dt]
+  (let [species DoubleVector/SPECIES_PREFERRED
+        width (.length species)
+        gravity (DoubleVector/broadcast species (- GM))
+        n (alength px)]
+    (loop [i 0 eaten 0]
+      (if (< i n)
+        (let [j (int i)
+              live (.indexInRange species j n)
+              x (DoubleVector/fromArray species px j live)
+              y (DoubleVector/fromArray species py j live)
+              z (DoubleVector/fromArray species pz j live)
+              d2 (-> (.mul x x) (.add (.mul y y)) (.add (.mul z z)) (.add SOFT))
+              k (.mul (.div gravity (.mul d2 (.sqrt d2))) dt)
+              nvx (.add (DoubleVector/fromArray species vx j live) (.mul x k))
+              nvy (.add (DoubleVector/fromArray species vy j live) (.mul y k))
+              nvz (.add (DoubleVector/fromArray species vz j live) (.mul z k))
+              hits (.and (.lt d2 HORIZON2) live)]
+          (.intoArray nvx vx j live)
+          (.intoArray nvy vy j live)
+          (.intoArray nvz vz j live)
+          (.intoArray (.add x (.mul nvx dt)) px j live)
+          (.intoArray (.add y (.mul nvy dt)) py j live)
+          (.intoArray (.add z (.mul nvz dt)) pz j live)
+          (recur (+ i width)
+                 (if (.anyTrue hits)
+                   (respawn-hits! state i (.toLong hits) eaten)
+                   eaten)))
         eaten))))
 
 ;; ---------------------------------------------------------------------------
@@ -149,6 +198,7 @@
                        :value    (let [[p v] (init-val n)] [[p v] #(step!-val (% 0) (% 1) dt)])
                        :hybrid-identity [(init-arr n) #(step-hybrid!-id % dt)]
                        :hybrid-value    [(init-arr n) #(step-hybrid!-val % dt)]
+                       :simd     [(init-arr n) #(step-simd! % dt)]
                        :arrays   [(init-arr n) #(step-arr! % dt)])]
     (dotimes [_ 300] (step state))                 ; warm up / JIT
     (let [a0 (alloc-bytes) g0 (gc-ms) t0 (System/nanoTime)
@@ -163,7 +213,7 @@
 (defn -main [& args]
   (let [n     (parse-long (or (first args) "200000"))
         steps (parse-long (or (second args) "500"))
-        kinds (or (some->> (nth args 2 nil) (str ":") read-string vector) [:identity :value :hybrid-identity :hybrid-value :arrays])]
+        kinds (or (some->> (nth args 2 nil) (str ":") read-string vector) [:identity :value :hybrid-identity :hybrid-value :arrays :simd])]
     (println "java" (System/getProperty "java.version") "| particles" n "| steps" steps)
     (doseq [k kinds]
       (let [{:keys [ms-per-step alloc-MB-per-step gc-ms eaten]} (bench k n steps)]
