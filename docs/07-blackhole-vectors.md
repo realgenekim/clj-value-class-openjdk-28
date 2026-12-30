@@ -4,6 +4,10 @@ Run `./run28 -M:valhalla -m valhalla.viz`. Press **3** for scalar arrays and **7
 
 **On this Ryzen, SIMD moved 200,000 particles 4.8× faster in double precision.** The original array loop took 0.802 ms per step. In the new build the same loop took 0.793 ms and SIMD took 0.164 ms. On the live physics workload, 16 workers gave the shortest measured SIMD frame. All runs used the CPU.
 
+**The Mac was not measured.** The 4.8× result belongs to this Ryzen 9 7950X3D. Its 512-bit AVX-512 vectors hold eight doubles. A 128-bit NEON vector on Apple Silicon holds two, and the CPU handles masks differently. Measure the same two loops on the Mac before predicting a speedup there.
+
+[How Clojure could reach a GPU](08-clojure-gpu.md) covers a separate experiment.
+
 ## After adding vectors
 
 | Clojure mode | Median ms/step | Range across three runs | Bytes allocated/step |
