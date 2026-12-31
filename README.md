@@ -31,7 +31,9 @@ One simulation step, 200,000 particles, Ryzen 9 7950X3D, 31 December 2026:
 
 ### The same step on an Nvidia L4 and an Apple M2
 
-![Bar chart, log scale: time for one step. At 100 steps a call and with 2 million particles an Nvidia L4 driven from Clojure takes 0.0082 ms, the same card through Babylon 0.12 ms, an Apple M2 GPU 0.13 ms, all cores of a Ryzen 9 0.31 ms and all cores of the M2 2.00 ms. In the simulator itself, one core, value classes take 1.53 ms on both the M2 and the Ryzen 9.](docs/gpu-timings.svg)
+**How we got here.** It started with Clojure and value classes, after watching [David Simms' talk on Valhalla](https://www.youtube.com/watch?v=D_AmK8-UnZg). Then came [Juan Fumero's talk on Babylon](https://www.youtube.com/watch?v=_1fi5GaWXxY), and we went all out on GPUs. The chart follows that order.
+
+![Bar chart in three parts, log scale: time for one black hole step. 1: in Clojure on one core, 200,000 particles, value classes take 1.53 ms on both an Apple M2 and a Ryzen 9, plain arrays 0.69 and 0.81 ms, 32-bit vectors 0.21 and 0.075 ms. 2: at 100 steps a call, an Nvidia L4 driven from Clojure takes 0.0017 ms and the M2 GPU 0.030 ms. 3: with 2 million particles, the L4 takes 0.0082 ms from Clojure and 0.12 ms through Babylon, the M2 GPU 0.13 ms, all cores of the Ryzen 9 0.31 ms and all cores of the M2 2.00 ms.](docs/gpu-timings.svg)
 
 **The code that ran on the M2 and L4 GPUs from Clojure:** the GPU program [`orbit_steps.cl`](src/valhalla/orbit_steps.cl), the Clojure that starts and checks it [`gpu_steps.clj`](src/valhalla/gpu_steps.clj), and the OpenCL calls [`opencl.clj`](src/valhalla/opencl.clj). Run it with `bench/opencl/run.sh`.
 
@@ -54,7 +56,7 @@ Milliseconds for **one step**, 32-bit numbers, 30 December 2026. Lower is better
 
 **Bringing the results back costs extra** and is not in the table: for 2 million particles about 24 ms from the L4 and 7 ms on the M2. On the L4 that is far more than the 0.8 ms that 100 steps take. The GPU pays off when the particles stay there for many steps.
 
-The simulator's own modes (the last part of the chart) use value classes, plain arrays or vectors on those arrays, all in Clojure, one step a call. They are a different test from the rows above. On one M2 core, 200,000 particles: value classes 1.53 ms, plain arrays 0.69 ms, vectors 0.42 ms (64-bit), vectors 0.21 ms (32-bit).
+The simulator's own modes (the first part of the chart) use value classes, plain arrays or vectors on those arrays, all in Clojure, one step a call. They are a different test from the table. On one M2 core, 200,000 particles: value classes 1.53 ms, plain arrays 0.69 ms, vectors 0.42 ms (64-bit), vectors 0.21 ms (32-bit).
 
 GPU rows are the middle of three laps. A particle that falls in is marked and stays, while the simulator replaces it. The M2 was a laptop in normal use, on battery. Where its laps differed by half or more, the table gives the lowest and the highest. Raw output: [`results/babylon`](results/babylon).
 
