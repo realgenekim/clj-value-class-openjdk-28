@@ -39,14 +39,14 @@ Milliseconds for **one step**, 32-bit numbers, 30 December 2026. Lower is better
 
 | Where it runs | 200,000 particles, 1 step a call | 200,000, 100 steps | 2 million, 1 step | 2 million, 100 steps |
 |---|---:|---:|---:|---:|
-| **Nvidia L4**, from Clojure through OpenCL | 0.082 | 0.0017 | 0.55 | 0.0082 |
-| Nvidia L4, through Babylon | 1.76 | 0.026 | 11.0 | 0.12 |
-| **Apple M2 GPU**, from Clojure through OpenCL | 0.37 | 0.030 | 1.75 | 0.13 |
-| Ryzen 9 small GPU, through Babylon | 1.56 | 0.039 | 15.6 | 0.31 |
-| Apple M2 processor, vectors, all cores | 0.26 to 8.19 | 0.19 | 3.28 | 2.00 |
-| Apple M2 processor, vectors, one core | 0.55 | 1.34 | 9.57 | 13.9 |
-| Ryzen 9 processor, vectors, all cores | 0.16 | 0.031 | 1.27 | 0.31 |
-| Ryzen 9 processor, vectors, one core | 0.20 | 0.14 | 2.93 | 5.14 |
+| **Nvidia L4 GPU**, Clojure + OpenCL | 0.082 | 0.0017 | 0.55 | 0.0082 |
+| Nvidia L4 GPU, Java + Babylon | 1.76 | 0.026 | 11.0 | 0.12 |
+| **Apple M2 GPU**, Clojure + OpenCL | 0.37 | 0.030 | 1.75 | 0.13 |
+| Ryzen 9 small GPU, Java + Babylon | 1.56 | 0.039 | 15.6 | 0.31 |
+| **Apple M2 CPU**, all cores, Java vectors | 0.26 to 8.19 | 0.19 | 3.28 | 2.00 |
+| **Apple M2 CPU**, one core, Java vectors | 0.55 | 1.34 | 9.57 | 13.9 |
+| Ryzen 9 CPU, all cores, Java vectors | 0.16 | 0.031 | 1.27 | 0.31 |
+| Ryzen 9 CPU, one core, Java vectors | 0.20 | 0.14 | 2.93 | 5.14 |
 
 **Clojure can drive the GPU itself.** On the L4 the same step ran about 16 times faster when Clojure called OpenCL directly than through Babylon (200,000 particles, 100 steps a call). The physics is the same. We have not found out why; one suspect is that Babylon's toolkit moves all the data on every call. Babylon is unfinished, and it writes the GPU code for you from Java. Here we wrote that code by hand.
 

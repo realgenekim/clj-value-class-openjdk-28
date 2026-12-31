@@ -22,14 +22,14 @@ Milliseconds for one step, 32-bit numbers. GPU rows are the middle of three laps
 
 | Where it runs | 200,000 particles, 1 step a call | 200,000, 100 steps | 2 million, 1 step | 2 million, 100 steps |
 |---|---:|---:|---:|---:|
-| **Nvidia L4**, from Clojure through OpenCL | 0.082 | 0.0017 | 0.55 | 0.0082 |
-| Nvidia L4, through Babylon | 1.76 | 0.026 | 11.0 | 0.12 |
-| **Apple M2 GPU**, from Clojure through OpenCL | 0.37 | 0.030 | 1.75 | 0.13 |
-| Ryzen 9 small GPU, through Babylon | 1.56 | 0.039 | 15.6 | 0.31 |
-| Apple M2 processor, vectors, all cores | 0.26 to 8.19 | 0.19 | 3.28 | 2.00 |
-| Apple M2 processor, vectors, one core | 0.55 | 1.34 | 9.57 | 13.9 |
-| Ryzen 9 processor, vectors, all cores | 0.16 | 0.031 | 1.27 | 0.31 |
-| Ryzen 9 processor, vectors, one core | 0.20 | 0.14 | 2.93 | 5.14 |
+| **Nvidia L4 GPU**, Clojure + OpenCL | 0.082 | 0.0017 | 0.55 | 0.0082 |
+| Nvidia L4 GPU, Java + Babylon | 1.76 | 0.026 | 11.0 | 0.12 |
+| **Apple M2 GPU**, Clojure + OpenCL | 0.37 | 0.030 | 1.75 | 0.13 |
+| Ryzen 9 small GPU, Java + Babylon | 1.56 | 0.039 | 15.6 | 0.31 |
+| **Apple M2 CPU**, all cores, Java vectors | 0.26 to 8.19 | 0.19 | 3.28 | 2.00 |
+| **Apple M2 CPU**, one core, Java vectors | 0.55 | 1.34 | 9.57 | 13.9 |
+| Ryzen 9 CPU, all cores, Java vectors | 0.16 | 0.031 | 1.27 | 0.31 |
+| Ryzen 9 CPU, one core, Java vectors | 0.20 | 0.14 | 2.93 | 5.14 |
 
 - **Babylon's cost per call.** On the L4, 100 steps for 200,000 particles took 2.65 ms a call through Babylon and 0.17 ms from Clojure through OpenCL, with the same physics on the same card. We did not take the difference apart. A hint: for 2 million particles a Babylon call takes about 11 ms with 1 step and about 12 ms with 100, and copying the result takes about 11 ms too. So it looks as if HAT moves the data on every call, while the direct version leaves it on the card.
 - **Copying back is outside these times.** For 2 million particles and seven arrays: L4 24 ms (direct) and 11 ms (Babylon), M2 7 ms. The first call is outside too, and the direct version builds its kernel before the clock starts.
