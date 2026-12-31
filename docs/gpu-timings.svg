@@ -1,100 +1,144 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 668" role="img" aria-labelledby="t d" font-family="system-ui,-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="14">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 986" role="img" aria-labelledby="t d" font-family="system-ui,-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="14">
 <title id="t">Time for one black hole step, 100 steps a call</title>
-<desc id="d">2 million particles: Nvidia L4 GPU, Clojure + OpenCL 0.0082 ms, Nvidia L4 GPU, Java + Babylon 0.12 ms, Apple M2 GPU, Clojure + OpenCL 0.13 ms, Ryzen 9 CPU, all cores, Java vectors 0.31 ms, Ryzen 9 small GPU, Java + Babylon 0.31 ms, Apple M2 CPU, all cores, Java vectors 2.00 ms, Ryzen 9 CPU, one core, Java vectors 5.14 ms, Apple M2 CPU, one core, Java vectors 13.9 ms; 200,000 particles: Nvidia L4 GPU, Clojure + OpenCL 0.0017 ms, Nvidia L4 GPU, Java + Babylon 0.026 ms, Apple M2 GPU, Clojure + OpenCL 0.030 ms, Ryzen 9 CPU, all cores, Java vectors 0.031 ms, Ryzen 9 small GPU, Java + Babylon 0.039 ms, Ryzen 9 CPU, one core, Java vectors 0.14 ms, Apple M2 CPU, all cores, Java vectors 0.19 ms, Apple M2 CPU, one core, Java vectors 1.34 ms</desc>
-<rect width="900" height="668" rx="8" fill="#fcfcfb"/>
+<desc id="d">2 million particles, 100 steps a call, 32-bit: Nvidia L4 GPU, Clojure + OpenCL 0.0082 ms, Nvidia L4 GPU, Java + Babylon 0.12 ms, Apple M2 GPU, Clojure + OpenCL 0.13 ms, Ryzen 9 CPU, all cores, Java vectors 0.31 ms, Ryzen 9 small GPU, Java + Babylon 0.31 ms, Apple M2 CPU, all cores, Java vectors 2.00 ms, Ryzen 9 CPU, one core, Java vectors 5.14 ms, Apple M2 CPU, one core, Java vectors 13.9 ms; 200,000 particles, 100 steps a call, 32-bit: Nvidia L4 GPU, Clojure + OpenCL 0.0017 ms, Nvidia L4 GPU, Java + Babylon 0.026 ms, Apple M2 GPU, Clojure + OpenCL 0.030 ms, Ryzen 9 CPU, all cores, Java vectors 0.031 ms, Ryzen 9 small GPU, Java + Babylon 0.039 ms, Ryzen 9 CPU, one core, Java vectors 0.14 ms, Apple M2 CPU, all cores, Java vectors 0.19 ms, Apple M2 CPU, one core, Java vectors 1.34 ms; The simulator itself, all in Clojure: 200,000 particles, 1 step a call: Ryzen 9 CPU, one core, vectors, 32-bit 0.075 ms, Ryzen 9 CPU, one core, vectors, 64-bit 0.17 ms, Apple M2 CPU, one core, vectors, 32-bit 0.21 ms, Apple M2 CPU, one core, vectors, 64-bit 0.42 ms, Apple M2 CPU, one core, plain arrays, 64-bit 0.69 ms, Ryzen 9 CPU, one core, plain arrays, 64-bit 0.81 ms, Ryzen 9 CPU, one core, value classes, 64-bit 1.53 ms, Apple M2 CPU, one core, value classes, 64-bit 1.53 ms</desc>
+<rect width="900" height="986" rx="8" fill="#fcfcfb"/>
 <text x="24" y="34" fill="#0b0b0b" font-size="20" font-weight="600">Time for one black hole step</text>
-<text x="24" y="56" fill="#52514e">100 steps a call, 32-bit. Shorter is faster. Log scale: each grid line is 10 times slower.</text>
+<text x="24" y="56" fill="#52514e">Shorter is faster. Log scale: each grid line is 10 times slower.</text>
 <rect x="24" y="70" width="12" height="12" rx="3" fill="#2a78d6"/>
 <text x="42" y="81" fill="#52514e">GPU</text>
 <rect x="90" y="70" width="12" height="12" rx="3" fill="#eb6834"/>
 <text x="108" y="81" fill="#52514e">CPU</text>
-<text x="24" y="112" fill="#0b0b0b" font-size="15" font-weight="600">2 million particles</text>
-<text x="198" y="112" fill="#898781" font-size="12">written in</text>
-<line x1="340.0" x2="340.0" y1="124" y2="332" stroke="#e1e0d9"/>
-<text x="340.0" y="348" fill="#898781" text-anchor="middle" font-size="12">0.001</text>
-<line x1="452.0" x2="452.0" y1="124" y2="332" stroke="#e1e0d9"/>
-<text x="452.0" y="348" fill="#898781" text-anchor="middle" font-size="12">0.01</text>
-<line x1="564.0" x2="564.0" y1="124" y2="332" stroke="#e1e0d9"/>
-<text x="564.0" y="348" fill="#898781" text-anchor="middle" font-size="12">0.1</text>
-<line x1="676.0" x2="676.0" y1="124" y2="332" stroke="#e1e0d9"/>
-<text x="676.0" y="348" fill="#898781" text-anchor="middle" font-size="12">1</text>
-<line x1="788.0" x2="788.0" y1="124" y2="332" stroke="#e1e0d9"/>
-<text x="788.0" y="348" fill="#898781" text-anchor="middle" font-size="12">10 ms</text>
-<text x="24" y="142" fill="#0b0b0b" font-weight="400">Nvidia L4 GPU</text>
-<text x="198" y="142" fill="#52514e">Clojure + OpenCL</text>
-<path d="M340 128H438.2a4 4 0 0 1 4 4v10a4 4 0 0 1 -4 4H340z" fill="#2a78d6"/>
-<text x="450.2" y="142" fill="#0b0b0b" paint-order="stroke" stroke="#fcfcfb" stroke-width="5" font-weight="400">0.0082 ms</text>
-<text x="24" y="168" fill="#0b0b0b" font-weight="400">Nvidia L4 GPU</text>
-<text x="198" y="168" fill="#52514e">Java + Babylon</text>
-<path d="M340 154H570.6a4 4 0 0 1 4 4v10a4 4 0 0 1 -4 4H340z" fill="#2a78d6"/>
-<text x="582.6" y="168" fill="#0b0b0b" paint-order="stroke" stroke="#fcfcfb" stroke-width="5" font-weight="400">0.12 ms</text>
-<text x="24" y="194" fill="#0b0b0b" font-weight="600">Apple M2 GPU</text>
-<text x="198" y="194" fill="#52514e">Clojure + OpenCL</text>
-<path d="M340 180H571.6a4 4 0 0 1 4 4v10a4 4 0 0 1 -4 4H340z" fill="#2a78d6"/>
-<text x="583.6" y="194" fill="#0b0b0b" paint-order="stroke" stroke="#fcfcfb" stroke-width="5" font-weight="600">0.13 ms</text>
-<text x="24" y="220" fill="#0b0b0b" font-weight="400">Ryzen 9 CPU, all cores</text>
-<text x="198" y="220" fill="#52514e">Java vectors</text>
-<path d="M340 206H614.6a4 4 0 0 1 4 4v10a4 4 0 0 1 -4 4H340z" fill="#eb6834"/>
-<text x="626.6" y="220" fill="#0b0b0b" paint-order="stroke" stroke="#fcfcfb" stroke-width="5" font-weight="400">0.31 ms</text>
-<text x="24" y="246" fill="#0b0b0b" font-weight="400">Ryzen 9 small GPU</text>
-<text x="198" y="246" fill="#52514e">Java + Babylon</text>
-<path d="M340 232H615.0a4 4 0 0 1 4 4v10a4 4 0 0 1 -4 4H340z" fill="#2a78d6"/>
-<text x="627.0" y="246" fill="#0b0b0b" paint-order="stroke" stroke="#fcfcfb" stroke-width="5" font-weight="400">0.31 ms</text>
-<text x="24" y="272" fill="#0b0b0b" font-weight="600">Apple M2 CPU, all cores</text>
-<text x="198" y="272" fill="#52514e">Java vectors</text>
-<path d="M340 258H705.8a4 4 0 0 1 4 4v10a4 4 0 0 1 -4 4H340z" fill="#eb6834"/>
-<text x="717.8" y="272" fill="#0b0b0b" paint-order="stroke" stroke="#fcfcfb" stroke-width="5" font-weight="600">2.00 ms</text>
-<text x="24" y="298" fill="#0b0b0b" font-weight="400">Ryzen 9 CPU, one core</text>
-<text x="198" y="298" fill="#52514e">Java vectors</text>
-<path d="M340 284H751.6a4 4 0 0 1 4 4v10a4 4 0 0 1 -4 4H340z" fill="#eb6834"/>
-<text x="763.6" y="298" fill="#0b0b0b" paint-order="stroke" stroke="#fcfcfb" stroke-width="5" font-weight="400">5.14 ms</text>
-<text x="24" y="324" fill="#0b0b0b" font-weight="600">Apple M2 CPU, one core</text>
-<text x="198" y="324" fill="#52514e">Java vectors</text>
-<path d="M340 310H800.1a4 4 0 0 1 4 4v10a4 4 0 0 1 -4 4H340z" fill="#eb6834"/>
-<text x="812.1" y="324" fill="#0b0b0b" paint-order="stroke" stroke="#fcfcfb" stroke-width="5" font-weight="600">13.9 ms</text>
-<text x="24" y="380" fill="#0b0b0b" font-size="15" font-weight="600">200,000 particles</text>
-<text x="198" y="380" fill="#898781" font-size="12">written in</text>
-<line x1="340.0" x2="340.0" y1="392" y2="600" stroke="#e1e0d9"/>
-<text x="340.0" y="616" fill="#898781" text-anchor="middle" font-size="12">0.001</text>
-<line x1="452.0" x2="452.0" y1="392" y2="600" stroke="#e1e0d9"/>
-<text x="452.0" y="616" fill="#898781" text-anchor="middle" font-size="12">0.01</text>
-<line x1="564.0" x2="564.0" y1="392" y2="600" stroke="#e1e0d9"/>
-<text x="564.0" y="616" fill="#898781" text-anchor="middle" font-size="12">0.1</text>
-<line x1="676.0" x2="676.0" y1="392" y2="600" stroke="#e1e0d9"/>
-<text x="676.0" y="616" fill="#898781" text-anchor="middle" font-size="12">1</text>
-<line x1="788.0" x2="788.0" y1="392" y2="600" stroke="#e1e0d9"/>
-<text x="788.0" y="616" fill="#898781" text-anchor="middle" font-size="12">10 ms</text>
-<text x="24" y="410" fill="#0b0b0b" font-weight="400">Nvidia L4 GPU</text>
-<text x="198" y="410" fill="#52514e">Clojure + OpenCL</text>
-<path d="M340 396H361.8a4 4 0 0 1 4 4v10a4 4 0 0 1 -4 4H340z" fill="#2a78d6"/>
-<text x="373.8" y="410" fill="#0b0b0b" paint-order="stroke" stroke="#fcfcfb" stroke-width="5" font-weight="400">0.0017 ms</text>
-<text x="24" y="436" fill="#0b0b0b" font-weight="400">Nvidia L4 GPU</text>
-<text x="198" y="436" fill="#52514e">Java + Babylon</text>
-<path d="M340 422H495.4a4 4 0 0 1 4 4v10a4 4 0 0 1 -4 4H340z" fill="#2a78d6"/>
-<text x="507.4" y="436" fill="#0b0b0b" paint-order="stroke" stroke="#fcfcfb" stroke-width="5" font-weight="400">0.026 ms</text>
-<text x="24" y="462" fill="#0b0b0b" font-weight="600">Apple M2 GPU</text>
-<text x="198" y="462" fill="#52514e">Clojure + OpenCL</text>
-<path d="M340 448H501.0a4 4 0 0 1 4 4v10a4 4 0 0 1 -4 4H340z" fill="#2a78d6"/>
-<text x="513.0" y="462" fill="#0b0b0b" paint-order="stroke" stroke="#fcfcfb" stroke-width="5" font-weight="600">0.030 ms</text>
-<text x="24" y="488" fill="#0b0b0b" font-weight="400">Ryzen 9 CPU, all cores</text>
-<text x="198" y="488" fill="#52514e">Java vectors</text>
-<path d="M340 474H502.7a4 4 0 0 1 4 4v10a4 4 0 0 1 -4 4H340z" fill="#eb6834"/>
-<text x="514.7" y="488" fill="#0b0b0b" paint-order="stroke" stroke="#fcfcfb" stroke-width="5" font-weight="400">0.031 ms</text>
-<text x="24" y="514" fill="#0b0b0b" font-weight="400">Ryzen 9 small GPU</text>
-<text x="198" y="514" fill="#52514e">Java + Babylon</text>
-<path d="M340 500H514.8a4 4 0 0 1 4 4v10a4 4 0 0 1 -4 4H340z" fill="#2a78d6"/>
-<text x="526.8" y="514" fill="#0b0b0b" paint-order="stroke" stroke="#fcfcfb" stroke-width="5" font-weight="400">0.039 ms</text>
-<text x="24" y="540" fill="#0b0b0b" font-weight="400">Ryzen 9 CPU, one core</text>
-<text x="198" y="540" fill="#52514e">Java vectors</text>
-<path d="M340 526H577.4a4 4 0 0 1 4 4v10a4 4 0 0 1 -4 4H340z" fill="#eb6834"/>
-<text x="589.4" y="540" fill="#0b0b0b" paint-order="stroke" stroke="#fcfcfb" stroke-width="5" font-weight="400">0.14 ms</text>
-<text x="24" y="566" fill="#0b0b0b" font-weight="600">Apple M2 CPU, all cores</text>
-<text x="198" y="566" fill="#52514e">Java vectors</text>
-<path d="M340 552H590.8a4 4 0 0 1 4 4v10a4 4 0 0 1 -4 4H340z" fill="#eb6834"/>
-<text x="602.8" y="566" fill="#0b0b0b" paint-order="stroke" stroke="#fcfcfb" stroke-width="5" font-weight="600">0.19 ms</text>
-<text x="24" y="592" fill="#0b0b0b" font-weight="600">Apple M2 CPU, one core</text>
-<text x="198" y="592" fill="#52514e">Java vectors</text>
-<path d="M340 578H686.1a4 4 0 0 1 4 4v10a4 4 0 0 1 -4 4H340z" fill="#eb6834"/>
-<text x="698.1" y="592" fill="#0b0b0b" paint-order="stroke" stroke="#fcfcfb" stroke-width="5" font-weight="600">1.34 ms</text>
-<text x="24" y="654" fill="#52514e" font-size="12">Apple M2 rows are in bold. Median of the laps. Copying the results back from the GPU is not included.</text>
+<text x="24" y="112" fill="#0b0b0b" font-size="15" font-weight="600">2 million particles, 100 steps a call, 32-bit</text>
+<text x="198" y="132" fill="#898781" font-size="12">written in</text>
+<line x1="360.0" x2="360.0" y1="140" y2="348" stroke="#e1e0d9"/>
+<text x="360.0" y="364" fill="#898781" text-anchor="middle" font-size="12">0.001</text>
+<line x1="467.0" x2="467.0" y1="140" y2="348" stroke="#e1e0d9"/>
+<text x="467.0" y="364" fill="#898781" text-anchor="middle" font-size="12">0.01</text>
+<line x1="574.0" x2="574.0" y1="140" y2="348" stroke="#e1e0d9"/>
+<text x="574.0" y="364" fill="#898781" text-anchor="middle" font-size="12">0.1</text>
+<line x1="681.0" x2="681.0" y1="140" y2="348" stroke="#e1e0d9"/>
+<text x="681.0" y="364" fill="#898781" text-anchor="middle" font-size="12">1</text>
+<line x1="788.0" x2="788.0" y1="140" y2="348" stroke="#e1e0d9"/>
+<text x="788.0" y="364" fill="#898781" text-anchor="middle" font-size="12">10 ms</text>
+<text x="24" y="158" fill="#0b0b0b" font-weight="400">Nvidia L4 GPU</text>
+<text x="198" y="158" fill="#52514e" font-weight="400">Clojure + OpenCL</text>
+<path d="M360 144H453.7a4 4 0 0 1 4 4v10a4 4 0 0 1 -4 4H360z" fill="#2a78d6"/>
+<text x="465.7" y="158" fill="#0b0b0b" paint-order="stroke" stroke="#fcfcfb" stroke-width="5" font-weight="400">0.0082 ms</text>
+<text x="24" y="184" fill="#0b0b0b" font-weight="400">Nvidia L4 GPU</text>
+<text x="198" y="184" fill="#52514e" font-weight="400">Java + Babylon</text>
+<path d="M360 170H580.2a4 4 0 0 1 4 4v10a4 4 0 0 1 -4 4H360z" fill="#2a78d6"/>
+<text x="592.2" y="184" fill="#0b0b0b" paint-order="stroke" stroke="#fcfcfb" stroke-width="5" font-weight="400">0.12 ms</text>
+<text x="24" y="210" fill="#0b0b0b" font-weight="600">Apple M2 GPU</text>
+<text x="198" y="210" fill="#52514e" font-weight="400">Clojure + OpenCL</text>
+<path d="M360 196H581.1a4 4 0 0 1 4 4v10a4 4 0 0 1 -4 4H360z" fill="#2a78d6"/>
+<text x="593.1" y="210" fill="#0b0b0b" paint-order="stroke" stroke="#fcfcfb" stroke-width="5" font-weight="600">0.13 ms</text>
+<text x="24" y="236" fill="#0b0b0b" font-weight="400">Ryzen 9 CPU, all cores</text>
+<text x="198" y="236" fill="#52514e" font-weight="400">Java vectors</text>
+<path d="M360 222H622.2a4 4 0 0 1 4 4v10a4 4 0 0 1 -4 4H360z" fill="#eb6834"/>
+<text x="634.2" y="236" fill="#0b0b0b" paint-order="stroke" stroke="#fcfcfb" stroke-width="5" font-weight="400">0.31 ms</text>
+<text x="24" y="262" fill="#0b0b0b" font-weight="400">Ryzen 9 small GPU</text>
+<text x="198" y="262" fill="#52514e" font-weight="400">Java + Babylon</text>
+<path d="M360 248H622.6a4 4 0 0 1 4 4v10a4 4 0 0 1 -4 4H360z" fill="#2a78d6"/>
+<text x="634.6" y="262" fill="#0b0b0b" paint-order="stroke" stroke="#fcfcfb" stroke-width="5" font-weight="400">0.31 ms</text>
+<text x="24" y="288" fill="#0b0b0b" font-weight="600">Apple M2 CPU, all cores</text>
+<text x="198" y="288" fill="#52514e" font-weight="400">Java vectors</text>
+<path d="M360 274H709.3a4 4 0 0 1 4 4v10a4 4 0 0 1 -4 4H360z" fill="#eb6834"/>
+<text x="721.3" y="288" fill="#0b0b0b" paint-order="stroke" stroke="#fcfcfb" stroke-width="5" font-weight="600">2.00 ms</text>
+<text x="24" y="314" fill="#0b0b0b" font-weight="400">Ryzen 9 CPU, one core</text>
+<text x="198" y="314" fill="#52514e" font-weight="400">Java vectors</text>
+<path d="M360 300H753.0a4 4 0 0 1 4 4v10a4 4 0 0 1 -4 4H360z" fill="#eb6834"/>
+<text x="765.0" y="314" fill="#0b0b0b" paint-order="stroke" stroke="#fcfcfb" stroke-width="5" font-weight="400">5.14 ms</text>
+<text x="24" y="340" fill="#0b0b0b" font-weight="600">Apple M2 CPU, one core</text>
+<text x="198" y="340" fill="#52514e" font-weight="400">Java vectors</text>
+<path d="M360 326H799.4a4 4 0 0 1 4 4v10a4 4 0 0 1 -4 4H360z" fill="#eb6834"/>
+<text x="811.4" y="340" fill="#0b0b0b" paint-order="stroke" stroke="#fcfcfb" stroke-width="5" font-weight="600">13.9 ms</text>
+<text x="24" y="396" fill="#0b0b0b" font-size="15" font-weight="600">200,000 particles, 100 steps a call, 32-bit</text>
+<text x="198" y="416" fill="#898781" font-size="12">written in</text>
+<line x1="360.0" x2="360.0" y1="424" y2="632" stroke="#e1e0d9"/>
+<text x="360.0" y="648" fill="#898781" text-anchor="middle" font-size="12">0.001</text>
+<line x1="467.0" x2="467.0" y1="424" y2="632" stroke="#e1e0d9"/>
+<text x="467.0" y="648" fill="#898781" text-anchor="middle" font-size="12">0.01</text>
+<line x1="574.0" x2="574.0" y1="424" y2="632" stroke="#e1e0d9"/>
+<text x="574.0" y="648" fill="#898781" text-anchor="middle" font-size="12">0.1</text>
+<line x1="681.0" x2="681.0" y1="424" y2="632" stroke="#e1e0d9"/>
+<text x="681.0" y="648" fill="#898781" text-anchor="middle" font-size="12">1</text>
+<line x1="788.0" x2="788.0" y1="424" y2="632" stroke="#e1e0d9"/>
+<text x="788.0" y="648" fill="#898781" text-anchor="middle" font-size="12">10 ms</text>
+<text x="24" y="442" fill="#0b0b0b" font-weight="400">Nvidia L4 GPU</text>
+<text x="198" y="442" fill="#52514e" font-weight="400">Clojure + OpenCL</text>
+<path d="M360 428H380.7a4 4 0 0 1 4 4v10a4 4 0 0 1 -4 4H360z" fill="#2a78d6"/>
+<text x="392.7" y="442" fill="#0b0b0b" paint-order="stroke" stroke="#fcfcfb" stroke-width="5" font-weight="400">0.0017 ms</text>
+<text x="24" y="468" fill="#0b0b0b" font-weight="400">Nvidia L4 GPU</text>
+<text x="198" y="468" fill="#52514e" font-weight="400">Java + Babylon</text>
+<path d="M360 454H508.3a4 4 0 0 1 4 4v10a4 4 0 0 1 -4 4H360z" fill="#2a78d6"/>
+<text x="520.3" y="468" fill="#0b0b0b" paint-order="stroke" stroke="#fcfcfb" stroke-width="5" font-weight="400">0.026 ms</text>
+<text x="24" y="494" fill="#0b0b0b" font-weight="600">Apple M2 GPU</text>
+<text x="198" y="494" fill="#52514e" font-weight="400">Clojure + OpenCL</text>
+<path d="M360 480H513.7a4 4 0 0 1 4 4v10a4 4 0 0 1 -4 4H360z" fill="#2a78d6"/>
+<text x="525.7" y="494" fill="#0b0b0b" paint-order="stroke" stroke="#fcfcfb" stroke-width="5" font-weight="600">0.030 ms</text>
+<text x="24" y="520" fill="#0b0b0b" font-weight="400">Ryzen 9 CPU, all cores</text>
+<text x="198" y="520" fill="#52514e" font-weight="400">Java vectors</text>
+<path d="M360 506H515.3a4 4 0 0 1 4 4v10a4 4 0 0 1 -4 4H360z" fill="#eb6834"/>
+<text x="527.3" y="520" fill="#0b0b0b" paint-order="stroke" stroke="#fcfcfb" stroke-width="5" font-weight="400">0.031 ms</text>
+<text x="24" y="546" fill="#0b0b0b" font-weight="400">Ryzen 9 small GPU</text>
+<text x="198" y="546" fill="#52514e" font-weight="400">Java + Babylon</text>
+<path d="M360 532H526.8a4 4 0 0 1 4 4v10a4 4 0 0 1 -4 4H360z" fill="#2a78d6"/>
+<text x="538.8" y="546" fill="#0b0b0b" paint-order="stroke" stroke="#fcfcfb" stroke-width="5" font-weight="400">0.039 ms</text>
+<text x="24" y="572" fill="#0b0b0b" font-weight="400">Ryzen 9 CPU, one core</text>
+<text x="198" y="572" fill="#52514e" font-weight="400">Java vectors</text>
+<path d="M360 558H586.7a4 4 0 0 1 4 4v10a4 4 0 0 1 -4 4H360z" fill="#eb6834"/>
+<text x="598.7" y="572" fill="#0b0b0b" paint-order="stroke" stroke="#fcfcfb" stroke-width="5" font-weight="400">0.14 ms</text>
+<text x="24" y="598" fill="#0b0b0b" font-weight="600">Apple M2 CPU, all cores</text>
+<text x="198" y="598" fill="#52514e" font-weight="400">Java vectors</text>
+<path d="M360 584H599.4a4 4 0 0 1 4 4v10a4 4 0 0 1 -4 4H360z" fill="#eb6834"/>
+<text x="611.4" y="598" fill="#0b0b0b" paint-order="stroke" stroke="#fcfcfb" stroke-width="5" font-weight="600">0.19 ms</text>
+<text x="24" y="624" fill="#0b0b0b" font-weight="600">Apple M2 CPU, one core</text>
+<text x="198" y="624" fill="#52514e" font-weight="400">Java vectors</text>
+<path d="M360 610H690.4a4 4 0 0 1 4 4v10a4 4 0 0 1 -4 4H360z" fill="#eb6834"/>
+<text x="702.4" y="624" fill="#0b0b0b" paint-order="stroke" stroke="#fcfcfb" stroke-width="5" font-weight="600">1.34 ms</text>
+<text x="24" y="680" fill="#0b0b0b" font-size="15" font-weight="600">The simulator itself, all in Clojure: 200,000 particles, 1 step a call</text>
+<text x="198" y="700" fill="#898781" font-size="12">method</text>
+<line x1="360.0" x2="360.0" y1="708" y2="916" stroke="#e1e0d9"/>
+<text x="360.0" y="932" fill="#898781" text-anchor="middle" font-size="12">0.001</text>
+<line x1="467.0" x2="467.0" y1="708" y2="916" stroke="#e1e0d9"/>
+<text x="467.0" y="932" fill="#898781" text-anchor="middle" font-size="12">0.01</text>
+<line x1="574.0" x2="574.0" y1="708" y2="916" stroke="#e1e0d9"/>
+<text x="574.0" y="932" fill="#898781" text-anchor="middle" font-size="12">0.1</text>
+<line x1="681.0" x2="681.0" y1="708" y2="916" stroke="#e1e0d9"/>
+<text x="681.0" y="932" fill="#898781" text-anchor="middle" font-size="12">1</text>
+<line x1="788.0" x2="788.0" y1="708" y2="916" stroke="#e1e0d9"/>
+<text x="788.0" y="932" fill="#898781" text-anchor="middle" font-size="12">10 ms</text>
+<text x="24" y="726" fill="#0b0b0b" font-weight="400">Ryzen 9 CPU, one core</text>
+<text x="198" y="726" fill="#52514e" font-weight="400">vectors, 32-bit</text>
+<path d="M360 712H556.6a4 4 0 0 1 4 4v10a4 4 0 0 1 -4 4H360z" fill="#eb6834"/>
+<text x="568.6" y="726" fill="#0b0b0b" paint-order="stroke" stroke="#fcfcfb" stroke-width="5" font-weight="400">0.075 ms</text>
+<text x="24" y="752" fill="#0b0b0b" font-weight="400">Ryzen 9 CPU, one core</text>
+<text x="198" y="752" fill="#52514e" font-weight="400">vectors, 64-bit</text>
+<path d="M360 738H595.1a4 4 0 0 1 4 4v10a4 4 0 0 1 -4 4H360z" fill="#eb6834"/>
+<text x="607.1" y="752" fill="#0b0b0b" paint-order="stroke" stroke="#fcfcfb" stroke-width="5" font-weight="400">0.17 ms</text>
+<text x="24" y="778" fill="#0b0b0b" font-weight="600">Apple M2 CPU, one core</text>
+<text x="198" y="778" fill="#52514e" font-weight="400">vectors, 32-bit</text>
+<path d="M360 764H604.6a4 4 0 0 1 4 4v10a4 4 0 0 1 -4 4H360z" fill="#eb6834"/>
+<text x="616.6" y="778" fill="#0b0b0b" paint-order="stroke" stroke="#fcfcfb" stroke-width="5" font-weight="600">0.21 ms</text>
+<text x="24" y="804" fill="#0b0b0b" font-weight="600">Apple M2 CPU, one core</text>
+<text x="198" y="804" fill="#52514e" font-weight="400">vectors, 64-bit</text>
+<path d="M360 790H637.0a4 4 0 0 1 4 4v10a4 4 0 0 1 -4 4H360z" fill="#eb6834"/>
+<text x="649.0" y="804" fill="#0b0b0b" paint-order="stroke" stroke="#fcfcfb" stroke-width="5" font-weight="600">0.42 ms</text>
+<text x="24" y="830" fill="#0b0b0b" font-weight="600">Apple M2 CPU, one core</text>
+<text x="198" y="830" fill="#52514e" font-weight="400">plain arrays, 64-bit</text>
+<path d="M360 816H659.6a4 4 0 0 1 4 4v10a4 4 0 0 1 -4 4H360z" fill="#eb6834"/>
+<text x="671.6" y="830" fill="#0b0b0b" paint-order="stroke" stroke="#fcfcfb" stroke-width="5" font-weight="600">0.69 ms</text>
+<text x="24" y="856" fill="#0b0b0b" font-weight="400">Ryzen 9 CPU, one core</text>
+<text x="198" y="856" fill="#52514e" font-weight="400">plain arrays, 64-bit</text>
+<path d="M360 842H667.1a4 4 0 0 1 4 4v10a4 4 0 0 1 -4 4H360z" fill="#eb6834"/>
+<text x="679.1" y="856" fill="#0b0b0b" paint-order="stroke" stroke="#fcfcfb" stroke-width="5" font-weight="400">0.81 ms</text>
+<text x="24" y="882" fill="#0b0b0b" font-weight="400">Ryzen 9 CPU, one core</text>
+<text x="198" y="882" fill="#0b0b0b" font-weight="600">value classes, 64-bit</text>
+<path d="M360 868H696.8a4 4 0 0 1 4 4v10a4 4 0 0 1 -4 4H360z" fill="#eb6834"/>
+<text x="708.8" y="882" fill="#0b0b0b" paint-order="stroke" stroke="#fcfcfb" stroke-width="5" font-weight="400">1.53 ms</text>
+<text x="24" y="908" fill="#0b0b0b" font-weight="600">Apple M2 CPU, one core</text>
+<text x="198" y="908" fill="#0b0b0b" font-weight="600">value classes, 64-bit</text>
+<path d="M360 894H696.9a4 4 0 0 1 4 4v10a4 4 0 0 1 -4 4H360z" fill="#eb6834"/>
+<text x="708.9" y="908" fill="#0b0b0b" paint-order="stroke" stroke="#fcfcfb" stroke-width="5" font-weight="600">1.53 ms</text>
+<text x="24" y="972" fill="#52514e" font-size="12">Apple M2 rows and value classes are in bold. Median of the laps. Copying the results back from the GPU is not included.</text>
 </svg>
