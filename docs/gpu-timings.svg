@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 668" role="img" aria-labelledby="t d" font-family="system-ui,-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="14">
+<title id="t">Time for one black hole step, 100 steps a call</title>
+<desc id="d">2 million particles: Nvidia L4, from Clojure 0.0082 ms, Nvidia L4, through Babylon 0.12 ms, Apple M2 GPU, from Clojure 0.13 ms, Ryzen 9 processor, all cores 0.31 ms, Ryzen 9 small GPU, through Babylon 0.31 ms, Apple M2 processor, all cores 2.00 ms, Ryzen 9 processor, one core 5.14 ms, Apple M2 processor, one core 13.9 ms; 200,000 particles: Nvidia L4, from Clojure 0.0017 ms, Nvidia L4, through Babylon 0.026 ms, Apple M2 GPU, from Clojure 0.030 ms, Ryzen 9 processor, all cores 0.031 ms, Ryzen 9 small GPU, through Babylon 0.039 ms, Ryzen 9 processor, one core 0.14 ms, Apple M2 processor, all cores 0.19 ms, Apple M2 processor, one core 1.34 ms</desc>
+<rect width="860" height="668" rx="8" fill="#fcfcfb"/>
+<text x="24" y="34" fill="#0b0b0b" font-size="20" font-weight="600">Time for one black hole step</text>
+<text x="24" y="56" fill="#52514e">100 steps a call, 32-bit. Shorter is faster. Log scale: each grid line is 10 times slower.</text>
+<rect x="24" y="70" width="12" height="12" rx="3" fill="#2a78d6"/>
+<text x="42" y="81" fill="#52514e">GPU</text>
+<rect x="90" y="70" width="12" height="12" rx="3" fill="#eb6834"/>
+<text x="108" y="81" fill="#52514e">Processor, vectors</text>
+<text x="24" y="112" fill="#0b0b0b" font-weight="600">2 million particles</text>
+<line x1="270.0" x2="270.0" y1="124" y2="332" stroke="#e1e0d9"/>
+<text x="270.0" y="348" fill="#898781" text-anchor="middle" font-size="12">0.001</text>
+<line x1="388.0" x2="388.0" y1="124" y2="332" stroke="#e1e0d9"/>
+<text x="388.0" y="348" fill="#898781" text-anchor="middle" font-size="12">0.01</text>
+<line x1="506.0" x2="506.0" y1="124" y2="332" stroke="#e1e0d9"/>
+<text x="506.0" y="348" fill="#898781" text-anchor="middle" font-size="12">0.1</text>
+<line x1="624.0" x2="624.0" y1="124" y2="332" stroke="#e1e0d9"/>
+<text x="624.0" y="348" fill="#898781" text-anchor="middle" font-size="12">1</text>
+<line x1="742.0" x2="742.0" y1="124" y2="332" stroke="#e1e0d9"/>
+<text x="742.0" y="348" fill="#898781" text-anchor="middle" font-size="12">10 ms</text>
+<text x="260" y="142" fill="#0b0b0b" text-anchor="end">Nvidia L4, from Clojure</text>
+<path d="M270 128H373.7a4 4 0 0 1 4 4v10a4 4 0 0 1 -4 4H270z" fill="#2a78d6"/>
+<text x="385.7" y="142" fill="#0b0b0b" paint-order="stroke" stroke="#fcfcfb" stroke-width="5" font-weight="600">0.0082 ms</text>
+<text x="260" y="168" fill="#0b0b0b" text-anchor="end">Nvidia L4, through Babylon</text>
+<path d="M270 154H513.2a4 4 0 0 1 4 4v10a4 4 0 0 1 -4 4H270z" fill="#2a78d6"/>
+<text x="525.2" y="168" fill="#0b0b0b" paint-order="stroke" stroke="#fcfcfb" stroke-width="5" font-weight="400">0.12 ms</text>
+<text x="260" y="194" fill="#0b0b0b" text-anchor="end">Apple M2 GPU, from Clojure</text>
+<path d="M270 180H514.2a4 4 0 0 1 4 4v10a4 4 0 0 1 -4 4H270z" fill="#2a78d6"/>
+<text x="526.2" y="194" fill="#0b0b0b" paint-order="stroke" stroke="#fcfcfb" stroke-width="5" font-weight="400">0.13 ms</text>
+<text x="260" y="220" fill="#0b0b0b" text-anchor="end">Ryzen 9 processor, all cores</text>
+<path d="M270 206H559.6a4 4 0 0 1 4 4v10a4 4 0 0 1 -4 4H270z" fill="#eb6834"/>
+<text x="571.6" y="220" fill="#0b0b0b" paint-order="stroke" stroke="#fcfcfb" stroke-width="5" font-weight="400">0.31 ms</text>
+<text x="260" y="246" fill="#0b0b0b" text-anchor="end">Ryzen 9 small GPU, through Babylon</text>
+<path d="M270 232H560.0a4 4 0 0 1 4 4v10a4 4 0 0 1 -4 4H270z" fill="#2a78d6"/>
+<text x="572.0" y="246" fill="#0b0b0b" paint-order="stroke" stroke="#fcfcfb" stroke-width="5" font-weight="400">0.31 ms</text>
+<text x="260" y="272" fill="#0b0b0b" text-anchor="end">Apple M2 processor, all cores</text>
+<path d="M270 258H655.6a4 4 0 0 1 4 4v10a4 4 0 0 1 -4 4H270z" fill="#eb6834"/>
+<text x="667.6" y="272" fill="#0b0b0b" paint-order="stroke" stroke="#fcfcfb" stroke-width="5" font-weight="400">2.00 ms</text>
+<text x="260" y="298" fill="#0b0b0b" text-anchor="end">Ryzen 9 processor, one core</text>
+<path d="M270 284H703.9a4 4 0 0 1 4 4v10a4 4 0 0 1 -4 4H270z" fill="#eb6834"/>
+<text x="715.9" y="298" fill="#0b0b0b" paint-order="stroke" stroke="#fcfcfb" stroke-width="5" font-weight="400">5.14 ms</text>
+<text x="260" y="324" fill="#0b0b0b" text-anchor="end">Apple M2 processor, one core</text>
+<path d="M270 310H755.0a4 4 0 0 1 4 4v10a4 4 0 0 1 -4 4H270z" fill="#eb6834"/>
+<text x="767.0" y="324" fill="#0b0b0b" paint-order="stroke" stroke="#fcfcfb" stroke-width="5" font-weight="400">13.9 ms</text>
+<text x="24" y="380" fill="#0b0b0b" font-weight="600">200,000 particles</text>
+<line x1="270.0" x2="270.0" y1="392" y2="600" stroke="#e1e0d9"/>
+<text x="270.0" y="616" fill="#898781" text-anchor="middle" font-size="12">0.001</text>
+<line x1="388.0" x2="388.0" y1="392" y2="600" stroke="#e1e0d9"/>
+<text x="388.0" y="616" fill="#898781" text-anchor="middle" font-size="12">0.01</text>
+<line x1="506.0" x2="506.0" y1="392" y2="600" stroke="#e1e0d9"/>
+<text x="506.0" y="616" fill="#898781" text-anchor="middle" font-size="12">0.1</text>
+<line x1="624.0" x2="624.0" y1="392" y2="600" stroke="#e1e0d9"/>
+<text x="624.0" y="616" fill="#898781" text-anchor="middle" font-size="12">1</text>
+<line x1="742.0" x2="742.0" y1="392" y2="600" stroke="#e1e0d9"/>
+<text x="742.0" y="616" fill="#898781" text-anchor="middle" font-size="12">10 ms</text>
+<text x="260" y="410" fill="#0b0b0b" text-anchor="end">Nvidia L4, from Clojure</text>
+<path d="M270 396H293.2a4 4 0 0 1 4 4v10a4 4 0 0 1 -4 4H270z" fill="#2a78d6"/>
+<text x="305.2" y="410" fill="#0b0b0b" paint-order="stroke" stroke="#fcfcfb" stroke-width="5" font-weight="600">0.0017 ms</text>
+<text x="260" y="436" fill="#0b0b0b" text-anchor="end">Nvidia L4, through Babylon</text>
+<path d="M270 422H433.9a4 4 0 0 1 4 4v10a4 4 0 0 1 -4 4H270z" fill="#2a78d6"/>
+<text x="445.9" y="436" fill="#0b0b0b" paint-order="stroke" stroke="#fcfcfb" stroke-width="5" font-weight="400">0.026 ms</text>
+<text x="260" y="462" fill="#0b0b0b" text-anchor="end">Apple M2 GPU, from Clojure</text>
+<path d="M270 448H439.9a4 4 0 0 1 4 4v10a4 4 0 0 1 -4 4H270z" fill="#2a78d6"/>
+<text x="451.9" y="462" fill="#0b0b0b" paint-order="stroke" stroke="#fcfcfb" stroke-width="5" font-weight="400">0.030 ms</text>
+<text x="260" y="488" fill="#0b0b0b" text-anchor="end">Ryzen 9 processor, all cores</text>
+<path d="M270 474H441.6a4 4 0 0 1 4 4v10a4 4 0 0 1 -4 4H270z" fill="#eb6834"/>
+<text x="453.6" y="488" fill="#0b0b0b" paint-order="stroke" stroke="#fcfcfb" stroke-width="5" font-weight="400">0.031 ms</text>
+<text x="260" y="514" fill="#0b0b0b" text-anchor="end">Ryzen 9 small GPU, through Babylon</text>
+<path d="M270 500H454.4a4 4 0 0 1 4 4v10a4 4 0 0 1 -4 4H270z" fill="#2a78d6"/>
+<text x="466.4" y="514" fill="#0b0b0b" paint-order="stroke" stroke="#fcfcfb" stroke-width="5" font-weight="400">0.039 ms</text>
+<text x="260" y="540" fill="#0b0b0b" text-anchor="end">Ryzen 9 processor, one core</text>
+<path d="M270 526H520.4a4 4 0 0 1 4 4v10a4 4 0 0 1 -4 4H270z" fill="#eb6834"/>
+<text x="532.4" y="540" fill="#0b0b0b" paint-order="stroke" stroke="#fcfcfb" stroke-width="5" font-weight="400">0.14 ms</text>
+<text x="260" y="566" fill="#0b0b0b" text-anchor="end">Apple M2 processor, all cores</text>
+<path d="M270 552H534.5a4 4 0 0 1 4 4v10a4 4 0 0 1 -4 4H270z" fill="#eb6834"/>
+<text x="546.5" y="566" fill="#0b0b0b" paint-order="stroke" stroke="#fcfcfb" stroke-width="5" font-weight="400">0.19 ms</text>
+<text x="260" y="592" fill="#0b0b0b" text-anchor="end">Apple M2 processor, one core</text>
+<path d="M270 578H634.8a4 4 0 0 1 4 4v10a4 4 0 0 1 -4 4H270z" fill="#eb6834"/>
+<text x="646.8" y="592" fill="#0b0b0b" paint-order="stroke" stroke="#fcfcfb" stroke-width="5" font-weight="400">1.34 ms</text>
+<text x="24" y="654" fill="#52514e" font-size="12">Median of the laps. Copying the results back from the GPU is not included.</text>
+</svg>

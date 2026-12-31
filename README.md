@@ -31,6 +31,8 @@ One simulation step, 200,000 particles, Ryzen 9 7950X3D, 31 December 2026:
 
 ### The same step on an Nvidia L4 and an Apple M2
 
+![Bar chart, log scale: time for one step, 100 steps a call. With 2 million particles an Nvidia L4 driven from Clojure takes 0.0082 ms, the same card through Babylon 0.12 ms, an Apple M2 GPU 0.13 ms, all cores of a Ryzen 9 0.31 ms and all cores of the M2 2.00 ms.](docs/gpu-timings.svg)
+
 Milliseconds for **one step**, 32-bit numbers, 30 December 2026. Lower is better.
 
 | Where it runs | 200,000 particles, 1 step a call | 200,000, 100 steps | 2 million, 1 step | 2 million, 100 steps |
