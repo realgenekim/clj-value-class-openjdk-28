@@ -33,6 +33,8 @@ One simulation step, 200,000 particles, Ryzen 9 7950X3D, 31 December 2026:
 
 ![Bar chart, log scale: time for one step, 100 steps a call. With 2 million particles an Nvidia L4 driven from Clojure takes 0.0082 ms, the same card through Babylon 0.12 ms, an Apple M2 GPU 0.13 ms, all cores of a Ryzen 9 0.31 ms and all cores of the M2 2.00 ms.](docs/gpu-timings.svg)
 
+**The code that ran on the M2 and L4 GPUs from Clojure:** the GPU program [`orbit_steps.cl`](src/valhalla/orbit_steps.cl), the Clojure that starts and checks it [`gpu_steps.clj`](src/valhalla/gpu_steps.clj), and the OpenCL calls [`opencl.clj`](src/valhalla/opencl.clj). Run it with `bench/opencl/run.sh`.
+
 Milliseconds for **one step**, 32-bit numbers, 30 December 2026. Lower is better.
 
 | Where it runs | 200,000 particles, 1 step a call | 200,000, 100 steps | 2 million, 1 step | 2 million, 100 steps |
@@ -54,7 +56,7 @@ Milliseconds for **one step**, 32-bit numbers, 30 December 2026. Lower is better
 
 The simulator's own modes on one M2 core, 200,000 particles: value classes 1.53 ms, plain arrays 0.69 ms, vectors 0.42 ms (64-bit), vectors 0.21 ms (32-bit).
 
-GPU rows are the middle of three laps. A particle that falls in is marked and stays, while the simulator replaces it. The M2 was a laptop in normal use, on battery. Where its laps differed by half or more, the table gives the lowest and the highest. Raw output: [`results/babylon`](results/babylon). To repeat the direct GPU runs on a Mac or Linux: `bench/opencl/run.sh`.
+GPU rows are the middle of three laps. A particle that falls in is marked and stays, while the simulator replaces it. The M2 was a laptop in normal use, on battery. Where its laps differed by half or more, the table gives the lowest and the highest. Raw output: [`results/babylon`](results/babylon).
 
 ## What we found
 
