@@ -65,6 +65,61 @@ The simulator's own modes (the first part of the chart) use value classes, plain
 
 GPU rows are the middle of three laps. "All cores" means that the work was offered to all of them; we did not record how many took part. The M2 was a laptop in normal use, on battery. Where its laps differed by half or more, the table gives the lowest and the highest. Raw output: [`results/babylon`](results/babylon).
 
+## Half the bits: do 16-bit numbers make it faster?
+
+**Going from 64-bit to 32-bit numbers made our vector code on one core more than twice as fast. So we tried it again, with 16. Then the black hole froze.**
+
+![Four pictures of the same black hole after 2,000 steps. With 32-bit numbers: a smooth glowing disk. With everything in 16 bits, and with 16-bit storage at every step: the disk is torn into rectangles and tangled lines. With 16-bit storage only every 100 steps: a smooth disk again.](docs/float16-freeze.png)
+
+*The same 150,000 particles after 2,000 steps. Nothing here is a drawing error: it is what 16-bit physics does.*
+
+**Why it freezes.** A step moves a particle by about 0.0002. Between 0.5 and 1, neighbouring 16-bit numbers are 0.0005 apart. The move is less than half of that, so it is rounded away. The particle is told to move, and stays. The lines in the picture lie where the gaps between numbers change size: at 0.25 and 0.5. After 2,000 steps, a quarter of the particles we checked were in exactly the same place 100 steps later. After 20,000 steps it was half.
+
+**What we measured**, 2 million particles, small integrated GPU of the Ryzen 9, driven from Clojure, middle of three laps:
+
+| Physics | 1 step a call | 100 steps a call | The picture |
+|---|---:|---:|---|
+| 32-bit | 3.35 ms a step | 0.275 ms a step | our yardstick |
+| Stored in 16 bits, calculated in 32 | 1.53 | 0.276 | torn at 1 step a call; at 100 it looks right but drifts |
+| Everything in 16 bits | 1.50 | 0.219 | torn |
+
+So 16-bit storage is twice as fast exactly where it ruins the picture, and saves nothing where the picture survives. Even there it drifts away from the 32-bit run: half of the particles are more than 0.2 pixels off after 2,000 steps, and more than 8.7 pixels after 20,000.
+
+**What worked instead: keep the physics, shrink the picture.** To draw a frame we used to bring back every number of every particle. The screen needs only a point and a colour, and both fit in one 32-bit word.
+
+| What comes back for 2 million particles | Size | GPU + copy + draw on one core |
+|---|---:|---:|
+| Everything, as before | 56 MB | 26.4 ms |
+| Place and speed, 32-bit | 32 MB | 26.1 ms |
+| Place and speed, 16-bit | 16 MB | 21.2 ms |
+| **Screen point and colour in one word** | **8 MB** | **12.7 ms** |
+| The finished picture, drawn on this GPU | 3.2 MB | 27.0 ms |
+
+The times leave out the physics. With one word per particle, bringing back and drawing takes half the time, and the picture is the same but for at most 2 pixels, each off by 1 in 255. In 16 bits, particles land up to one pixel away. The best use of fewer bits was not a smaller kind of number. It was asking what the screen needs.
+
+**Limits.** One small GPU, tried on 31 December 2026; an Nvidia card or a Mac may differ, above all for the last row. This is a test program, not yet the live window. A smarter 16-bit layout, such as small offsets from a 32-bit position, is not tried. The script checks that a planted error in the picture is caught, that the 32-bit ways draw the same picture (each colour within 1 of 255), and that the first 20,000 particles end up in the same place as in plain Java on the processor. To repeat: `bench/float16/run.sh laps`; raw output in [`results/float16`](results/float16).
+
+## Grand Tour of the JVM
+
+One small black hole, taken through the new parts of Java, always from Clojure where we can.
+
+| Stop | What we do with it | State |
+|---|---|---|
+| Valhalla | value classes for the particles' vectors | done |
+| Vector API | many particles per instruction, 64 and 32 bits | done |
+| Panama (foreign functions) | Clojure drives the GPU itself | done |
+| Babylon and its toolkit HAT | the GPU program written in Java | done, not on the Mac |
+| Float16 | the frozen black hole above; the 16-bit numbers there are the GPU's own, not yet Java's `Float16` class | first results |
+| Float16Vector | 16-bit vectors on the processor | not started. In JDK 28; it runs anywhere, but only a processor with 16-bit arithmetic can make it fast. This Ryzen has none; on a Mac it needs build 27 or later |
+| Babylon's code reflection | vector code made from plain Java | not started |
+
+**The talks behind it**
+- [Why it takes 3000 commits to bring Valhalla's value objects to the JDK](https://www.youtube.com/watch?v=D_AmK8-UnZg), David Simms, Devoxx 2026: where this started
+- [Reflect, Transform, Accelerate](https://www.youtube.com/watch?v=_1fi5GaWXxY), Juan Fumero, Devoxx Belgium 2026: Babylon and the GPU
+- [Paths to New Numeric Types on the Java Platform](https://www.youtube.com/watch?v=LN0XKkjugIk), Joe Darcy, JavaOne 2026: Float16 starts at 33:04
+- [Paths to Support Additional Numeric Types on the Java Platform](https://www.youtube.com/watch?v=xCdJb_zI5us), Joe Darcy, JVM Language Summit 2025: Float16 starts at 31:20
+- [Java for AI](https://www.youtube.com/watch?v=hBffN0xW784), Paul Sandoz, Devoxx Belgium 2025: Float16 is on slides 48 to 50, skipped in the talk
+
 ## What we found
 
 The numbers in this part are JMH: 5 forks, 99.9% CI, on two machines, x86 (AMD EPYC Genoa) and Apple M2.
@@ -185,6 +240,7 @@ sdk install java 28.0.0.0+ea.19-open     # answer "n" to "set as default"
 | `src/valhalla/simd.clj` | Vector API loop for the benchmark and live simulation |
 | `src/valhalla/viz.clj` | live black-hole sim, 7 modes, multicore (`P`, `[ ]`), sim/screen fps per mode (E8–E10) |
 | `bench/vectors/` | CPU timings for docs/09, checks first |
+| `bench/float16/` | 16-bit physics and five ways to bring the picture back, with `src/valhalla/picture.clj` and `picture.cl` |
 | `babylon/` | the step on a GPU in Java through Babylon, setup, rented-GPU script (docs/09) |
 | `bench/` | JMH harness: `run-jmh.sh`, `run-all.sh` (with lock), C2 vs Graal configs (docs/06) |
 | `reviews/` | Astra's (gpt-6-astra) independent review of the findings |

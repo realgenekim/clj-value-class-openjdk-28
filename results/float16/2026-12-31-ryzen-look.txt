@@ -1,0 +1,9 @@
+Same machine and day. Commands: bench/float16/run.sh look 150000 2000 FILE.png and look 150000 20000 FILE.png
+LOOK 32 bit                     after 2000 steps: distance from 32 bit, middle particle 0.0 pixels, 99 of 100 below 0.0 | same x and y 100 steps later 0.0 %, x y and z 0.0 % | energy off, middle 1.91e-06 | fallen in 3
+LOOK all 16                     after 2000 steps: distance from 32 bit, middle particle 29.3 pixels, 99 of 100 below 176.6 | same x and y 100 steps later 25.3 %, x y and z 25.3 % | energy off, middle 1.57e-01 | fallen in 3
+LOOK stored 16 every step       after 2000 steps: distance from 32 bit, middle particle 29.2 pixels, 99 of 100 below 176.6 | same x and y 100 steps later 25.3 %, x y and z 25.2 % | energy off, middle 1.57e-01 | fallen in 3
+LOOK stored 16 every 100 steps  after 2000 steps: distance from 32 bit, middle particle 0.2 pixels, 99 of 100 below 1.5 | same x and y 100 steps later 0.0 %, x y and z 0.0 % | energy off, middle 1.45e-03 | fallen in 3
+LOOK 32 bit                     after 20000 steps: distance from 32 bit, middle particle 0.0 pixels, 99 of 100 below 0.0 | same x and y 100 steps later 0.0 %, x y and z 0.0 % | energy off, middle 5.38e-06 | fallen in 3
+LOOK all 16                     after 20000 steps: distance from 32 bit, middle particle 256.5 pixels, 99 of 100 below 781.5 | same x and y 100 steps later 53.4 %, x y and z 53.3 % | energy off, middle 2.88e-01 | fallen in 1380
+LOOK stored 16 every step       after 20000 steps: distance from 32 bit, middle particle 257.1 pixels, 99 of 100 below 781.5 | same x and y 100 steps later 53.3 %, x y and z 53.3 % | energy off, middle 2.88e-01 | fallen in 1389
+LOOK stored 16 every 100 steps  after 20000 steps: distance from 32 bit, middle particle 8.7 pixels, 99 of 100 below 43.9 | same x and y 100 steps later 0.0 %, x y and z 0.0 % | energy off, middle 4.43e-03 | fallen in 3
