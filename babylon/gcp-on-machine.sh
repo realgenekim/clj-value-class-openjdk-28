@@ -12,8 +12,9 @@ clinfo -l | grep -q 'Device.*NVIDIA' || { say "no OpenCL device"; exit 1; }; say
 [ -f "$B/babylon/hat/build/libopencl_backend.so" ] || bash babylon/setup-linux.sh "$B" >setup.log 2>&1 || { tail -20 setup.log >&2; exit 1; }; say "Babylon and HAT are built"
 export BABYLON_JDK=$B/jdk HAT_DIR=$B/babylon/hat J28=$B/jdk
 echo "Google Cloud g2-standard-4, $(nvidia-smi --query-gpu=name,driver_version --format=csv,noheader), $(grep -m1 'model name' /proc/cpuinfo | sed 's/.*: //')"
-echo "==== through Babylon"; bash babylon/run.sh; say "Babylon timings done"
-echo "==== from Clojure through OpenCL"; CP=src:$(echo jars/*.jar | tr ' ' ':') bash bench/opencl/run.sh; say "Clojure timings done"
+echo "==== through Babylon"; bash babylon/run.sh || BAD=1; say "Babylon timings done"
+echo "==== from Clojure through OpenCL"; CP=src:$(echo jars/*.jar | tr ' ' ':') bash bench/opencl/run.sh || BAD=1; say "Clojure timings done"
 echo "==== HAT matrix example, results checked"; cd "$HAT_DIR" || exit 1
 for s in 1024 4096; do timeout 300 "$J28/bin/java" @.ffi-opencl-example matmul.Main --size=$s --iterations=20 $([ $s = 1024 ] && echo --check || echo --skip-sequential) 2>&1 | grep -E 'correct|wrong'
   echo "size $s, ns per run: $(tail -n +2 table-results-mxm-2DTILING-$s.csv | tr '\n' ' ')"; done
+[ -z "${BAD:-}" ]   # a failed check above fails the whole run

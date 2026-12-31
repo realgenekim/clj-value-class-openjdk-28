@@ -19,23 +19,27 @@ One simulation step, 200,000 particles, Ryzen 9 7950X3D, 31 December 2026:
 |---|---|---:|
 | Value classes, one core | 64-bit | 1.53 ms |
 | Plain arrays, one core | 64-bit | 0.81 ms |
-| Java vectors, one core | 64-bit | 0.17 ms |
-| Java vectors, one core | 32-bit | 0.075 ms |
-| Java vectors, 16 cores, 100 steps a call | 32-bit | 0.031 ms |
-| Small integrated GPU through [Project Babylon](https://openjdk.org/projects/babylon/), 1 step a call | 32-bit | 1.56 ms |
-| The same GPU, 100 steps a call | 32-bit | 0.040 ms |
+| Vectors from Clojure, one core | 64-bit | 0.17 ms |
+| Vectors from Clojure, one core | 32-bit | 0.075 ms |
+| Java vectors, one core, 100 steps a call | 32-bit | 0.14 ms |
+| Java vectors, parallel, all cores offered, 100 steps a call | 32-bit | 0.031 ms |
+| Small integrated GPU, Java through [Project Babylon](https://openjdk.org/projects/babylon/), 1 step a call | 32-bit | 1.56 ms |
+| The same GPU and program, 100 steps a call | 32-bit | 0.039 ms |
+| The same GPU, Clojure + OpenCL, 100 steps a call | 32-bit | 0.029 ms |
 
-**What it says:** arrays that vectors can read are the big gain. A GPU pays off only when each call carries much work: here the small one beats one core and roughly equals all sixteen.
+The first four rows are the Clojure simulator. The others are separate programs: a particle that falls in is marked and stays, while the simulator replaces it. GPU times leave out copying the result back.
 
-**How we measured:** results are compared with plain Java before any time counts, and a planted error must be caught. Figures are medians after a warm-up, each CPU figure in its own JVM. The computer was shared, so differences of a few percent mean nothing. The 32-bit rows drift slightly from the 64-bit simulation. Method, mistakes, commands and raw output: [docs/09](docs/09-babylon-gpu.md). To repeat: `bench/vectors/run.sh` for the CPU, `babylon/gcp-gpu-run.sh` for a rented Nvidia GPU that is deleted afterwards.
+**What it says:** arrays that vectors can read are the big gain. A GPU pays off only when each call carries much work. At 100 steps a call the small GPU is far ahead of one core and about level with the whole processor: from Clojure slightly faster, through Babylon 28% slower here and equal at 2 million particles. The processor code is not tuned, which flatters the GPU.
+
+**How we measured:** the first four rows are averages of 500 steps after a warm-up, over two laps. The other rows are medians. Each CPU figure has its own JVM. Results are compared with plain Java: the Clojure modes by tests beforehand, the other programs in each run, on the state after the last step. A planted error must be caught. The computer was shared, so differences of a few percent mean nothing. The 32-bit rows drift slightly from the 64-bit simulation. Method, mistakes, commands and raw output: [docs/09](docs/09-babylon-gpu.md). To repeat: `bench/vectors/run.sh` for the CPU, `bench/opencl/run.sh` for a GPU from Clojure, `babylon/gcp-gpu-run.sh` for a rented Nvidia GPU that is deleted afterwards.
 
 ### The same step on an Nvidia L4 and an Apple M2
 
 **How we got here.** It started with Clojure and value classes, after watching [David Simms' talk on Valhalla](https://www.youtube.com/watch?v=D_AmK8-UnZg). Then came [Juan Fumero's talk on Babylon](https://www.youtube.com/watch?v=_1fi5GaWXxY), and we went all out on GPUs. The chart follows that order.
 
-![Bar chart in three parts, log scale: time for one black hole step. 1: in Clojure on one core, 200,000 particles, value classes take 1.53 ms on both an Apple M2 and a Ryzen 9, plain arrays 0.69 and 0.81 ms, 32-bit vectors 0.21 and 0.075 ms. 2: at 100 steps a call, an Nvidia L4 driven from Clojure takes 0.0017 ms and the M2 GPU 0.030 ms. 3: with 2 million particles, the L4 takes 0.0082 ms from Clojure and 0.12 ms through Babylon, the M2 GPU 0.13 ms, all cores of the Ryzen 9 0.31 ms and all cores of the M2 2.00 ms.](docs/gpu-timings.svg)
+![Bar chart in three parts, log scale: time for one black hole step. 1: in Clojure on one core, 200,000 particles, value classes take 1.53 ms on both an Apple M2 and a Ryzen 9, plain arrays 0.69 and 0.81 ms, 32-bit vectors 0.21 and 0.075 ms. 2: at 100 steps a call, an Nvidia L4 driven from Clojure takes 0.0017 ms and the M2 GPU 0.030 ms. 3: with 2 million particles, the L4 takes 0.0082 ms from Clojure and 0.12 ms through Babylon, the M2 GPU 0.13 ms, the small Ryzen GPU 0.27 ms from Clojure, all cores of the Ryzen 9 0.31 ms and all cores of the M2 2.00 ms.](docs/gpu-timings.svg)
 
-**The code that ran on the M2 and L4 GPUs from Clojure:** the GPU program [`orbit_steps.cl`](src/valhalla/orbit_steps.cl), the Clojure that starts and checks it [`gpu_steps.clj`](src/valhalla/gpu_steps.clj), and the OpenCL calls [`opencl.clj`](src/valhalla/opencl.clj). Run it with `bench/opencl/run.sh`.
+**The code that ran on the GPUs from Clojure:** the GPU program [`orbit_steps.cl`](src/valhalla/orbit_steps.cl), the Clojure that starts and checks it [`gpu_steps.clj`](src/valhalla/gpu_steps.clj), and the OpenCL calls [`opencl.clj`](src/valhalla/opencl.clj). Run it with `bench/opencl/run.sh`.
 
 Milliseconds for **one step**, 32-bit numbers, 30 December 2026. Lower is better.
 
@@ -44,25 +48,26 @@ Milliseconds for **one step**, 32-bit numbers, 30 December 2026. Lower is better
 | **Nvidia L4 GPU**, Clojure + OpenCL | 0.082 | 0.0017 | 0.55 | 0.0082 |
 | Nvidia L4 GPU, Java + Babylon | 1.76 | 0.026 | 11.0 | 0.12 |
 | **Apple M2 GPU**, Clojure + OpenCL | 0.37 | 0.030 | 1.75 | 0.13 |
+| Ryzen 9 small GPU, Clojure + OpenCL | 0.41 | 0.029 | 3.47 | 0.27 |
 | Ryzen 9 small GPU, Java + Babylon | 1.56 | 0.039 | 15.6 | 0.31 |
 | **Apple M2 CPU**, all cores, Java vectors | 0.26 to 8.19 | 0.19 | 3.28 | 2.00 |
 | **Apple M2 CPU**, one core, Java vectors | 0.55 | 1.34 | 9.57 | 13.9 |
 | Ryzen 9 CPU, all cores, Java vectors | 0.16 | 0.031 | 1.27 | 0.31 |
 | Ryzen 9 CPU, one core, Java vectors | 0.20 | 0.14 | 2.93 | 5.14 |
 
-**Clojure can drive the GPU itself.** On the L4 the same step ran about 16 times faster when Clojure called OpenCL directly than through Babylon (200,000 particles, 100 steps a call). The physics is the same. We have not found out why; one suspect is that Babylon's toolkit moves all the data on every call. Babylon is unfinished, and it writes the GPU code for you from Java. Here we wrote that code by hand.
+**Clojure can drive the GPU itself.** On the L4 the same step ran about 16 times faster when Clojure called OpenCL directly than through Babylon (200,000 particles, 100 steps a call). On the small Ryzen GPU the gain was about 4 times at 1 step a call, but only 1.1 to 1.35 times at 100, because there the calculation itself takes most of the time. The physics is the same. We have not found out why Babylon costs more; one suspect is that Babylon's toolkit moves all the data on every call. Babylon is unfinished, and it writes the GPU code for you from Java. Here we wrote that code by hand.
 
-**A laptop GPU is a real one.** With 2 million particles and 100 steps a call, the M2's GPU was about 16 times faster than our vector code on all of the M2's processor cores.
+**A laptop GPU is a real one.** With 2 million particles and 100 steps a call, the M2's GPU was about 16 times faster than our vector code on all of the M2's processor cores. That code is not tuned, so a better one would narrow the gap.
 
 **Bringing the results back costs extra** and is not in the table: for 2 million particles about 24 ms from the L4 and 7 ms on the M2. On the L4 that is far more than the 0.8 ms that 100 steps take. The GPU pays off when the particles stay there for many steps.
 
 The simulator's own modes (the first part of the chart) use value classes, plain arrays or vectors on those arrays, all in Clojure, one step a call. They are a different test from the table. On one M2 core, 200,000 particles: value classes 1.53 ms, plain arrays 0.69 ms, vectors 0.42 ms (64-bit), vectors 0.21 ms (32-bit).
 
-GPU rows are the middle of three laps. A particle that falls in is marked and stays, while the simulator replaces it. The M2 was a laptop in normal use, on battery. Where its laps differed by half or more, the table gives the lowest and the highest. Raw output: [`results/babylon`](results/babylon).
+GPU rows are the middle of three laps. "All cores" means that the work was offered to all of them; we did not record how many took part. The M2 was a laptop in normal use, on battery. Where its laps differed by half or more, the table gives the lowest and the highest. Raw output: [`results/babylon`](results/babylon).
 
 ## What we found
 
-All numbers are JMH: 5 forks, 99.9% CI, on two machines, x86 (AMD EPYC Genoa) and Apple M2.
+The numbers in this part are JMH: 5 forks, 99.9% CI, on two machines, x86 (AMD EPYC Genoa) and Apple M2.
 The details, error bars, and the app-mode key are in [`docs/06-jmh-results.md`](docs/06-jmh-results.md).
 
 **1. Clojure can emit real JEP 401 value classes today, with no compiler patch.**
