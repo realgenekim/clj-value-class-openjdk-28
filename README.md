@@ -67,7 +67,7 @@ GPU rows are the middle of three laps. "All cores" means that the work was offer
 
 ## Half the bits: do 16-bit numbers make it faster?
 
-**Going from 64-bit to 32-bit numbers made our vector code on one core more than twice as fast. So we tried it again, with 16. Then the black hole froze.**
+**Going from 64-bit to 32-bit numbers made our vector code on one core of the Ryzen more than twice as fast. So we tried it again, with 16. Then the black hole froze.**
 
 ![Four pictures of the same black hole after 2,000 steps. With 32-bit numbers: a smooth glowing disk. With everything in 16 bits, and with 16-bit storage at every step: the disk is torn into rectangles and tangled lines. With 16-bit storage only every 100 steps: a smooth disk again.](docs/float16-freeze.png)
 
