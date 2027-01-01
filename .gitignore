@@ -9,3 +9,4 @@ bench/.run-all.lock/
 *.class
 java/out/
 reviews/*.log
+bench/reflect/build/

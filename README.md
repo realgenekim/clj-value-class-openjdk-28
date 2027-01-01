@@ -99,6 +99,34 @@ The times leave out the physics. With one word per particle, bringing back and d
 
 **Limits.** One small GPU, tried on 31 December 2026; an Nvidia card or a Mac may differ, above all for the last row. This is a test program, not yet the live window. A smarter 16-bit layout, such as small offsets from a 32-bit position, is not tried. The script checks that a planted error in the picture is caught, that the 32-bit ways draw the same picture (each colour within 1 of 255), and that the first 20,000 particles end up in the same place as in plain Java on the processor. To repeat: `bench/float16/run.sh laps`; raw output in [`results/float16`](results/float16).
 
+## Can Clojure write the vector code for us?
+
+**Yes. You write one simple Java method for one particle, with an `if` in it. Clojure reads it and writes code that handles eight particles at once. On one core that was about 4 to 6.5 times faster than the simple Java loop, with exactly the same result for every particle.**
+
+One step, 200,000 particles, one core of the Ryzen 9, 64-bit numbers, 31 December 2026. "Swallowed" particles are marked and stay where they are.
+
+| How | Few swallowed | Half | 95% |
+|---|---:|---:|---:|
+| Simple Java loop | 0.83 ms | 1.25 ms | 1.37 ms |
+| The best plain Java loop we found, rebuilt by hand into many small loops | 0.50 | 0.48 | 0.48 |
+| **Written by Clojure from the simple method** | **0.21** | **0.21** | **0.21** |
+| Vectors written by hand in Java | 0.18 | 0.18 | 0.18 |
+
+**The fair comparison is the second row.** Java can make vectors by itself, but for this method it only did so after we had rebuilt it by hand into something hard to read. Clojure's version is still about 2.3 times faster than that, and you keep the simple method. Vectors written by hand remain about 15% faster.
+
+**How it works**
+
+1. **The numbers already lie side by side**, in plain arrays: all x, all y, all z. That part is handwork, and Clojure does not do it for you.
+2. **The Java method is marked `@Reflect`.** Project Babylon then hands it over as data: load x, multiply, compare, and so on. Babylon is experimental and not part of normal Java.
+3. **Clojure walks through that data and writes a function.** Each step becomes the same step for eight numbers, with Java's Vector API. An `if` becomes: calculate both sides, then pick the right one for each particle.
+4. **Clojure compiles the function**, and Java turns it into the processor's vector instructions.
+
+**When it gains nothing:** without an `if`, Java makes the vectors by itself. In a first try with the pull of gravity alone, both ways took the same time.
+
+**What went wrong on the way:** our first version silently gave a wrong result for a method that writes a number into an array and then reads it back. An independent check with 19 changed versions of the method found it. Such methods are now refused. So is every kind of step the translator does not know, and it knows only a few: `&&`, `else if` and `? :` are among those it refuses.
+
+**Limits.** One core of one processor with 512-bit vectors; not tried on a Mac. Medians of 101 steps, and the middle of three fresh starts. This is a test program, not yet a mode of the live simulator. To repeat: `bench/reflect/run_race.sh`; details and raw output in [`results/reflect`](results/reflect).
+
 ## Grand Tour of the JVM
 
 One small black hole, taken through the new parts of Java, always from Clojure where we can.
@@ -111,7 +139,7 @@ One small black hole, taken through the new parts of Java, always from Clojure w
 | Babylon and its toolkit HAT | the GPU program written in Java | done, not on the Mac |
 | Float16 | the frozen black hole above; the 16-bit numbers there are the GPU's own, not yet Java's `Float16` class | first results |
 | Float16Vector | 16-bit vectors on the processor | not started. In JDK 28; it runs anywhere, but only a processor with 16-bit arithmetic can make it fast. This Ryzen has none; on a Mac it needs build 27 or later |
-| Babylon's code reflection | vector code made from plain Java | not started |
+| Babylon's code reflection | Clojure reads plain Java and writes vector code: [the section above](#can-clojure-write-the-vector-code-for-us) | done, on one processor |
 
 **The talks behind it**
 - [Why it takes 3000 commits to bring Valhalla's value objects to the JDK](https://www.youtube.com/watch?v=D_AmK8-UnZg), David Simms, Devoxx 2026: where this started

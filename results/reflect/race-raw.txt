@@ -1,0 +1,89 @@
+=== GRAND TOUR LAST STOP: HORIZON-IF VECTOR RACE ===
+UTC: 2027-01-01T06:02:43Z
+JDK: openjdk version "28-testing" 2027-03-23
+Load before: 2.78 2.85 4.84 2/3288 55805
+
+=== VERIFICATION SUITE (ALL CHECKS MUST PASS BEFORE TIMING) ===
+Generated HorizonStep vector fn: 81 vector calls, width 8
+  [1] Step.pull tails (n = 0, 1, 7, 8, 9, 200003): PASS (0 raw-bit diffs)
+  [2] HorizonStep tails (n = 0, 1, 7, 8, 9, 200003): PASS (0 raw-bit diffs across clojure-reflect, hand-vec, fiss1024)
+  [3] Extreme IEEE-754 (zero, -0.0, NaN, payload, +/-Inf, subnormals, hits=NaN + horizon edge in final partial vector [16..18]/19, 5 steps): PASS
+  [4] 200k mix=few  fallen=   202 (0.1%): PASS (0 raw-bit diffs across all variants)
+  [4] 200k mix=half fallen= 99854 (49.9%): PASS (0 raw-bit diffs across all variants)
+  [4] 200k mix=many fallen=190016 (95.0%): PASS (0 raw-bit diffs across all variants)
+  [5] Refusal checks (7 unsupported ops/ifs + 2 store-then-load): ALL 9 REFUSED
+  [6] Planted faults caught: 1-bit at arr=0 idx=123 | wrong-side-of-if at arr=0 idx=1 (fallen plain=123 vs bad=189)
+  [7] Aliasing checks (void-step aliased params refused at runtime; Step.pull in-place bit-exact): PASS
+=== ALL VERIFICATION CHECKS PASSED ===
+
+--- Mix: few (n=200000, warm=400, timed=101, 3 fresh JVMs rotated) ---
+  [lap 1] load: 2.78 2.85 4.84 1/3289 55988
+RACE plain-java         mix=few  n=200000 | median=0.8231 ms (min=0.8123 max=0.8507) | alloc=     8.2 B/step | fallen=   202 | bits=ok
+RACE fiss1024           mix=few  n=200000 | median=0.5021 ms (min=0.4489 max=9.8209) | alloc= 24632.2 B/step | fallen=   202 | bits=ok
+RACE clojure-reflect    mix=few  n=200000 | median=0.2113 ms (min=0.2073 max=0.2448) | alloc=    88.2 B/step | fallen=   202 | bits=ok
+RACE hand-vec           mix=few  n=200000 | median=0.1830 ms (min=0.1802 max=0.2544) | alloc=     8.2 B/step | fallen=   202 | bits=ok
+RACE plain-java-nosw    mix=few  n=200000 | median=0.8151 ms (min=0.8034 max=0.8262) | alloc=     8.2 B/step | fallen=   202 | bits=ok
+RACE fiss1024-nosw      mix=few  n=200000 | median=1.9998 ms (min=1.9448 max=10.8900) | alloc= 24632.2 B/step | fallen=   202 | bits=ok
+  [lap 2] load: 2.96 2.89 4.83 1/3294 57979
+RACE clojure-reflect    mix=few  n=200000 | median=0.2087 ms (min=0.2068 max=0.3202) | alloc=    88.2 B/step | fallen=   202 | bits=ok
+RACE hand-vec           mix=few  n=200000 | median=0.1804 ms (min=0.1775 max=0.2404) | alloc=     8.2 B/step | fallen=   202 | bits=ok
+RACE plain-java-nosw    mix=few  n=200000 | median=0.8269 ms (min=0.8139 max=0.8509) | alloc=     8.2 B/step | fallen=   202 | bits=ok
+RACE fiss1024-nosw      mix=few  n=200000 | median=2.0235 ms (min=1.9704 max=8.1234) | alloc= 24632.2 B/step | fallen=   202 | bits=ok
+RACE plain-java         mix=few  n=200000 | median=0.8303 ms (min=0.8179 max=0.9203) | alloc=     8.2 B/step | fallen=   202 | bits=ok
+RACE fiss1024           mix=few  n=200000 | median=0.4737 ms (min=0.4432 max=9.5554) | alloc= 24632.2 B/step | fallen=   202 | bits=ok
+  [lap 3] load: 2.96 2.89 4.81 2/3380 59408
+RACE plain-java-nosw    mix=few  n=200000 | median=0.8301 ms (min=0.8146 max=0.8604) | alloc=     8.2 B/step | fallen=   202 | bits=ok
+RACE fiss1024-nosw      mix=few  n=200000 | median=1.9953 ms (min=1.9461 max=8.1691) | alloc= 24632.2 B/step | fallen=   202 | bits=ok
+RACE plain-java         mix=few  n=200000 | median=0.8286 ms (min=0.8134 max=0.8502) | alloc=     8.2 B/step | fallen=   202 | bits=ok
+RACE fiss1024           mix=few  n=200000 | median=0.5172 ms (min=0.4445 max=10.5178) | alloc= 24632.2 B/step | fallen=   202 | bits=ok
+RACE clojure-reflect    mix=few  n=200000 | median=0.2127 ms (min=0.2100 max=0.2724) | alloc=    88.2 B/step | fallen=   202 | bits=ok
+RACE hand-vec           mix=few  n=200000 | median=0.1809 ms (min=0.1782 max=0.2203) | alloc=     8.2 B/step | fallen=   202 | bits=ok
+
+--- Mix: half (n=200000, warm=400, timed=101, 3 fresh JVMs rotated) ---
+  [lap 1] load: 3.52 3.01 4.84 2/3320 61523
+RACE plain-java         mix=half n=200000 | median=1.3228 ms (min=1.2981 max=2.3225) | alloc=     8.2 B/step | fallen= 99854 | bits=ok
+RACE fiss1024           mix=half n=200000 | median=0.5219 ms (min=0.4742 max=9.5683) | alloc= 24632.2 B/step | fallen= 99854 | bits=ok
+RACE clojure-reflect    mix=half n=200000 | median=0.2087 ms (min=0.2058 max=0.2652) | alloc=    88.2 B/step | fallen= 99854 | bits=ok
+RACE hand-vec           mix=half n=200000 | median=0.1819 ms (min=0.1776 max=0.2138) | alloc=     8.2 B/step | fallen= 99854 | bits=ok
+RACE plain-java-nosw    mix=half n=200000 | median=1.2696 ms (min=1.2338 max=1.8764) | alloc=     8.2 B/step | fallen= 99854 | bits=ok
+RACE fiss1024-nosw      mix=half n=200000 | median=1.9825 ms (min=1.9278 max=7.8507) | alloc= 24632.2 B/step | fallen= 99854 | bits=ok
+  [lap 2] load: 3.51 3.03 4.82 1/3324 63766
+RACE clojure-reflect    mix=half n=200000 | median=0.2093 ms (min=0.2059 max=0.2414) | alloc=    88.2 B/step | fallen= 99854 | bits=ok
+RACE hand-vec           mix=half n=200000 | median=0.1839 ms (min=0.1798 max=0.2802) | alloc=     8.2 B/step | fallen= 99854 | bits=ok
+RACE plain-java-nosw    mix=half n=200000 | median=1.2378 ms (min=1.2241 max=1.2697) | alloc=     8.2 B/step | fallen= 99854 | bits=ok
+RACE fiss1024-nosw      mix=half n=200000 | median=1.9750 ms (min=1.9451 max=10.7736) | alloc= 24632.2 B/step | fallen= 99854 | bits=ok
+RACE plain-java         mix=half n=200000 | median=1.2390 ms (min=1.2249 max=1.2772) | alloc=     8.2 B/step | fallen= 99854 | bits=ok
+RACE fiss1024           mix=half n=200000 | median=0.4843 ms (min=0.4449 max=9.1917) | alloc= 24632.2 B/step | fallen= 99854 | bits=ok
+  [lap 3] load: 3.44 3.03 4.80 1/3297 65846
+RACE plain-java-nosw    mix=half n=200000 | median=1.2296 ms (min=1.2160 max=1.3883) | alloc=     8.2 B/step | fallen= 99854 | bits=ok
+RACE fiss1024-nosw      mix=half n=200000 | median=1.9624 ms (min=1.9199 max=10.7525) | alloc= 24632.2 B/step | fallen= 99854 | bits=ok
+RACE plain-java         mix=half n=200000 | median=1.2529 ms (min=1.2334 max=1.3501) | alloc=     8.2 B/step | fallen= 99854 | bits=ok
+RACE fiss1024           mix=half n=200000 | median=0.4718 ms (min=0.4433 max=9.0702) | alloc= 24632.2 B/step | fallen= 99854 | bits=ok
+RACE clojure-reflect    mix=half n=200000 | median=0.2100 ms (min=0.2071 max=0.2655) | alloc=    88.2 B/step | fallen= 99854 | bits=ok
+RACE hand-vec           mix=half n=200000 | median=0.1781 ms (min=0.1757 max=0.2002) | alloc=     8.2 B/step | fallen= 99854 | bits=ok
+
+--- Mix: many (n=200000, warm=400, timed=101, 3 fresh JVMs rotated) ---
+  [lap 1] load: 3.67 3.09 4.81 1/3292 67912
+RACE plain-java         mix=many n=200000 | median=1.3694 ms (min=1.3456 max=1.4180) | alloc=     8.2 B/step | fallen=190016 | bits=ok
+RACE fiss1024           mix=many n=200000 | median=0.4749 ms (min=0.4442 max=9.5613) | alloc= 24632.2 B/step | fallen=190016 | bits=ok
+RACE clojure-reflect    mix=many n=200000 | median=0.2103 ms (min=0.2078 max=0.4018) | alloc=    88.2 B/step | fallen=190016 | bits=ok
+RACE hand-vec           mix=many n=200000 | median=0.1833 ms (min=0.1803 max=0.2325) | alloc=     8.2 B/step | fallen=190016 | bits=ok
+RACE plain-java-nosw    mix=many n=200000 | median=1.3782 ms (min=1.3524 max=1.4377) | alloc=     8.2 B/step | fallen=190016 | bits=ok
+RACE fiss1024-nosw      mix=many n=200000 | median=1.9693 ms (min=1.9360 max=10.8427) | alloc= 24632.2 B/step | fallen=190016 | bits=ok
+  [lap 2] load: 4.20 3.25 4.83 1/3294 70864
+RACE clojure-reflect    mix=many n=200000 | median=0.2106 ms (min=0.2050 max=0.2430) | alloc=    88.2 B/step | fallen=190016 | bits=ok
+RACE hand-vec           mix=many n=200000 | median=0.1820 ms (min=0.1784 max=0.2356) | alloc=     8.2 B/step | fallen=190016 | bits=ok
+RACE plain-java-nosw    mix=many n=200000 | median=1.3867 ms (min=1.3544 max=1.4377) | alloc=     8.2 B/step | fallen=190016 | bits=ok
+RACE fiss1024-nosw      mix=many n=200000 | median=1.9697 ms (min=1.9397 max=11.1127) | alloc= 24632.2 B/step | fallen=190016 | bits=ok
+RACE plain-java         mix=many n=200000 | median=1.3875 ms (min=1.3302 max=1.4533) | alloc=     8.2 B/step | fallen=190016 | bits=ok
+RACE fiss1024           mix=many n=200000 | median=0.4716 ms (min=0.4407 max=10.4714) | alloc= 24632.2 B/step | fallen=190016 | bits=ok
+  [lap 3] load: 4.02 3.24 4.81 2/3311 73032
+RACE plain-java-nosw    mix=many n=200000 | median=1.3929 ms (min=1.3612 max=1.4541) | alloc=     8.2 B/step | fallen=190016 | bits=ok
+RACE fiss1024-nosw      mix=many n=200000 | median=1.9720 ms (min=1.9314 max=11.3755) | alloc= 24632.2 B/step | fallen=190016 | bits=ok
+RACE plain-java         mix=many n=200000 | median=1.3736 ms (min=1.3530 max=1.4164) | alloc=     8.2 B/step | fallen=190016 | bits=ok
+RACE fiss1024           mix=many n=200000 | median=0.4892 ms (min=0.4572 max=8.9493) | alloc= 24632.2 B/step | fallen=190016 | bits=ok
+RACE clojure-reflect    mix=many n=200000 | median=0.2065 ms (min=0.2029 max=0.2344) | alloc=    88.2 B/step | fallen=190016 | bits=ok
+RACE hand-vec           mix=many n=200000 | median=0.1808 ms (min=0.1790 max=0.2133) | alloc=     8.2 B/step | fallen=190016 | bits=ok
+
+Load after: 4.18 3.30 4.81 1/3332 75265
+UTC end: 2027-01-01T06:04:14Z
